@@ -1,0 +1,8 @@
+OpenNGC by Mattia Verga and contributors
+https://github.com/mattiaverga/OpenNGC
+Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+Adapted to SQLite from NGC.csv and addendum.csv, with sexagesimal J2000 positions converted to degrees. Source columns retained.
+Messier 102 alias follows NASA Hubble's identification of the Spindle Galaxy
+with NGC 5866; historical identification is disputed.
+https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-102/

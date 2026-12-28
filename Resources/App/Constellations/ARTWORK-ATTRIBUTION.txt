@@ -1,0 +1,43 @@
+Constellation illustrations by Johan Meuris, "Stellarium constellation art"
+(2005 and subsequent Stellarium distribution), licensed under the Free Art
+License 1.3 (FAL). Original PNG images are included unmodified as separate files.
+The original work and permission statement can be accessed at:
+https://johanmeuris.eu/work/stellarium-constellation-art/
+https://github.com/Stellarium/stellarium/tree/master/skycultures/modern/illustrations
+Full license: https://artlibre.org/licence/lal/en/
+
+The Modern sky culture artwork anchor data (HIP identifiers and image pixel
+locations) is from Stellarium's Modern index.json, CC BY-SA 4.0; converted to
+normalized UV coordinates without changing the star identifiers.
+https://github.com/Stellarium/stellarium/blob/master/skycultures/modern/index.json
+https://github.com/Stellarium/stellarium/blob/master/skycultures/modern/description.md
+85 artwork files cover the Modern culture's figures. Argo Navis is supplied as a
+single artwork under Carina; Puppis and Vela have no independent illustrations.
+Serpens has no independent illustration in this source.
+SkyExplorer associates selection of Puppis and Vela with the existing Argo Navis
+illustration, and selection of Serpens with the existing Ophiuchus illustration
+whose published anchors include stars of Serpens. No new artwork anchors are used.
+
+Remastered runtime textures (Free Art License 1.3 — derivative work):
+All 85 illustrations were batch-remastered offline by
+Tools/remaster_constellation_artwork.py (pipeline version 2.0.0) from Johan
+Meuris's original 128/256/512 px opaque PNGs into adaptive-resolution
+transparent sRGB RGBA PNGs (512 px for 128 px sources; 1024 px for 256/512 px
+sources) and linear-light premultiplied ASTC 6×6 sRGB KTX textures with
+complete mipmap chains (10 levels for 512 px; 11 levels for 1024 px).
+
+- Method: conventional Lanczos-3 resampling with restrained linear-light
+  separable-Gaussian unsharp enhancement, adaptive luminance alpha extraction
+  with black-background color decontamination, and Celestial Spirits v2 color
+  grading (#2E4A75 / #6F9DD4 / #89B4E5 / #C5DFFF / #F1F6FF). No AI generation
+  or paid APIs were used; upscaling does not create genuine new source detail.
+- Anchor coordinates, UVs, framing, aspect ratios, filenames, and shared
+  mappings (Pup/Vel -> Car, Ser -> Oph) are unchanged.
+- Both untouched originals (Archives/ConstellationArtworkOriginal/, excluded
+  from the app bundle) and modified runtime artwork
+  (Resources/App/Constellations/Artwork/) remain licensed under the Free Art
+  License 1.3 (https://artlibre.org/licence/lal/en/). Any further redistribution
+  must preserve this notice and the FAL 1.3 terms.
+- Processing tool licenses (offline only, not bundled): Python 3 (PSF),
+  NumPy (BSD-3-Clause), Pillow (MIT-CMU/HPND), Arm astc-encoder 5.7.1
+  (Apache-2.0).

@@ -1,0 +1,737 @@
+#include <metal_stdlib>
+using namespace metal;
+
+struct SkyUniforms {
+    float3x3 equatorialToWorld;
+    float3x3 cameraToWorld;
+    float4 projection; // tangent half vertical FOV, aspect, pixel scale, magnitude limit
+    float4 options;
+    float4 atmosphere; // solar altitude degrees, extinction mag/airmass, light pollution estimate, Milky Way enabled
+    float4 display; // refraction, monotonic twinkle time (-1 off), cinematic styling, focus star strength
+    float4 belowLimits; // stellar fade limit, DSO limit, reserved, reserved
+};
+
+struct StarVertex {
+    float4 positionAndMagnitude;
+    float4 color;
+};
+
+struct BackgroundOut {
+    float4 position [[position]];
+    float2 ndc;
+};
+
+vertex BackgroundOut skyBackgroundVertex(uint id [[vertex_id]]) {
+    const float2 positions[] = {float2(-1, -1), float2(3, -1), float2(-1, 3)};
+    float2 p = positions[id];
+    return {float4(p, 0, 1), p};
+}
+
+float3 skyRay(float2 ndc, constant SkyUniforms& u) {
+    float3 local = float3(ndc.x * u.projection.x * u.projection.y, ndc.y * u.projection.x, -1);
+    return normalize(u.cameraToWorld * local);
+}
+
+// Keep the existing above-horizon optical model. Below the plane, blend
+// towards vacuum rather than extrapolating airmass to negative elevations.
+float skyTransmission(float height, float extinction) {
+    if (extinction <= 0.0) return 1.0;
+    float above = saturate(height);
+    float degrees = asin(above) * 180.0 / M_PI_F;
+    float airmass = 1.0 / (above + 0.50572 * pow(degrees + 6.07995, -1.6364));
+    float transmission = pow(10.0, -0.4 * extinction * airmass);
+    return mix(transmission, 1.0, smoothstep(0.0, 0.012, -height));
+}
+
+float3 skyLighting(float3 world, constant SkyUniforms& u, float4 sunlight, float4 moonlight,
+                   thread float& daylight, thread float& lunar) {
+    float altitude = world.y;
+    float above = saturate(altitude);
+    float horizonGlow = exp(-abs(altitude) * 5.0);
+    float air = 1.0 - smoothstep(0.0, 0.035, -altitude);
+    // Linear-light versions of #02050D, #081326 and #182B48. A two-scale
+    // gradient retains a dark zenith and a gradual, atmospheric horizon.
+    float3 zenith = mix(float3(0.00085,0.00145,0.0037),float3(0.00048,0.00100,0.00265),u.display.z);
+    float middle = (1.0-above)*(1.0-above);
+    float3 sky = mix(zenith,float3(0.00110,0.00235,0.0060),middle);
+    sky = mix(sky,float3(0.0036,0.0075,0.0160),horizonGlow*0.65);
+    float3 color = mix(zenith, sky, air);
+    daylight = air * smoothstep(-12.0,1.0,u.atmosphere.x);
+    float twilight = air * smoothstep(-18.0,-6.0,u.atmosphere.x)*(1.0-smoothstep(-3.0,12.0,u.atmosphere.x));
+    float sunAngle = max(0.0,dot(world,sunlight.xyz));
+    float sunNear = sunAngle*sunAngle; sunNear *= sunNear; sunNear *= sunNear;
+    // Display scattering, driven by the real solar direction and altitude.
+    color += twilight * (0.35+0.65*horizonGlow) * float3(0.014,0.022,0.045);
+    color += twilight * sunlight.w * sunNear * horizonGlow * float3(0.070,0.031,0.012);
+    color = mix(color,mix(float3(0.038,0.15,0.38),float3(0.24,0.41,0.58),horizonGlow),daylight);
+    color += daylight * sunlight.w * sunNear * float3(0.055,0.045,0.028);
+    // The lunar phase and elevation are taken from the calculated Moon.
+    // Broad and directional terms approximate display sky scattering; this
+    // is intentionally not a photometric prediction or a synthetic cloud.
+    lunar = air * moonlight.w*(1.0-daylight);
+    if (lunar > 0.0001) {
+        float moonAngle = max(0.0,dot(world,moonlight.xyz));
+        float moonNear = moonAngle*moonAngle; moonNear *= moonNear;
+        float moonHalo = moonNear*moonNear;
+        color += lunar*(0.20+0.30*horizonGlow)*float3(0.008,0.013,0.022);
+        color += lunar*(0.6*moonNear+0.4*moonHalo)*float3(0.018,0.024,0.033);
+    }
+    return color + air * u.atmosphere.z * horizonGlow * float3(0.035,0.022,0.013);
+}
+
+float3 skyExposure(float3 color) {
+    float peak = max(color.r,max(color.g,color.b));
+    return color / (1.0 + 0.8 * max(0.0, peak - 0.72));
+}
+
+fragment float4 skyBackgroundFragment(BackgroundOut in [[stage_in]], constant SkyUniforms& u [[buffer(0)]],
+        constant float4& sunlight [[buffer(1)]], constant float4& moonlight [[buffer(2)]],
+        constant float& viewportHeight [[buffer(3)]], texture2d<float> milkyWay [[texture(0)]]) {
+    float3 world = skyRay(in.ndc, u);
+    float altitude = world.y;
+    if (altitude < 0.0 && u.options.x < 0.5) return float4(0,0,0,1);
+    float daylight, lunar;
+    float3 color = skyLighting(world, u, sunlight, moonlight, daylight, lunar);
+    // NASA SVS plate carree map, J2000 RA 0 at center, RA increasing left.
+    // Explicit angular mip selection avoids derivative discontinuities at
+    // the RA seam. The existing full-resolution source is never enlarged.
+    if (u.atmosphere.w > 0.5 && daylight < 0.999) {
+        float3 equatorial = normalize(transpose(u.equatorialToWorld) * world);
+        float ra = atan2(equatorial.y, equatorial.x);
+        float dec = asin(clamp(equatorial.z,-1.0,1.0));
+        constexpr sampler mapSampler(coord::normalized,s_address::repeat,t_address::clamp_to_edge,filter::linear,mip_filter::linear);
+        float2 uv = float2(0.5-ra/(2.0*M_PI_F),0.5-dec/M_PI_F);
+        float angularPixel = 2.0*u.projection.x/max(1.0,viewportHeight);
+        float footprint = angularPixel*float(milkyWay.get_width())/(2.0*M_PI_F*max(0.08,cos(dec)));
+        float lod = clamp(log2(max(1.0,footprint)),0.0,float(milkyWay.get_num_mip_levels()-1));
+        float3 map = milkyWay.sample(mapSampler,uv,level(lod)).rgb;
+        float luminance = dot(map,float3(0.2126,0.7152,0.0722));
+        // The source median is about 0.013 in linear light. Keep that
+        // diffuse pedestal quiet and separate the brighter dust structure.
+        float contrast = mix(0.078,1.30,smoothstep(0.018,0.157,luminance));
+        float3 detail = mix(float3(luminance),map,0.94) * contrast;
+        float transmission = skyTransmission(altitude, u.atmosphere.y);
+        float exposure = mix(0.16,0.18,u.display.z)*(1.0-daylight)*(1.0-u.atmosphere.z)*(1.0-0.65*lunar);
+        float3 galactic = detail*exposure;
+        color += galactic/(1.0+1.10*max(galactic.r,max(galactic.g,galactic.b)))*transmission;
+    }
+    color += u.options.y * exp(-abs(altitude)*520.0) * float3(0.017,0.036,0.055);
+    color = skyExposure(color);
+    // Stable sub-code-value dithering reduces dark-gradient banding on the
+    // 8-bit sRGB drawable without animating or adding astronomical objects.
+    float noise = fract(52.9829189*fract(dot(in.position.xy,float2(0.06711056,0.00583715))))-0.5;
+    float dither = noise*(0.00016+0.0009*sqrt(max(0.0,dot(color,float3(0.2126,0.7152,0.0722)))));
+    return float4(max(float3(0),color+dither),1);
+}
+
+// The strip spans just the visible half-plane, including a full nadir view.
+vertex BackgroundOut skyGroundVertex(uint id [[vertex_id]], constant float4& strip [[buffer(0)]]) {
+    float2 p = float2(id < 2 ? -1.0 : 1.0, (id & 1) ? strip.z : (id < 2 ? strip.x : strip.y));
+    if (strip.w > 0.5) p = p.yx;
+    return {float4(p, 0, 1), p};
+}
+
+float groundNoise(float2 p) {
+    float2 cell = floor(p);
+    float2 t = fract(p);
+    t = t * t * (3.0 - 2.0 * t);
+    float seed = dot(cell, float2(0.1031, 0.11369));
+    float4 h = fract(seed + float4(0, 0.1031, 0.11369, 0.21679));
+    h *= h + 33.33;
+    h = fract(h * (h + 14.0));
+    return mix(mix(h.x, h.y, t.x), mix(h.z, h.w, t.x), t.y) - 0.5;
+}
+
+float3 groundLighting(float3 terrain, float3 ray, constant SkyUniforms& u,
+                      float4 sunlight, float4 moonlight, float4 surface) {
+    float daylight = smoothstep(-12.0,1.0,u.atmosphere.x);
+    float twilight = smoothstep(-18.0,-6.0,u.atmosphere.x) * (1.0 - daylight);
+    terrain += daylight * float3(0.088,0.101,0.119) + twilight * float3(0.006,0.009,0.015);
+    terrain += moonlight.w * (1.0-daylight) * float3(0.004,0.006,0.009);
+    // Match the distant atmospheric light at the geometric horizon.
+    float haze = 1.0 - smoothstep(0.0, 0.055, -ray.y);
+    if (haze > 0.0) {
+        float ignoredDaylight, ignoredLunar;
+        float3 horizon = skyLighting(float3(ray.x, 0, ray.z), u, sunlight, moonlight, ignoredDaylight, ignoredLunar);
+        terrain = mix(terrain, horizon, haze);
+    }
+    terrain += surface.z * exp(ray.y * 520.0) * float3(0.017,0.036,0.055);
+    return skyExposure(terrain);
+}
+
+fragment float4 skyGroundFragment(BackgroundOut in [[stage_in]], constant SkyUniforms& u [[buffer(0)]],
+        constant float4& sunlight [[buffer(1)]], constant float4& moonlight [[buffer(2)]],
+        constant float4& surface [[buffer(3)]]) {
+    float3 ray = skyRay(in.ndc, u);
+    // Intersect the local plane at y = -eyeHeight. The footprint contracts
+    // with distance; remove unresolved grain before it can alias in motion.
+    float2 point = ray.xz * (surface.y / max(0.00001, -ray.y));
+    float distance = length(point);
+    float2 grain = point * 2.4;
+    float footprint = max(length(dfdx(grain)), length(dfdy(grain)));
+    if (ray.y >= 0.0) discard_fragment();
+    float detail = groundNoise(grain) * (1.0 - smoothstep(0.12, 0.85, footprint));
+    float depth = 1.0 - exp(-distance * 0.055);
+    float3 terrain = mix(float3(0.0048,0.0060,0.0083), float3(0.0021,0.0034,0.0062), depth);
+    terrain *= 1.0 + 0.24 * detail;
+    return float4(groundLighting(terrain, ray, u, sunlight, moonlight, surface) * surface.x, surface.x);
+}
+
+// Material weights and silhouettes are combined as one opaque landscape.
+// Only its final coverage is premultiplied into the existing sRGB attachment.
+fragment float4 skyLandscapeFragment(BackgroundOut in [[stage_in]], constant SkyUniforms& u [[buffer(0)]],
+        constant float4& sunlight [[buffer(1)]], constant float4& moonlight [[buffer(2)]],
+        constant float4& surface [[buffer(3)]], texture2d<float> meadow [[texture(0)]],
+        texture2d<float> ridge [[texture(1)]]) {
+    float3 ray = skyRay(in.ndc, u);
+    constexpr sampler grassSampler(coord::normalized, address::repeat, filter::linear,
+                                   mip_filter::linear, max_anisotropy(4));
+    constexpr sampler ridgeSampler(coord::normalized, s_address::repeat, t_address::clamp_to_edge,
+                                   filter::linear, mip_filter::linear);
+
+    // Local east/south meters. Two incommensurate scales break tile repetition.
+    float2 point = ray.xz * (surface.y / max(0.0001, -ray.y));
+    float distance = length(point);
+    float3 terrain = float3(0.0032,0.0048,0.0068);
+    // Compute derivatives before branching to keep filtering defined along
+    // the shoreline of each LOD region and across the azimuth wrap.
+    float2 uv = point / 8.0;
+    float2 patch = float2(dot(point,float2(0.61,0.79)), dot(point,float2(-0.79,0.61))) / 37.0;
+    float2 uvDX = dfdx(uv), uvDY = dfdy(uv);
+    float2 patchDX = dfdx(patch), patchDY = dfdy(patch);
+    float3 rayDX = dfdx(ray), rayDY = dfdy(ray);
+    if (distance < 60.0 && ray.y < 0.0) {
+        float3 field = meadow.sample(grassSampler, patch, gradient2d(patchDX,patchDY)).rgb;
+        float near = 1.0 - smoothstep(4.0,28.0,distance);
+        float3 detail = field;
+        if (near > 0.0) {
+            float3 fine = meadow.sample(grassSampler, uv, gradient2d(uvDX,uvDY)).rgb;
+            detail = mix(field, fine, near);
+        }
+        float grass = smoothstep(0.24,0.78,mix(field.g,detail.g,near * 0.72));
+        float3 soil = float3(0.0068,0.0060,0.0054) * (0.45 + 1.1*detail.r);
+        float3 blades = float3(0.0049,0.0080,0.0063) * (0.38 + detail.g * 1.22);
+        float3 surfaceColor = mix(soil,blades,grass);
+        surfaceColor = mix(surfaceColor, float3(0.010,0.011,0.012) * detail.b, smoothstep(0.04,0.42,detail.b)*near);
+        float2 slope = float2(field.r - 0.5, field.g - 0.5);
+        surfaceColor *= 0.78 + 0.38 * field.g + 0.24 * dot(slope, moonlight.xz) * moonlight.w;
+        terrain = mix(surfaceColor,terrain,smoothstep(10.0,60.0,distance));
+    }
+    terrain = groundLighting(terrain,ray,u,sunlight,moonlight,surface);
+
+    float coverage = ray.y < 0.0 ? 1.0 : 0.0;
+    if (ray.y > -0.10) {
+        // Azimuth is tied to the local frame, not the moving equatorial sky.
+        // Analytic azimuth derivatives avoid a mip seam at the wrap point.
+        float azimuth = atan2(ray.x,-ray.z) / (2.0*M_PI_F) + 0.5;
+        float2 mapUV = float2(azimuth, (0.08 - ray.y) / 0.18);
+        float2 da = float2(-ray.z,ray.x) / (2.0*M_PI_F * max(0.01,dot(ray.xz,ray.xz)));
+        float2 dx = float2(dot(da,rayDX.xz), -rayDX.y/0.18);
+        float2 dy = float2(dot(da,rayDY.xz), -rayDY.y/0.18);
+        float3 silhouette = ridge.sample(ridgeSampler, mapUV, gradient2d(dx,dy)).rgb;
+        float hills = silhouette.r * (1.0 - smoothstep(0.0,0.035,-ray.y));
+        float trees = silhouette.g * (1.0 - smoothstep(0.0,0.047,-ray.y));
+        float bushes = silhouette.b * (1.0 - smoothstep(0.085,0.10,-ray.y));
+        float3 ridgeColor = float3(0.0020,0.0033,0.0062) + 0.22 * terrain;
+        float3 treeColor = float3(0.0009,0.0016,0.0026) + 0.075 * terrain;
+        float3 brushColor = float3(0.0011,0.0024,0.0028) + 0.24 * terrain;
+        if (ray.y >= 0.0) {
+            coverage = max(hills,trees);
+            if (coverage <= 0.001) discard_fragment();
+            terrain = mix(ridgeColor,treeColor,trees/coverage);
+        } else {
+            terrain = mix(terrain,ridgeColor,hills);
+            terrain = mix(terrain,treeColor,trees);
+            terrain = mix(terrain,brushColor,bushes);
+        }
+    }
+    float alpha = coverage * surface.x;
+    return float4(terrain * alpha, alpha);
+}
+
+// Standard-atmosphere Sæmundsson refraction. Input world direction is geometric.
+float3 apparentDirection(float3 direction, constant SkyUniforms& u) {
+    if (u.display.x < 0.5) return direction;
+    float magnitude = length(direction);
+    if (magnitude <= 0.0) return direction;
+    float3 unit = direction / magnitude;
+    float altitude = asin(clamp(unit.y,-1.0,1.0))*180.0/M_PI_F;
+    if (altitude < -1.0 || altitude >= 89.9 || length(unit.xz) < 0.000001) return direction;
+    float apparent = min(90.0, altitude + max(0.0,1.02/tan((altitude+10.3/(altitude+5.11))*M_PI_F/180.0))/60.0);
+    float radians = apparent*M_PI_F/180.0;
+    float2 planar = normalize(unit.xz);
+    return magnitude*float3(planar.x*cos(radians),sin(radians),planar.y*cos(radians));
+}
+
+float4 skyProject(float3 world, constant SkyUniforms& u) {
+    float3 local = transpose(u.cameraToWorld) * apparentDirection(world,u);
+    float depth = -local.z;
+    return float4(local.x / (u.projection.x * u.projection.y),
+                  local.y / u.projection.x, depth * 0.5, depth);
+}
+
+struct ArtworkVertex {
+    float4 direction;
+    float2 uv;
+};
+struct ArtworkOut {
+    float4 position [[position]];
+    float2 uv;
+    float geometricAltitude;
+    float showsBelow;
+};
+vertex ArtworkOut skyArtworkVertex(uint id [[vertex_id]], device const ArtworkVertex* vertices [[buffer(0)]], constant SkyUniforms& u [[buffer(1)]]) {
+    ArtworkVertex artworkVertex = vertices[id];
+    float3 world = u.equatorialToWorld * artworkVertex.direction.xyz;
+    return {skyProject(world,u),artworkVertex.uv,world.y,u.options.x};
+}
+// The bundled artwork is opaque grayscale or RGB with black backgrounds.
+// Derive coverage from intensity, retaining original linear-light contribution
+// under straight-alpha blending. Black has exactly zero coverage, including AR.
+float3 artworkRGB(float4 sampleColor, float4 style) {
+    float3 rgb = style.z > 0.5 ? float3(sampleColor.r) : sampleColor.rgb;
+    if (style.w > 0.5) rgb = select(rgb / 12.92, pow((rgb + 0.055) / 1.055, float3(2.4)), rgb > 0.04045);
+    return rgb;
+}
+fragment float4 skyArtworkFragment(ArtworkOut in [[stage_in]], texture2d<float> image [[texture(0)]], constant float4& style [[buffer(0)]], constant float4& composition [[buffer(1)]]) {
+    if (in.showsBelow < 0.5 && in.geometricAltitude < 0.0) discard_fragment();
+    constexpr sampler textureSampler(coord::normalized,address::clamp_to_edge,filter::linear,mip_filter::linear);
+    float4 color = image.sample(textureSampler,in.uv);
+    if (color.a <= 0.00001) return float4(0);
+    float3 rgb = artworkRGB(color,style);
+    if (composition.y > 0.5) rgb = saturate(rgb / color.a);
+    float reveal = composition.w;
+    if (composition.z > 0.0) {
+        float luminance = dot(rgb,float3(0.2126,0.7152,0.0722));
+        float phase = saturate(1.4 * reveal - 0.4 * (1.0 - luminance));
+        float lit = phase * phase * phase * (10.0 + phase * (6.0 * phase - 15.0));
+        reveal = mix(reveal, lit, saturate(composition.z));
+    }
+    if (style.y > 0.5) {
+        // Silver-blue tint with a small, source-texel glow. No intermediate
+        // bitmap or fullscreen bloom, and no changes to mesh UVs or anchors.
+        const float3 tint = float3(0.552,0.701,1.0);
+        bool preGraded = style.y > 2.25;
+        float awakening = clamp(style.y - (preGraded ? 2.5 : 1.0),0.0,1.0);
+        float2 texel = 1.5 / float2(image.get_width(), image.get_height());
+        float4 ahead = image.sample(textureSampler,in.uv + texel);
+        float4 behind = image.sample(textureSampler,in.uv - texel);
+        float3 neighbor = (artworkRGB(ahead,style) * (composition.y > 0.5 ? 1.0 : ahead.a)
+                         + artworkRGB(behind,style) * (composition.y > 0.5 ? 1.0 : behind.a)) * 0.5;
+        float intensity = max(rgb.r,max(rgb.g,rgb.b));
+        float nearby = max(neighbor.r,max(neighbor.g,neighbor.b));
+        // Enhance real source edges using the two existing neighbor samples.
+        // Skip duplicate tint/contrast grading when artwork is pre-graded offline.
+        float glow = max(0.0,nearby-intensity) * (preGraded ? 0.14 + 0.24*awakening : 0.21 + 0.30*awakening) * smoothstep(0.008,0.16,nearby);
+        float rim = max(0.0,intensity-nearby) * smoothstep(0.06,0.32,intensity);
+        if (preGraded) {
+            rgb += glow * tint + rim * float3(0.06,0.085,0.13);
+        } else {
+            float luminance = dot(rgb,float3(0.2126,0.7152,0.0722));
+            float ink = mix(0.24,1.65,smoothstep(0.028,0.48,luminance));
+            float highlight = smoothstep(0.15,0.65,luminance);
+            rgb = mix(rgb,rgb*tint,0.46+0.16*highlight) * ink + glow * tint;
+            rgb += highlight * intensity * float3(0.055,0.095,0.15);
+            rgb += rim * float3(0.075,0.10,0.14);
+        }
+        // Compress the brightest strokes without saturating their coverage.
+        float peak = max(rgb.r,max(rgb.g,rgb.b));
+        float excess = max(0.0,peak-0.70);
+        float compressed = min(peak,0.70) + excess/(1.0+excess/0.30);
+        rgb *= compressed/max(peak,0.00001);
+    }
+    // The blend state applies source alpha once for both alpha and additive modes.
+    float coverage = composition.x > 0.5 ? max(rgb.r,max(rgb.g,rgb.b)) : 1.0;
+    if (coverage <= 0.00001) return float4(0);
+    return float4(saturate(rgb / coverage), saturate(coverage * color.a * style.x * reveal));
+}
+
+struct StarOut {
+    float4 position [[position]];
+    float pointSize [[point_size]];
+    float3 color;
+    float wingGain;
+    float brightness;
+    float halo;
+    float spikes;
+    float extent;
+    float cameraMode;
+};
+
+vertex StarOut skyStarVertex(uint id [[vertex_id]],
+                             device const StarVertex* stars [[buffer(0)]],
+                             constant SkyUniforms& u [[buffer(1)]]) {
+    StarVertex star = stars[id];
+    float magnitude = star.positionAndMagnitude.w;
+    float3 world = u.equatorialToWorld * star.positionAndMagnitude.xyz;
+    float4 position = skyProject(world, u);
+    float limit = world.y < 0.0 ? u.belowLimits.x : u.projection.w;
+    bool focusOverlay = u.options.w > 3.5;
+    bool selected = (u.options.w > 0.5 && u.options.w < 1.5) || (u.options.w < 0.5 && float(id) == u.display.w);
+    if ((u.options.w > 1.5 && u.options.w < 2.5 && magnitude <= limit) || (magnitude > limit && ((u.options.w < 0.5 && !selected) || focusOverlay)) || position.w <= 0.0001 || (world.y < 0 && u.options.x < 0.5)) {
+        return {float4(2, 2, 2, 1), 1, float3(0), 0, 0, 0, 0, 1, 0};
+    }
+    // Unified perceptual magnitude model for all catalog stars (no constellation-endpoint boost).
+    const float kReferenceTanHalfFOV = 0.63707026; // tan(65° / 2)
+    const float kZoomExponent = 0.55;
+    float rawZoom = max(0.72,pow(kReferenceTanHalfFOV / max(u.projection.x, 0.0002), kZoomExponent));
+    float zoomScale = rawZoom <= 2.0 ? rawZoom : 2.0+0.8*(1.0-exp(-(rawZoom-2.0)/0.8));
+    float flux = pow(10.0, -0.4 * clamp(magnitude - 0.5, -2.5, 11.5));
+    float response = pow(flux, 0.28);
+    float baseSize = clamp(2.1 + 3.6 * response, 2.1, 10.5);
+    float size = clamp(baseSize * zoomScale, 1.8, 22.0);
+    float brightness = 0.095 + 0.78 * response;
+    // Fade out before the CPU removes a vertex. Keep the transition wider
+    // for bright stars and retain the explicit constellation endpoint floor.
+    float fadeFloor = !focusOverlay && star.color.w > 0.5 && u.options.w >= 0.0 ? 0.28 : 0.0;
+    float fadeWidth = mix(0.75,0.55,smoothstep(2.0,5.0,magnitude));
+    float fade = mix(fadeFloor,1.0,smoothstep(0.0,fadeWidth,limit-magnitude));
+    brightness *= fade;
+    if (selected) { size = max(size,3.6*zoomScale); brightness = max(brightness,0.72); }
+    brightness *= skyTransmission(world.y, u.atmosphere.y);
+    // Preserve radiance above white until the optical profile is evaluated.
+    // Only bright catalog stars earn a wider footprint. Selection alone
+    // cannot turn a faint object into a bloom source.
+    brightness *= u.options.z;
+    // A second, modest shoulder fills the gap between luminous stars and
+    // faint points. The brightest stars retain their original profile.
+    float midGlow = smoothstep(0.0,1.6,magnitude) * (1.0-smoothstep(1.6,3.7,magnitude));
+    float halo = (1.0-smoothstep(-1.3,2.8,magnitude)+0.18*midGlow) * smoothstep(0.18,0.70,brightness);
+    halo *= mix(0.20,1.0,u.display.z);
+    float extent = min(48.0/size,1.0+4.7*halo);
+    // Keep the optical geometry fixed. Only the light in the wings varies.
+    float wingGain = 1.0 + 0.15*midGlow*u.display.z;
+    if (u.display.y >= 0.0 && magnitude < 4.5) {
+        // Hash immutable catalog direction (also identical for endpoint and
+        // indexed draws), avoiding synchronized or frame-dependent flashes.
+        uint seed = as_type<uint>(star.positionAndMagnitude.x) ^ (as_type<uint>(star.positionAndMagnitude.y) * 1664525u) ^ (as_type<uint>(star.positionAndMagnitude.z) * 1013904223u);
+        seed ^= seed >> 16;
+        float phase = float(seed & 65535u) * (2.0*M_PI_F/65535.0);
+        float speed = 1.7 + float((seed >> 16) & 255u) / 255.0 * 2.1;
+        float drift = sin(u.display.y*(0.31+0.07*speed)+phase*1.11);
+        float wave = 0.57*sin(u.display.y*speed+phase+0.33*drift) + 0.29*sin(u.display.y*(speed*1.73)+phase*2.17) + 0.14*drift;
+        float horizonScintillation = 1.0-smoothstep(0.08,0.85,clamp(world.y,0.0,1.0));
+        float amplitude = (1.0-smoothstep(0.0,4.5,magnitude)) * mix(0.038,0.096,horizonScintillation);
+        float variation = amplitude*wave;
+        brightness *= 1.0+0.68*variation;
+        wingGain *= 1.0+0.82*variation;
+    }
+    float spikes = u.display.z * (1.0-smoothstep(-0.8,0.7,magnitude)) * halo;
+    if (focusOverlay) {
+        float pulse = clamp(u.options.w - 4.0,0.0,1.0);
+        // Only existing, magnitude-eligible constellation/anchor stars are
+        // submitted here. Pulse their light without moving or resizing them.
+        brightness *= (0.28 + 0.48*pulse) * u.display.w;
+        spikes = pulse * (1.0-smoothstep(0.0,3.8,magnitude)) * halo;
+    }
+    // Size is in logical points. Convert the padded diameter to pixels once;
+    // the fragment shader evaluates distances in the original core units.
+    return {position, size * extent * u.projection.z, star.color.rgb, wingGain, brightness, halo, spikes, extent, u.options.y};
+}
+
+fragment float4 skyStarFragment(StarOut in [[stage_in]], float2 coord [[point_coord]]) {
+    float2 p = (coord*2.0-1.0)*in.extent;
+    float r2 = dot(p,p);
+    float pixel = max(length(dfdx(p)),length(dfdy(p)));
+    float radiusSquared = r2/(in.extent*in.extent);
+    if (radiusSquared >= 1.0) return float4(0);
+    float coreWeight = min(1.0,in.halo);
+    float variance = mix(0.132,0.058,coreWeight);
+    float integrated = variance + pixel*pixel/6.0;
+    float core = exp(-r2/integrated)*variance/integrated;
+    // Faint points retain a smooth, pixel-integrated edge even at low scale.
+    // Widen the coverage ramp only when the sprite spans few pixels.
+    // The optical core remains independent of the support boundary.
+    float edgeStart = 0.75 - 0.25*smoothstep(0.10,0.34,pixel/in.extent);
+    float coreEdge = 1.0-smoothstep(edgeStart,1.0,radiusSquared);
+    float energy = core * mix(2.05,2.85,coreWeight) * coreEdge;
+    float glow = 0.0;
+    float spikes = 0.0;
+    if (in.halo > 0.0) {
+        // The broad wings decay in core units, independent of sprite padding.
+        // Narrow the wings smoothly when the maximum point size limits
+        // their support, so their tails have already decayed at the edge.
+        float wing = exp(-max(0.24*r2,4.8*radiusSquared));
+        glow = in.halo * in.wingGain * (0.54*exp(-r2*1.85) + 0.105*wing) * coreEdge;
+        if (in.spikes > 0.0) {
+            float2 axes = abs(p);
+            float width = max(0.035,pixel*0.32);
+            float axis = exp(-min(axes.x,axes.y)/width);
+            spikes = 0.30*in.spikes*axis*exp(-max(axes.x,axes.y)*0.95)*coreEdge;
+        }
+    }
+    // Soft LDR shoulder. The premultiplied core obscures the background;
+    // the wings add light without dimming the sky beneath them.
+    float radiance = (energy+glow+spikes)*in.brightness;
+    float light = 1.0-exp(-radiance);
+    float coverage = 1.0-exp(-energy*in.brightness);
+    float3 rgb = mix(in.color.rgb,float3(1.0),0.20*core*coreWeight*coreWeight);
+    rgb = mix(rgb,float3(0.54,0.73,1.0),0.42*spikes/max(energy+glow+spikes,0.0001));
+    // The transparent camera overlay needs matching RGB and alpha coverage.
+    return float4(rgb*light,mix(coverage,light,in.cameraMode));
+}
+
+struct LineOut {
+    float4 position [[position]];
+    float edge;
+    float opacity;
+    float focused;
+    float pulse;
+};
+
+bool clipSegment(thread float3& a, thread float3& b, float da, float db) {
+    if (da < 0 && db < 0) return false;
+    if (da < 0) a = mix(a, b, da / (da - db));
+    else if (db < 0) b = mix(b, a, db / (db - da));
+    return true;
+}
+
+vertex LineOut skyLineVertex(uint id [[vertex_id]], device const float4* vertices [[buffer(0)]],
+                              constant SkyUniforms& u [[buffer(1)]], constant float4& style [[buffer(2)]], constant float4& effect [[buffer(3)]]) {
+    uint segment = id / 6;
+    uint corner = id % 6;
+    float3 a = u.equatorialToWorld * vertices[segment * 2].xyz;
+    float3 b = u.equatorialToWorld * vertices[segment * 2 + 1].xyz;
+    float focused = effect.y > 0.0 ? 1.0 : 0.0;
+    float pulse = 0.0;
+    if (focused > 0.5) {
+        float localIndex = float(segment)-effect.x;
+        float remaining = effect.z*effect.y-localIndex;
+        if (remaining <= 0.0) return {float4(2,2,2,1),0,0,0,0};
+        if (remaining < 1.0) b = normalize(mix(a,b,remaining));
+        if (effect.w >= 0.0) {
+            float position = (localIndex+0.5)/effect.y;
+            // The light travels at the leading edge of the eased reveal,
+            // then exits the end of the line during the final 100 ms.
+            float front = effect.z + 0.18*smoothstep(0.35,0.45,effect.w);
+            pulse = exp(-pow((position-front+0.055)*10.0,2.0)) * u.display.w;
+        }
+    }
+    if (u.options.x < 0.5 && !clipSegment(a, b, a.y, b.y)) return {float4(2,2,2,1), 0, 0, 0, 0};
+    float opacity = style.z * ((a.y + b.y) < 0 ? 0.45 : 1.0);
+    a = transpose(u.cameraToWorld) * apparentDirection(a,u);
+    b = transpose(u.cameraToWorld) * apparentDirection(b,u);
+    if (!clipSegment(a, b, -a.z - 0.001, -b.z - 0.001)) return {float4(2,2,2,1), 0, 0, 0, 0};
+    float2 scale = float2(u.projection.x * u.projection.y, u.projection.x);
+    float2 p = a.xy / (-a.z * scale), q = b.xy / (-b.z * scale);
+    float2 delta = (q - p) * style.xy;
+    if (length(delta) < 0.0001) return {float4(2,2,2,1), 0, 0, 0, 0};
+    float2 normal = normalize(float2(-delta.y, delta.x));
+    bool end = corner == 2 || corner == 4 || corner == 5;
+    float side = corner == 0 || corner == 2 || corner == 4 ? -1.0 : 1.0;
+    float2 offset = normal * side * style.w / style.xy;
+    return {float4((end ? q : p) + offset, 0.5, 1), side, opacity, focused, pulse};
+}
+
+fragment float4 skyLineFragment(LineOut in [[stage_in]]) {
+    float coverage = 1.0 - smoothstep(0.35, 1.0, abs(in.edge));
+    if (in.focused > 0.5) {
+        float core = 1.0-smoothstep(0.12,0.48,abs(in.edge));
+        float glow = coverage*(0.18+0.32*in.pulse);
+        float3 color = mix(float3(0.223,0.440,0.905),float3(0.68,0.81,1.0),0.15+0.48*in.pulse);
+        return float4(color,clamp((core+glow)*in.opacity,0.0,1.0));
+    }
+    return float4(0.20, 0.34, 0.57, coverage * in.opacity);
+}
+
+struct SolarBodyVertex {
+    float4 directionAndRadius;
+    float4 colorAndMagnitude;
+    float4 lightAndKind;
+    float4 poleAndRing;
+};
+
+struct SolarOut {
+    float4 position [[position]];
+    float2 disc;
+    float3 color;
+    float3 light;
+    float3 pole;
+    float kind;
+    float ringRatio;
+    float brightness;
+    float halo;
+    float physicalRadius;
+    float3 worldDirection;
+    float3 tangentRight;
+    float3 tangentUp;
+    float angularRadius;
+    float belowVisible;
+};
+
+vertex SolarOut skySolarVertex(uint id [[vertex_id]], constant SolarBodyVertex* bodies [[buffer(0)]],
+                              constant SkyUniforms& u [[buffer(1)]], constant float4& viewport [[buffer(2)]]) {
+    SolarBodyVertex body = bodies[id/6];
+    float3 direction = normalize(body.directionAndRadius.xyz);
+    float3 camera = transpose(u.cameraToWorld)*apparentDirection(direction,u);
+    float depth = -camera.z;
+    SolarOut out;
+    out.position = float4(2,2,2,1); out.disc = float2(10); out.color = float3(0); out.light = float3(0,0,1);
+    out.pole = float3(0,1,0); out.kind = body.lightAndKind.w; out.ringRatio = 0; out.brightness = 0; out.halo = 0;
+    out.physicalRadius = 0; out.worldDirection = direction; out.tangentRight = float3(1,0,0); out.tangentUp = float3(0,1,0);
+    out.angularRadius = body.directionAndRadius.w; out.belowVisible = u.options.x;
+    if (depth <= 0.0001) return out;
+    float2 center = camera.xy / (depth * float2(u.projection.x*u.projection.y,u.projection.x));
+    float3 right = normalize(u.cameraToWorld[0]-direction*dot(u.cameraToWorld[0],direction));
+    float3 upCandidate = u.cameraToWorld[1]-direction*dot(u.cameraToWorld[1],direction);
+    float3 up = normalize(upCandidate-right*dot(upCandidate,right));
+    out.tangentRight = right; out.tangentUp = up;
+    out.light = float3(dot(body.lightAndKind.xyz,right),dot(body.lightAndKind.xyz,up),dot(body.lightAndKind.xyz,-direction));
+    out.pole = float3(dot(body.poleAndRing.xyz,right),dot(body.poleAndRing.xyz,up),dot(body.poleAndRing.xyz,-direction));
+    out.color = body.colorAndMagnitude.rgb;
+    float magnitude = body.colorAndMagnitude.w;
+    out.brightness = isfinite(magnitude) ? clamp(0.24+0.63*pow(pow(10.0,-0.4*clamp(magnitude,-12.0,12.0)),0.25),0.2,1.0) : 0.65;
+    float physical = tan(out.angularRadius)*viewport.y/(2*u.projection.x*depth);
+    out.physicalRadius = physical/viewport.z;
+    float radius = max(physical,viewport.z*(out.kind < 1.5 ? 4.0 : 2.4));
+    out.ringRatio = out.kind == 4 && out.physicalRadius > 2.5 ? body.poleAndRing.w : 0;
+    out.halo = out.kind == 0 ? 1.0 : (out.kind >= 2 && viewport.w > 0.5 ? 0.35 : 0.0);
+    const float2 corners[6] = {float2(-1,-1),float2(1,-1),float2(-1,1),float2(1,-1),float2(1,1),float2(-1,1)};
+    // Expand only the transparent raster quad by a pixel for anti-aliasing.
+    // The apparent angular disc and ring radii remain exactly the same.
+    float extent = max(1.0+1.5/max(1.0,radius),max(out.ringRatio+0.12,out.halo > 0 ? 2.3 : 1.0));
+    out.disc = corners[id%6]*extent;
+    float2 ndc = center+out.disc*radius*2/viewport.xy;
+    out.position = float4(ndc*depth,depth*0.5,depth);
+    return out;
+}
+
+fragment float4 skySolarFragment(SolarOut in [[stage_in]]) {
+    float r = length(in.disc);
+    // Derivatives are evaluated before clipping, including at the limb and
+    // terminator, to retain subpixel coverage of small real discs.
+    float aa = clamp(fwidth(r)*0.65,0.001,0.48);
+    float2 surface = in.disc/max(1.0,r);
+    float3 normal = float3(surface,sqrt(max(0.0,1.0-dot(surface,surface))));
+    float incidence = dot(normal,in.light);
+    float terminatorAA = clamp(fwidth(incidence)*0.58,0.006,0.25);
+    if (in.belowVisible < 0.5) {
+        float3 ray = normalize(in.worldDirection + tan(in.angularRadius)*(in.disc.x*in.tangentRight+in.disc.y*in.tangentUp));
+        if (ray.y < 0) discard_fragment();
+    }
+    float edge = 1.0-smoothstep(1.0-aa,1.0+aa,r);
+    float3 rgb = in.color;
+    float alpha = 0.0;
+    if (edge > 0.0) {
+        if (in.kind == 0.0) {
+            // Smooth limb darkening without adding fabricated solar texture.
+            rgb *= 0.64+0.36*sqrt(normal.z);
+            alpha = edge;
+        } else {
+            float lit = smoothstep(-terminatorAA,terminatorAA,incidence);
+            float marker = 1.0-smoothstep(1.5,4.0,in.physicalRadius);
+            // Keep the real phase orientation and illuminated hemisphere.
+            // Smooth spherical shading only; no synthetic terrain or surface map.
+            float illumination = mix(0.025+0.975*lit*(0.72+0.28*sqrt(max(0.0,incidence))),max(0.30,lit),marker);
+            rgb *= (0.77+0.23*normal.z)*illumination;
+            // Retain the existing broad illustrative Jovian bands at lower
+            // contrast. These are not derived from a measured surface map.
+            if (in.kind == 3.0 && in.physicalRadius > 3.0) {
+                float latitude = dot(normal,in.pole);
+                rgb *= 0.95+0.05*cos(latitude*19.0);
+            }
+            alpha = edge*mix(in.brightness,1.0,1.0-marker);
+        }
+    }
+    if (in.ringRatio > 0.0) {
+        float2 minor = in.pole.xy;
+        if (length(minor) < 0.001) minor = float2(0,1); else minor = normalize(minor);
+        float2 major = float2(-minor.y,minor.x);
+        float opening = max(0.025,abs(in.pole.z));
+        float minorCoordinate = dot(in.disc,minor);
+        float ringRadius = length(float2(dot(in.disc,major),minorCoordinate/opening));
+        float ringAA = clamp(fwidth(ringRadius)*0.55,0.012,0.20);
+        float ring = smoothstep(1.27-ringAA,1.27+ringAA,ringRadius)*(1.0-smoothstep(in.ringRatio-ringAA,in.ringRatio+ringAA,ringRadius));
+        bool forwardRing = minorCoordinate*in.pole.z < 0.0;
+        float ringAlpha = ring*0.68*(forwardRing ? 1.0 : 1.0-edge);
+        if (ringAlpha > 0.0) {
+            float3 ringColor = float3(0.57,0.43,0.21);
+            float combined = ringAlpha+alpha*(1.0-ringAlpha);
+            rgb = (ringColor*ringAlpha+rgb*alpha*(1.0-ringAlpha))/max(combined,0.0001);
+            alpha = combined;
+        }
+    }
+    if (in.halo > 0.0) {
+        float distance = max(0.0,r-1.0);
+        float glow = in.halo*0.11*in.brightness*exp(-3.9*distance*distance)*(1.0-smoothstep(1.7,2.3,r))*(1.0-edge);
+        float combined = alpha+glow*(1.0-alpha);
+        if (combined > 0.0001) rgb = (rgb*alpha+in.color*glow*(1.0-alpha))/combined;
+        alpha = combined;
+    }
+    return float4(rgb,clamp(alpha,0.0,1.0));
+}
+
+// A screen-space ring matching the ordinary ten-point Core Graphics marker.
+struct DeepSkyOut {
+    float4 position [[position]];
+    float pointSize [[point_size]];
+    float pixelScale;
+};
+
+vertex DeepSkyOut skyDeepSkyVertex(uint id [[vertex_id]],
+        device const StarVertex* objects [[buffer(0)]], constant SkyUniforms& u [[buffer(1)]],
+        constant float4& marker [[buffer(2)]]) {
+    StarVertex object = objects[id];
+    float magnitude = object.positionAndMagnitude.w;
+    float3 world = u.equatorialToWorld * object.positionAndMagnitude.xyz;
+    float4 position = skyProject(world, u);
+    float limit = world.y < 0.0 ? u.belowLimits.y : u.projection.w;
+    bool eligible = isfinite(magnitude) ? magnitude <= limit + 2.0 : object.color.w > 0.5 && marker.z < 20.0;
+    if (!eligible || float(id) == marker.w || position.w <= 0.0001 || (world.y < 0.0 && u.options.x < 0.5))
+        return {float4(2, 2, 2, 1), 1, u.projection.z};
+    // Match the annotation layer's safe rectangle in logical points.
+    float2 ndc = position.xy / position.w;
+    if (abs(ndc.x) > 1.0 - 16.0 / marker.x || abs(ndc.y) > 1.0 - 210.0 / marker.y)
+        return {float4(2, 2, 2, 1), 1, u.projection.z};
+    return {position, 12.0 * u.projection.z, u.projection.z};
+}
+
+fragment float4 skyDeepSkyFragment(DeepSkyOut in [[stage_in]], float2 coord [[point_coord]], constant float4& tint [[buffer(0)]]) {
+    float radius = length(coord - 0.5) * 12.0;
+    float aa = 0.5 / max(1.0, in.pixelScale);
+    float distance = abs(radius-5.0);
+    float ring = 1.0-smoothstep(0.44-aa,0.44+aa,distance);
+    float glow = 0.065*exp(-distance*distance*1.8)*(1.0-smoothstep(5.5,6.0,radius));
+    // A refined marker, not an invented image of the deep-sky object. Keep
+    // the existing ten-point geometry, category, and selection footprint.
+    float alpha = clamp(ring+glow,0.0,1.0);
+    return float4(mix(tint.rgb,float3(0.223,0.440,0.905),0.12*glow/max(alpha,0.0001)),tint.a*alpha);
+}
+
+// Decorative only: sixteen bounded, GPU-instanced screen-space sparkles around
+// the focus anchor. These never enter the astronomical catalog or hit testing.
+struct SparkleOut {
+    float4 position [[position]];
+    float2 uv;
+    float opacity;
+};
+vertex SparkleOut skySparkleVertex(uint id [[vertex_id]], uint instance [[instance_id]],
+        constant SkyUniforms& u [[buffer(0)]], constant float4& anchorAge [[buffer(1)]], constant float2& viewport [[buffer(2)]]) {
+    float age = anchorAge.w;
+    uint seed = (instance + 1u)*747796405u + 2891336453u;
+    seed ^= seed >> 16;
+    float randomA = float(seed & 255u)/255.0;
+    float randomB = float((seed >> 8) & 255u)/255.0;
+    float randomC = float((seed >> 16) & 255u)/255.0;
+    float birth = 0.085 + randomA*0.085;
+    float lifetime = 0.14 + randomB*0.12;
+    float life = (age-birth)/lifetime;
+    float3 world = u.equatorialToWorld * anchorAge.xyz;
+    float4 position = skyProject(world,u);
+    if (life <= 0.0 || life >= 1.0 || position.w <= 0.0001 || (world.y < 0.0 && u.options.x < 0.5))
+        return {float4(2,2,2,1),float2(0),0};
+    const float2 corners[6] = {float2(-1,-1),float2(1,-1),float2(-1,1),float2(1,-1),float2(1,1),float2(-1,1)};
+    float angle = float(instance)*2.39996323 + (randomC-0.5)*0.40;
+    float radius = 8.0+randomB*17.0+(1.0-pow(1.0-life,2.0))*(5.0+randomA*7.0);
+    float2 drift = float2(cos(angle),sin(angle))*radius;
+    float2 uv = corners[id];
+    float size = 0.95+randomC*1.15;
+    position.xy += (drift+uv*size)*u.projection.z*2.0/viewport*position.w;
+    float opacity = (0.20+randomA*0.25)*smoothstep(0.0,0.16,life)*(1.0-smoothstep(0.26,1.0,life))*u.display.w;
+    return {position,uv,opacity};
+}
+fragment float4 skySparkleFragment(SparkleOut in [[stage_in]]) {
+    float r = length(in.uv);
+    float alpha = exp(-r*r*4.5)*(1.0-smoothstep(0.72,1.0,r))*in.opacity;
+    return float4(0.40,0.66,1.0,alpha);
+}

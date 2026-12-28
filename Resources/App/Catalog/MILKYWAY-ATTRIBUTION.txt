@@ -1,0 +1,33 @@
+NASA Goddard Space Flight Center Scientific Visualization Studio
+Deep Star Maps 2020, visualization 4851
+https://science.nasa.gov/svs/deep-star-maps-2020/
+Visualization by Ernie Wright (USRA). Technical support by Laurence Schuler
+and Ian Jones (ADNET Systems, Inc.).
+Credit: ESA, Gaia DPAC. The map uses Gaia DR2, Hipparcos-2 and Tycho-2,
+with contributions from the Yale Bright Star Catalog, UCAC3 and XHIP.
+Gaia data are from the European Space Agency (ESA) mission Gaia, processed
+by the Gaia Data Processing and Analysis Consortium (DPAC), funded by
+national institutions, particularly those in the Gaia Multilateral Agreement.
+
+Source: https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004800/a004851/milkyway_2020_4k.exr
+SHA-256: 2eb802d6e68d170b410f766c7fec07f7518619f6b6708fdc81e9302d93e74fdb
+4096 × 2048 linear half-float RGB, celestial ICRF/J2000 plate carrée.
+RA 0 centered, increasing leftward, north at the top.
+
+SkyExplorer conversion (Tools/import_milkyway.py): native dimensions and
+orientation, unity exposure, hue-preserving shoulder above linear 0.75,
+IEC sRGB transfer to 8-bit RGB. Linear-light binomial filtering [1,3,3,1]/8
+with horizontal wrapping and vertical clamping. Arm astcenc 5.7.1 -cs 4x4
+-medium, KTX 1, ASTC 4x4 sRGB, 13 levels. Lossless 4K sRGB PNG fallback.
+KTX SHA-256: 7b19136c9829458db8143b58308a880f6d4ebd0dab216d8657fdeb20e0d71b36
+PNG SHA-256: b0726734718a5e6c0a0ed25074c61dd795b5ccc6024fb95cb672822f842bbdd5
+
+Retain credits and identify modifications. NASA and ESA do not endorse this
+app. NASA's media policy does not grant rights to third-party material.
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+Gaia data are distributed under CC BY-NC 3.0 IGO.
+https://creativecommons.org/licenses/by-nc/3.0/igo/
+https://www.cosmos.esa.int/web/gaia-users/license
+ESA requires prior authorization for commercial use of its archive data
+and data products. Commercial clearance for this derived visualization has
+not been established. See https://www.cosmos.esa.int/web/esdc/terms-and-conditions

@@ -1,0 +1,19 @@
+Constellation illustrations by Johan Meuris, "Stellarium constellation art"
+(2005 and subsequent Stellarium distribution), licensed under the Free Art
+License 1.3 (FAL). Original PNG images are included unmodified as separate files.
+The original work and permission statement can be accessed at:
+https://johanmeuris.eu/work/stellarium-constellation-art/
+https://github.com/Stellarium/stellarium/tree/master/skycultures/modern/illustrations
+Full license: https://artlibre.org/licence/lal/en/
+
+The Modern sky culture artwork anchor data (HIP identifiers and image pixel
+locations) is from Stellarium's Modern index.json, CC BY-SA 4.0; converted to
+normalized UV coordinates without changing the star identifiers.
+https://github.com/Stellarium/stellarium/blob/master/skycultures/modern/index.json
+https://github.com/Stellarium/stellarium/blob/master/skycultures/modern/description.md
+85 artwork files cover the Modern culture's figures. Argo Navis is supplied as a
+single artwork under Carina; Puppis and Vela have no independent illustrations.
+Serpens has no independent illustration in this source.
+SkyExplorer associates selection of Puppis and Vela with the existing Argo Navis
+illustration, and selection of Serpens with the existing Ophiuchus illustration
+whose published anchors include stars of Serpens. No new artwork anchors are used.

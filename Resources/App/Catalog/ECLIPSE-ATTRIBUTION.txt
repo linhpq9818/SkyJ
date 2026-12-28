@@ -1,0 +1,6 @@
+NASA/GSFC Five Millennium Catalogs of Solar and Lunar Eclipses
+Fred Espenak and Jean Meeus, NASA TP-2006-214141 and NASA TP-2009-214173.
+1900–2100. Greatest eclipse dynamical time converted to approximate Universal
+Time using the published delta T column. Local circumstances are not included.
+https://eclipse.gsfc.nasa.gov/SEcat5/SEcatalog.html
+https://eclipse.gsfc.nasa.gov/LEcat5/LEcatalog.html

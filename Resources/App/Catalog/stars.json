@@ -1,0 +1,749 @@
+{
+  "schemaVersion": 1,
+  "version": "bright-stars-1",
+  "epoch": 2000,
+  "stars": [
+    {
+      "id": "HIP 100751",
+      "hip": 100751,
+      "raDegrees": 306.41208333,
+      "decDegrees": -56.735,
+      "magnitude": 1.94,
+      "spectralType": "B2IV",
+      "constellation": "Pav",
+      "name": "Peacock"
+    },
+    {
+      "id": "HIP 102098",
+      "hip": 102098,
+      "raDegrees": 310.35791667,
+      "decDegrees": 45.28027778,
+      "magnitude": 1.25,
+      "spectralType": "A2Ia",
+      "constellation": "Cyg",
+      "name": "Deneb"
+    },
+    {
+      "id": "HIP 109268",
+      "hip": 109268,
+      "raDegrees": 332.05833333,
+      "decDegrees": -46.96111111,
+      "magnitude": 1.74,
+      "spectralType": "B7IV",
+      "constellation": "Gru",
+      "name": "Alnair"
+    },
+    {
+      "id": "HIP 113368",
+      "hip": 113368,
+      "raDegrees": 344.41291667,
+      "decDegrees": -29.62222222,
+      "magnitude": 1.16,
+      "spectralType": "A3V",
+      "constellation": "PsA",
+      "name": "Fomalhaut"
+    },
+    {
+      "id": "HIP 11767",
+      "hip": 11767,
+      "raDegrees": 37.95291667,
+      "decDegrees": 89.26416667,
+      "magnitude": 2.02,
+      "spectralType": "F7Ib-II",
+      "constellation": "UMi",
+      "name": "Polaris"
+    },
+    {
+      "id": "HIP 15863",
+      "hip": 15863,
+      "raDegrees": 51.08083333,
+      "decDegrees": 49.86111111,
+      "magnitude": 1.79,
+      "spectralType": "F5Ib",
+      "constellation": "Per",
+      "name": "Mirfak"
+    },
+    {
+      "id": "HIP 21421",
+      "hip": 21421,
+      "raDegrees": 68.98,
+      "decDegrees": 16.50916667,
+      "magnitude": 0.85,
+      "spectralType": "K5III",
+      "constellation": "Tau",
+      "name": "Aldebaran"
+    },
+    {
+      "id": "HIP 24436",
+      "hip": 24436,
+      "raDegrees": 78.63458333,
+      "decDegrees": -8.20166667,
+      "magnitude": 0.12,
+      "spectralType": "B8Ia",
+      "constellation": "Ori",
+      "name": "Rigel"
+    },
+    {
+      "id": "HIP 24608",
+      "hip": 24608,
+      "raDegrees": 79.1725,
+      "decDegrees": 45.99805556,
+      "magnitude": 0.08,
+      "spectralType": "G5IIIe+G0III",
+      "constellation": "Aur",
+      "name": "Capella"
+    },
+    {
+      "id": "HIP 25336",
+      "hip": 25336,
+      "raDegrees": 81.28291667,
+      "decDegrees": 6.34972222,
+      "magnitude": 1.64,
+      "spectralType": "B2III",
+      "constellation": "Ori",
+      "name": "Bellatrix"
+    },
+    {
+      "id": "HIP 25428",
+      "hip": 25428,
+      "raDegrees": 81.57291667,
+      "decDegrees": 28.6075,
+      "magnitude": 1.65,
+      "spectralType": "B7III",
+      "constellation": "Tau",
+      "name": "Elnath"
+    },
+    {
+      "id": "HIP 25930",
+      "hip": 25930,
+      "raDegrees": 83.00166667,
+      "decDegrees": -0.29908333,
+      "magnitude": 2.41,
+      "spectralType": "O9.5II",
+      "constellation": "Ori",
+      "name": "Mintaka"
+    },
+    {
+      "id": "HIP 26311",
+      "hip": 26311,
+      "raDegrees": 84.05333333,
+      "decDegrees": -1.20194444,
+      "magnitude": 1.7,
+      "spectralType": "B0Ia",
+      "constellation": "Ori",
+      "name": "Alnilam"
+    },
+    {
+      "id": "HIP 26727",
+      "hip": 26727,
+      "raDegrees": 85.18970833,
+      "decDegrees": -1.94283333,
+      "magnitude": 1.77,
+      "spectralType": "O9.5Iab",
+      "constellation": "Ori",
+      "name": "Alnitak"
+    },
+    {
+      "id": "HIP 27366",
+      "hip": 27366,
+      "raDegrees": 86.939125,
+      "decDegrees": -9.66961111,
+      "magnitude": 2.06,
+      "spectralType": "B0.5Ia",
+      "constellation": "Ori",
+      "name": "Saiph"
+    },
+    {
+      "id": "HIP 27989",
+      "hip": 27989,
+      "raDegrees": 88.79291667,
+      "decDegrees": 7.40694444,
+      "magnitude": 0.5,
+      "spectralType": "M1-2Ia-Iab",
+      "constellation": "Ori",
+      "name": "Betelgeuse"
+    },
+    {
+      "id": "HIP 28360",
+      "hip": 28360,
+      "raDegrees": 89.88208333,
+      "decDegrees": 44.9475,
+      "magnitude": 1.9,
+      "spectralType": "A2IV",
+      "constellation": "Aur",
+      "name": "Menkalinan"
+    },
+    {
+      "id": "HIP 30324",
+      "hip": 30324,
+      "raDegrees": 95.675,
+      "decDegrees": -17.95583333,
+      "magnitude": 1.98,
+      "spectralType": "B1II-III",
+      "constellation": "CMa",
+      "name": "Mirzam"
+    },
+    {
+      "id": "HIP 30438",
+      "hip": 30438,
+      "raDegrees": 95.98791667,
+      "decDegrees": -52.69583333,
+      "magnitude": -0.72,
+      "spectralType": "F0II",
+      "constellation": "Car",
+      "name": "Canopus"
+    },
+    {
+      "id": "HIP 31681",
+      "hip": 31681,
+      "raDegrees": 99.42791667,
+      "decDegrees": 16.39916667,
+      "magnitude": 1.93,
+      "spectralType": "A0IV",
+      "constellation": "Gem",
+      "name": "Alhena"
+    },
+    {
+      "id": "HIP 32349",
+      "hip": 32349,
+      "raDegrees": 101.28708333,
+      "decDegrees": -16.71611111,
+      "magnitude": -1.46,
+      "spectralType": "A1Vm",
+      "constellation": "CMa",
+      "name": "Sirius"
+    },
+    {
+      "id": "HIP 33579",
+      "hip": 33579,
+      "raDegrees": 104.65625,
+      "decDegrees": -28.97222222,
+      "magnitude": 1.5,
+      "spectralType": "B2II",
+      "constellation": "CMa",
+      "name": "Adhara"
+    },
+    {
+      "id": "HIP 3419",
+      "hip": 3419,
+      "raDegrees": 10.89708333,
+      "decDegrees": -17.98666667,
+      "magnitude": 2.01,
+      "spectralType": "K0III",
+      "constellation": "Cet",
+      "name": "Diphda"
+    },
+    {
+      "id": "HIP 34444",
+      "hip": 34444,
+      "raDegrees": 107.09791667,
+      "decDegrees": -26.39333333,
+      "magnitude": 1.84,
+      "spectralType": "F8Ia",
+      "constellation": "CMa",
+      "name": "Wezen"
+    },
+    {
+      "id": "HIP 36850",
+      "hip": 36850,
+      "raDegrees": 113.65,
+      "decDegrees": 31.88833333,
+      "magnitude": 1.98,
+      "spectralType": "A1V",
+      "constellation": "Gem",
+      "name": "Castor"
+    },
+    {
+      "id": "HIP 37279",
+      "hip": 37279,
+      "raDegrees": 114.82541667,
+      "decDegrees": 5.225,
+      "magnitude": 0.38,
+      "spectralType": "F5IV-V",
+      "constellation": "CMi",
+      "name": "Procyon"
+    },
+    {
+      "id": "HIP 37826",
+      "hip": 37826,
+      "raDegrees": 116.32875,
+      "decDegrees": 28.02611111,
+      "magnitude": 1.14,
+      "spectralType": "K0IIIb",
+      "constellation": "Gem",
+      "name": "Pollux"
+    },
+    {
+      "id": "HIP 39953",
+      "hip": 39953,
+      "raDegrees": 122.38333333,
+      "decDegrees": -47.33666667,
+      "magnitude": 1.78,
+      "spectralType": "WC8+O9I",
+      "constellation": "Vel"
+    },
+    {
+      "id": "HIP 41037",
+      "hip": 41037,
+      "raDegrees": 125.62833333,
+      "decDegrees": -59.50972222,
+      "magnitude": 1.86,
+      "spectralType": "K3III+B2V",
+      "constellation": "Car",
+      "name": "Avior"
+    },
+    {
+      "id": "HIP 42913",
+      "hip": 42913,
+      "raDegrees": 131.17583333,
+      "decDegrees": -54.70833333,
+      "magnitude": 1.96,
+      "spectralType": "A1V",
+      "constellation": "Vel"
+    },
+    {
+      "id": "HIP 45238",
+      "hip": 45238,
+      "raDegrees": 138.3,
+      "decDegrees": -69.71722222,
+      "magnitude": 1.68,
+      "spectralType": "A2IV",
+      "constellation": "Car",
+      "name": "Miaplacidus"
+    },
+    {
+      "id": "HIP 46390",
+      "hip": 46390,
+      "raDegrees": 141.89666667,
+      "decDegrees": -8.65861111,
+      "magnitude": 1.98,
+      "spectralType": "K3II-III",
+      "constellation": "Hya",
+      "name": "Alphard"
+    },
+    {
+      "id": "HIP 49669",
+      "hip": 49669,
+      "raDegrees": 152.09291667,
+      "decDegrees": 11.96722222,
+      "magnitude": 1.35,
+      "spectralType": "B7V",
+      "constellation": "Leo",
+      "name": "Regulus"
+    },
+    {
+      "id": "HIP 54061",
+      "hip": 54061,
+      "raDegrees": 165.93208333,
+      "decDegrees": 61.75083333,
+      "magnitude": 1.79,
+      "spectralType": "K0IIIa",
+      "constellation": "UMa",
+      "name": "Dubhe"
+    },
+    {
+      "id": "HIP 59747",
+      "hip": 59747,
+      "name": "Imai",
+      "raDegrees": 183.78631642083334,
+      "decDegrees": -58.74892700555556,
+      "magnitude": 2.79,
+      "constellation": "Cru",
+      "spectralType": "B2IV"
+    },
+    {
+      "id": "HIP 60718",
+      "hip": 60718,
+      "raDegrees": 186.64958333,
+      "decDegrees": -63.09916667,
+      "magnitude": 1.33,
+      "spectralType": "B0.5IV",
+      "constellation": "Cru",
+      "name": "Acrux"
+    },
+    {
+      "id": "HIP 61084",
+      "hip": 61084,
+      "raDegrees": 187.79125,
+      "decDegrees": -57.11333333,
+      "magnitude": 1.63,
+      "spectralType": "M3.5III",
+      "constellation": "Cru",
+      "name": "Gacrux"
+    },
+    {
+      "id": "HIP 62434",
+      "hip": 62434,
+      "raDegrees": 191.93,
+      "decDegrees": -59.68861111,
+      "magnitude": 1.25,
+      "spectralType": "B0.5III",
+      "constellation": "Cru",
+      "name": "Mimosa"
+    },
+    {
+      "id": "HIP 62956",
+      "hip": 62956,
+      "raDegrees": 193.50708333,
+      "decDegrees": 55.95972222,
+      "magnitude": 1.77,
+      "spectralType": "A0pCr",
+      "constellation": "UMa",
+      "name": "Alioth"
+    },
+    {
+      "id": "HIP 65474",
+      "hip": 65474,
+      "raDegrees": 201.29833333,
+      "decDegrees": -11.16138889,
+      "magnitude": 0.98,
+      "spectralType": "B1III-IV+B2V",
+      "constellation": "Vir",
+      "name": "Spica"
+    },
+    {
+      "id": "HIP 67301",
+      "hip": 67301,
+      "raDegrees": 206.885,
+      "decDegrees": 49.31333333,
+      "magnitude": 1.86,
+      "spectralType": "B3V",
+      "constellation": "UMa",
+      "name": "Alkaid"
+    },
+    {
+      "id": "HIP 68702",
+      "hip": 68702,
+      "raDegrees": 210.95583333,
+      "decDegrees": -60.37305556,
+      "magnitude": 0.61,
+      "spectralType": "B1III",
+      "constellation": "Cen",
+      "name": "Hadar"
+    },
+    {
+      "id": "HIP 69673",
+      "hip": 69673,
+      "raDegrees": 213.91541667,
+      "decDegrees": 19.1825,
+      "magnitude": -0.04,
+      "spectralType": "K1.5IIIFe-0.5",
+      "constellation": "Boo",
+      "name": "Arcturus"
+    },
+    {
+      "id": "HIP 71683",
+      "hip": 71683,
+      "raDegrees": 219.89958333,
+      "decDegrees": -60.83527778,
+      "magnitude": -0.01,
+      "spectralType": "G2V",
+      "constellation": "Cen",
+      "name": "Rigil Kentaurus"
+    },
+    {
+      "id": "HIP 7588",
+      "hip": 7588,
+      "raDegrees": 24.42875,
+      "decDegrees": -57.23666667,
+      "magnitude": 0.46,
+      "spectralType": "B3Vpe",
+      "constellation": "Eri",
+      "name": "Achernar"
+    },
+    {
+      "id": "HIP 80763",
+      "hip": 80763,
+      "raDegrees": 247.35166667,
+      "decDegrees": -26.43194444,
+      "magnitude": 0.96,
+      "spectralType": "M1Ib+B2.5V",
+      "constellation": "Sco",
+      "name": "Antares"
+    },
+    {
+      "id": "HIP 82273",
+      "hip": 82273,
+      "raDegrees": 252.16625,
+      "decDegrees": -69.02777778,
+      "magnitude": 1.92,
+      "spectralType": "K2IIb-IIIa",
+      "constellation": "TrA",
+      "name": "Atria"
+    },
+    {
+      "id": "HIP 85927",
+      "hip": 85927,
+      "raDegrees": 263.40208333,
+      "decDegrees": -37.10388889,
+      "magnitude": 1.63,
+      "spectralType": "B2IV+B",
+      "constellation": "Sco",
+      "name": "Shaula"
+    },
+    {
+      "id": "HIP 86228",
+      "hip": 86228,
+      "raDegrees": 264.33,
+      "decDegrees": -42.99777778,
+      "magnitude": 1.87,
+      "spectralType": "F1II",
+      "constellation": "Sco",
+      "name": "Sargas"
+    },
+    {
+      "id": "HIP 90185",
+      "hip": 90185,
+      "raDegrees": 276.04291667,
+      "decDegrees": -34.38472222,
+      "magnitude": 1.85,
+      "spectralType": "B9.5III",
+      "constellation": "Sgr",
+      "name": "Kaus Australis"
+    },
+    {
+      "id": "HIP 91262",
+      "hip": 91262,
+      "raDegrees": 279.23458333,
+      "decDegrees": 38.78361111,
+      "magnitude": 0.03,
+      "spectralType": "A0Va",
+      "constellation": "Lyr",
+      "name": "Vega"
+    },
+    {
+      "id": "HIP 92855",
+      "hip": 92855,
+      "raDegrees": 283.81625,
+      "decDegrees": -26.29666667,
+      "magnitude": 2.02,
+      "spectralType": "B2.5V",
+      "constellation": "Sgr",
+      "name": "Nunki"
+    },
+    {
+      "id": "HIP 97649",
+      "hip": 97649,
+      "raDegrees": 297.69583333,
+      "decDegrees": 8.86833333,
+      "magnitude": 0.77,
+      "spectralType": "A7V",
+      "constellation": "Aql",
+      "name": "Altair"
+    },
+    {
+      "id": "HIP 9884",
+      "hip": 9884,
+      "raDegrees": 31.79333333,
+      "decDegrees": 23.4625,
+      "magnitude": 2.0,
+      "spectralType": "K2-IIICa-1",
+      "constellation": "Ari",
+      "name": "Hamal"
+    },
+    {
+      "id": "HR 1203",
+      "name": "Zeta Persei",
+      "raDegrees": 58.53291667,
+      "decDegrees": 31.88361111,
+      "magnitude": 2.85,
+      "constellation": "Per",
+      "spectralType": "B1Ib"
+    },
+    {
+      "id": "HR 168",
+      "name": "Schedar",
+      "raDegrees": 10.12666667,
+      "decDegrees": 56.5375,
+      "magnitude": 2.23,
+      "constellation": "Cas",
+      "spectralType": "K0IIIa"
+    },
+    {
+      "id": "HR 1829",
+      "name": "Nihal",
+      "raDegrees": 82.06125,
+      "decDegrees": -20.75944444,
+      "magnitude": 2.84,
+      "constellation": "Lep",
+      "spectralType": "G5II"
+    },
+    {
+      "id": "HR 1899",
+      "name": "Iota Orionis",
+      "raDegrees": 83.85791667,
+      "decDegrees": -5.91,
+      "magnitude": 2.76,
+      "constellation": "Ori",
+      "spectralType": "O9III"
+    },
+    {
+      "id": "HR 21",
+      "name": "Caph",
+      "raDegrees": 2.29458333,
+      "decDegrees": 59.14972222,
+      "magnitude": 2.27,
+      "constellation": "Cas"
+    },
+    {
+      "id": "HR 264",
+      "name": "Gamma Cassiopeiae",
+      "raDegrees": 14.17666667,
+      "decDegrees": 60.71666667,
+      "magnitude": 2.47,
+      "constellation": "Cas",
+      "spectralType": "B0IVe"
+    },
+    {
+      "id": "HR 39",
+      "name": "Algenib",
+      "raDegrees": 3.30875,
+      "decDegrees": 15.18361111,
+      "magnitude": 2.84,
+      "constellation": "Peg",
+      "spectralType": "B2IV"
+    },
+    {
+      "id": "HR 403",
+      "name": "Ruchbah",
+      "raDegrees": 21.45375,
+      "decDegrees": 60.23527778,
+      "magnitude": 2.68,
+      "constellation": "Cas",
+      "spectralType": "A5III-IVv"
+    },
+    {
+      "id": "HR 4295",
+      "name": "Merak",
+      "raDegrees": 165.46041667,
+      "decDegrees": 56.3825,
+      "magnitude": 2.37,
+      "constellation": "UMa",
+      "spectralType": "A1IV"
+    },
+    {
+      "id": "HR 4554",
+      "name": "Phecda",
+      "raDegrees": 178.4575,
+      "decDegrees": 53.69472222,
+      "magnitude": 2.44,
+      "constellation": "UMa",
+      "spectralType": "A0Ve"
+    },
+    {
+      "id": "HR 4660",
+      "name": "Megrez",
+      "raDegrees": 183.85666667,
+      "decDegrees": 57.0325,
+      "magnitude": 3.31,
+      "constellation": "UMa",
+      "spectralType": "A3V"
+    },
+    {
+      "id": "HR 5054",
+      "name": "Mizar",
+      "raDegrees": 200.98125,
+      "decDegrees": 54.92527778,
+      "magnitude": 2.27,
+      "constellation": "UMa"
+    },
+    {
+      "id": "HR 5235",
+      "name": "Muphrid",
+      "raDegrees": 208.67083333,
+      "decDegrees": 18.39777778,
+      "magnitude": 2.68,
+      "constellation": "Boo",
+      "spectralType": "G0IV"
+    },
+    {
+      "id": "HR 542",
+      "name": "Segin",
+      "raDegrees": 28.59875,
+      "decDegrees": 63.67,
+      "magnitude": 3.38,
+      "constellation": "Cas"
+    },
+    {
+      "id": "HR 5897",
+      "name": "Beta Trianguli Australis",
+      "raDegrees": 238.785,
+      "decDegrees": -63.43055556,
+      "magnitude": 2.85,
+      "constellation": "TrA",
+      "spectralType": "F2III"
+    },
+    {
+      "id": "HR 6056",
+      "name": "Yed Prior",
+      "raDegrees": 243.58583333,
+      "decDegrees": -3.69444444,
+      "magnitude": 2.75,
+      "constellation": "Oph",
+      "spectralType": "M0.5III"
+    },
+    {
+      "id": "HR 6148",
+      "name": "Kornephoros",
+      "raDegrees": 247.55458333,
+      "decDegrees": 21.48944444,
+      "magnitude": 2.77,
+      "constellation": "Her",
+      "spectralType": "G7IIIa"
+    },
+    {
+      "id": "HR 6461",
+      "name": "Beta Arae",
+      "raDegrees": 261.32458333,
+      "decDegrees": -55.52972222,
+      "magnitude": 2.85,
+      "constellation": "Ara",
+      "spectralType": "K3Ib-IIa"
+    },
+    {
+      "id": "HR 6603",
+      "name": "Cebalrai",
+      "raDegrees": 265.86791667,
+      "decDegrees": 4.56722222,
+      "magnitude": 2.78,
+      "constellation": "Oph",
+      "spectralType": "K2III"
+    },
+    {
+      "id": "HR 8322",
+      "name": "Deneb Algedi",
+      "raDegrees": 326.75958333,
+      "decDegrees": -16.12722222,
+      "magnitude": 2.83,
+      "constellation": "Cap",
+      "spectralType": "Amv"
+    },
+    {
+      "id": "HR 8775",
+      "name": "Scheat",
+      "raDegrees": 345.94333333,
+      "decDegrees": 28.08277778,
+      "magnitude": 2.42,
+      "constellation": "Peg",
+      "spectralType": "M2.5II-III"
+    },
+    {
+      "id": "HR 8781",
+      "name": "Markab",
+      "raDegrees": 346.19,
+      "decDegrees": 15.20527778,
+      "magnitude": 2.48,
+      "constellation": "Peg",
+      "spectralType": "B9V"
+    },
+    {
+      "id": "HR 911",
+      "name": "Menkar",
+      "raDegrees": 45.56958333,
+      "decDegrees": 4.08972222,
+      "magnitude": 2.53,
+      "constellation": "Cet",
+      "spectralType": "M1.5IIIa"
+    }
+  ]
+}

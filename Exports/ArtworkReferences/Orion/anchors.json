@@ -1,0 +1,37 @@
+{
+  "id": "Ori",
+  "canvas": [
+    2048,
+    2048
+  ],
+  "origin": "top-left",
+  "anchors": [
+    {
+      "starID": "HIP 27913",
+      "u": 0.115234375,
+      "v": 0.021484375,
+      "name": null,
+      "bayer": "Chi-1",
+      "pixelX": 236.0,
+      "pixelY": 44.0
+    },
+    {
+      "starID": "HIP 27366",
+      "u": 0.642578125,
+      "v": 0.931640625,
+      "name": "Saiph",
+      "bayer": "Kap",
+      "pixelX": 1316.0,
+      "pixelY": 1908.0
+    },
+    {
+      "starID": "HIP 22449",
+      "u": 0.822265625,
+      "v": 0.177734375,
+      "name": "Tabit",
+      "bayer": "Pi-3",
+      "pixelX": 1684.0,
+      "pixelY": 364.0
+    }
+  ]
+}

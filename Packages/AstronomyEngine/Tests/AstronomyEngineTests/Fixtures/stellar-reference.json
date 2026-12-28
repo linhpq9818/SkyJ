@@ -1,0 +1,3432 @@
+{
+  "referenceImplementation": "ERFA C (gmst82/pmat76 v2.0.1; prec76/hd2ae/ry/rz master, revisions 2021/2023; elementary matrix-copy, identity and angle-wrap support)",
+  "referenceFunctions": [
+    "eraGmst82",
+    "eraPmat76",
+    "eraHd2ae"
+  ],
+  "inputFrame": "Mean FK5 J2000.0, fixed catalog directions",
+  "timeScales": "UTC-based JD used as UT1 and TT approximation in both implementations",
+  "catalogSource": "https://rwoconne.github.io/rwoclass/astr1230/table-of-brightest-stars-Cosmobrain.html",
+  "stars": [
+    {
+      "name": "Sirius",
+      "hip": 32349,
+      "rightAscensionHours": 6.752472222222222,
+      "declinationDegrees": -16.71611111111111
+    },
+    {
+      "name": "Polaris",
+      "hip": 11767,
+      "rightAscensionHours": 2.530194444444444,
+      "declinationDegrees": 89.26416666666667
+    },
+    {
+      "name": "Vega",
+      "hip": 91262,
+      "rightAscensionHours": 18.615638888888892,
+      "declinationDegrees": 38.78361111111111
+    },
+    {
+      "name": "Betelgeuse",
+      "hip": 27989,
+      "rightAscensionHours": 5.919527777777778,
+      "declinationDegrees": 7.406944444444445
+    },
+    {
+      "name": "Rigel",
+      "hip": 24436,
+      "rightAscensionHours": 5.242305555555555,
+      "declinationDegrees": -8.201666666666666
+    },
+    {
+      "name": "Antares",
+      "hip": 80763,
+      "rightAscensionHours": 16.490111111111112,
+      "declinationDegrees": -26.431944444444447
+    },
+    {
+      "name": "Canopus",
+      "hip": 30438,
+      "rightAscensionHours": 6.399194444444445,
+      "declinationDegrees": -52.69583333333333
+    }
+  ],
+  "observers": [
+    {
+      "name": "Hanoi",
+      "latitudeDegrees": 21.0285,
+      "longitudeDegrees": 105.8542
+    },
+    {
+      "name": "Ho Chi Minh City",
+      "latitudeDegrees": 10.8231,
+      "longitudeDegrees": 106.6297
+    },
+    {
+      "name": "Greenwich",
+      "latitudeDegrees": 51.4779,
+      "longitudeDegrees": 0.0
+    },
+    {
+      "name": "Sydney",
+      "latitudeDegrees": -33.8688,
+      "longitudeDegrees": 151.2093
+    },
+    {
+      "name": "Equator",
+      "latitudeDegrees": 0.0,
+      "longitudeDegrees": -78.0
+    }
+  ],
+  "dates": [
+    {
+      "utc": "1900-01-01T00:00:00Z",
+      "unixSeconds": -2208988800.0,
+      "julianDate": 2415020.5,
+      "gmstDegrees": 100.1837763983551,
+      "precessionRows": [
+        [
+          0.9997029191085713,
+          0.022352430771647055,
+          0.009718146140088545
+        ],
+        [
+          -0.022352430953121574,
+          0.9997501473040402,
+          -0.00010860955720001188
+        ],
+        [
+          -0.009718145722684165,
+          -0.00010864689921273292,
+          0.9999527718045308
+        ]
+      ]
+    },
+    {
+      "utc": "1950-06-21T18:30:00Z",
+      "unixSeconds": -616311000.0,
+      "julianDate": 2433454.2708333335,
+      "gmstDegrees": 186.88115627733924,
+      "precessionRows": [
+        [
+          0.99992709935386,
+          0.011073767358388243,
+          0.004813278951791676
+        ],
+        [
+          -0.011073767369309746,
+          0.999938683603183,
+          -2.6649268118708434e-05
+        ],
+        [
+          -0.004813278926664896,
+          -2.6653806025892657e-05,
+          0.999988415750677
+        ]
+      ]
+    },
+    {
+      "utc": "1987-04-10T19:21:00Z",
+      "unixSeconds": 545080860.0,
+      "julianDate": 2446896.30625,
+      "gmstDegrees": 128.73787326622835,
+      "precessionRows": [
+        [
+          0.9999951854395187,
+          0.002845958199392207,
+          0.0012367779550655992
+        ],
+        [
+          -0.002845958199439824,
+          0.9999959502512148,
+          -1.7598749169753389e-06
+        ],
+        [
+          -0.0012367779549560278,
+          -1.759951918154248e-06,
+          0.9999992351883039
+        ]
+      ]
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "unixSeconds": 946728000.0,
+      "julianDate": 2451545.0,
+      "gmstDegrees": 280.460618375,
+      "precessionRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "utc": "2026-12-22T15:15:00Z",
+      "unixSeconds": 1797952500.0,
+      "julianDate": 2461397.1354166665,
+      "gmstDegrees": 319.9419722774943,
+      "precessionRows": [
+        [
+          0.9999783712974474,
+          -0.006032227649990943,
+          -0.0026209095526456504
+        ],
+        [
+          0.006032227649030376,
+          0.9999818059180351,
+          -7.905413524055132e-06
+        ],
+        [
+          0.0026209095548564714,
+          -7.90468052885946e-06,
+          0.9999965653794123
+        ]
+      ]
+    },
+    {
+      "utc": "2050-02-28T00:00:00Z",
+      "unixSeconds": 2529619200.0,
+      "julianDate": 2469865.5,
+      "gmstDegrees": 158.01329002084665,
+      "precessionRows": [
+        [
+          0.9999252028594084,
+          -0.011217793941404092,
+          -0.004873375181456064
+        ],
+        [
+          0.011217793929918986,
+          0.9999370781964231,
+          -2.733763826928052e-05
+        ],
+        [
+          0.004873375207893089,
+          -2.733292503664822e-05,
+          0.9999881246629854
+        ]
+      ]
+    },
+    {
+      "utc": "2100-12-31T23:30:00Z",
+      "unixSeconds": 4133979000.0,
+      "julianDate": 2488434.4791666665,
+      "gmstDegrees": 92.9789983061731,
+      "precessionRows": [
+        [
+          0.9996966832635635,
+          -0.02258948899350425,
+          -0.009811037602758938
+        ],
+        [
+          0.022589488804730204,
+          0.999744818795273,
+          -0.00011084921132407934
+        ],
+        [
+          0.00981103803740299,
+          -0.00011081073518724613,
+          0.9999518644682901
+        ]
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "dateIndex": 0,
+      "observerIndex": 0,
+      "starIndex": 0,
+      "altitudeDegrees": -20.313004378308907,
+      "azimuthDegrees": 259.37962520378863,
+      "hourAngleDegrees": 105.86795680244833,
+      "direction": [
+        -0.9217453590726645,
+        -0.1728392370702229,
+        -0.3471485145539124
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 0,
+      "starIndex": 1,
+      "altitudeDegrees": 19.807691066783935,
+      "azimuthDegrees": 0.12137575253758398,
+      "hourAngleDegrees": -174.6555097369769,
+      "direction": [
+        0.0019930701164998007,
+        0.940833179115924,
+        0.33886421579466647
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 0,
+      "starIndex": 2,
+      "altitudeDegrees": 26.4319658847563,
+      "azimuthDegrees": 56.15682478279,
+      "hourAngleDegrees": -72.3572741998604,
+      "direction": [
+        0.7437407202387138,
+        0.4987030363211708,
+        0.4451348364516576
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 0,
+      "starIndex": 3,
+      "altitudeDegrees": -23.386420190636525,
+      "azimuthDegrees": 288.4427846048112,
+      "hourAngleDegrees": 118.59815876958284,
+      "direction": [
+        -0.8707080565333657,
+        0.2903683339906913,
+        -0.39693036026910283
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 0,
+      "starIndex": 4,
+      "altitudeDegrees": -38.915722553401835,
+      "azimuthDegrees": 276.384398282208,
+      "hourAngleDegrees": 128.60515288586086,
+      "direction": [
+        -0.7732453877838956,
+        0.08652016867294329,
+        -0.6281765919578175
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 0,
+      "starIndex": 5,
+      "altitudeDegrees": 29.017764263324096,
+      "azimuthDegrees": 138.96979355024595,
+      "hourAngleDegrees": -39.78006540858357,
+      "direction": [
+        0.574051372164071,
+        -0.6596678484936539,
+        0.4850807683059605
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 0,
+      "starIndex": 6,
+      "altitudeDegrees": -28.982328721415918,
+      "azimuthDegrees": 220.48981211249276,
+      "hourAngleDegrees": 110.60437937021716,
+      "direction": [
+        -0.567998858115731,
+        -0.6652807193630667,
+        -0.48453984523771226
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 1,
+      "starIndex": 0,
+      "altitudeDegrees": -18.86037267997132,
+      "azimuthDegrees": 255.97874380818098,
+      "hourAngleDegrees": 106.64345680244836,
+      "direction": [
+        -0.9181147411089997,
+        -0.2292735340947216,
+        -0.3232630024021787
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 1,
+      "starIndex": 1,
+      "altitudeDegrees": 9.603963844626318,
+      "azimuthDegrees": 0.13256344739480114,
+      "hourAngleDegrees": -173.88000973697683,
+      "direction": [
+        0.0022812393606865163,
+        0.985981858275054,
+        0.16683695963260226
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 1,
+      "starIndex": 2,
+      "altitudeDegrees": 21.075587564465188,
+      "azimuthDegrees": 52.51893715028584,
+      "hourAngleDegrees": -71.58177419986038,
+      "direction": [
+        0.7404711311660749,
+        0.56779474502594,
+        0.3595992650584279
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 1,
+      "starIndex": 3,
+      "altitudeDegrees": -26.976794041370223,
+      "azimuthDegrees": 284.1361072662664,
+      "hourAngleDegrees": 119.37365876958285,
+      "direction": [
+        -0.8642035673268403,
+        0.21765199811316352,
+        -0.453629586708044
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 1,
+      "starIndex": 4,
+      "altitudeDegrees": -40.075122982624,
+      "azimuthDegrees": 268.1882154715581,
+      "hourAngleDegrees": 129.38065288586094,
+      "direction": [
+        -0.7648184579015971,
+        -0.024192851670403158,
+        -0.6437914510003041
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 1,
+      "starIndex": 5,
+      "altitudeDegrees": 37.002788252269184,
+      "azimuthDegrees": 135.00334871557328,
+      "hourAngleDegrees": -39.004565408583545,
+      "direction": [
+        0.5646668697848392,
+        -0.5647328788096404,
+        0.6018538873836137
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 1,
+      "starIndex": 6,
+      "altitudeDegrees": -21.501944827951704,
+      "azimuthDegrees": 217.3961993026524,
+      "hourAngleDegrees": 111.37987937021717,
+      "direction": [
+        -0.565056564301503,
+        -0.7391649204286728,
+        -0.36653280828249907
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 2,
+      "starIndex": 0,
+      "altitudeDegrees": 21.909649201567508,
+      "azimuthDegrees": 180.01420885713085,
+      "hourAngleDegrees": 0.01375680244833942,
+      "direction": [
+        -0.00023007977259572744,
+        -0.9277733972142934,
+        0.37314403450242517
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 2,
+      "starIndex": 1,
+      "altitudeDegrees": 51.68551956366994,
+      "azimuthDegrees": 358.05530466304447,
+      "hourAngleDegrees": 79.49029026302308,
+      "direction": [
+        -0.021038819845033765,
+        0.6196202724314909,
+        0.7846197079168057
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 2,
+      "starIndex": 2,
+      "altitudeDegrees": 0.1897448985473931,
+      "azimuthDegrees": 1.3957725674339099,
+      "hourAngleDegrees": -178.2114741998604,
+      "direction": [
+        0.024358283922451616,
+        0.9996978077723988,
+        0.0033116671652321595
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 2,
+      "starIndex": 3,
+      "altitudeDegrees": 44.67152858387393,
+      "azimuthDegrees": 197.91579949880972,
+      "hourAngleDegrees": 12.743958769582836,
+      "direction": [
+        -0.21876292678277315,
+        -0.6766650308414328,
+        0.7030414055386766
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 2,
+      "starIndex": 4,
+      "altitudeDegrees": 27.07433735831623,
+      "azimuthDegrees": 205.45186261665683,
+      "hourAngleDegrees": 22.750952885860897,
+      "direction": [
+        -0.38265894367584496,
+        -0.8039988348572642,
+        0.455146137381224
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 2,
+      "starIndex": 5,
+      "altitudeDegrees": -53.78377332053116,
+      "azimuthDegrees": 58.997822684957754,
+      "hourAngleDegrees": -145.63426540858356,
+      "direction": [
+        0.5064321769937937,
+        0.3043213451730906,
+        -0.8067930149532576
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 2,
+      "starIndex": 6,
+      "altitudeDegrees": -14.195028318044594,
+      "azimuthDegrees": 182.9711915209269,
+      "hourAngleDegrees": 4.750179370217156,
+      "direction": [
+        -0.05025117432911958,
+        -0.9681634005975772,
+        -0.24522326403071854
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 3,
+      "starIndex": 0,
+      "altitudeDegrees": -32.55216204321119,
+      "azimuthDegrees": 213.18094783128203,
+      "hourAngleDegrees": 151.22305680244833,
+      "direction": [
+        -0.46130754542786906,
+        -0.7054636968093762,
+        -0.5380672086416
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 3,
+      "starIndex": 1,
+      "altitudeDegrees": -34.64003592182411,
+      "azimuthDegrees": 1.153207130213316,
+      "hourAngleDegrees": -129.30040973697692,
+      "direction": [
+        0.016558372549184006,
+        0.8225727389095854,
+        -0.5684187800392466
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 3,
+      "starIndex": 2,
+      "altitudeDegrees": 13.235144860059924,
+      "azimuthDegrees": 21.346764552413113,
+      "hourAngleDegrees": -27.002174199860402,
+      "direction": [
+        0.3543429135614237,
+        0.9066553404932152,
+        0.2289480141078615
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 3,
+      "starIndex": 3,
+      "altitudeDegrees": -59.6557270558543,
+      "azimuthDegrees": 212.8618383191504,
+      "hourAngleDegrees": 163.95325876958282,
+      "direction": [
+        -0.27412623432240874,
+        -0.4243541187878051,
+        -0.8630054400315453
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 3,
+      "starIndex": 4,
+      "altitudeDegrees": -47.42641797552304,
+      "azimuthDegrees": 188.85238535093262,
+      "hourAngleDegrees": 173.96025288586085,
+      "direction": [
+        -0.1041117323148416,
+        -0.6684776584172806,
+        -0.7364091032784374
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 3,
+      "starIndex": 5,
+      "altitudeDegrees": 80.9520638715458,
+      "azimuthDegrees": 326.3417066225699,
+      "hourAngleDegrees": 5.575034591416425,
+      "direction": [
+        -0.08715999313642524,
+        0.13089721169800916,
+        0.9875571150906386
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 3,
+      "starIndex": 6,
+      "altitudeDegrees": -0.984553480551002,
+      "azimuthDegrees": 194.314395972109,
+      "hourAngleDegrees": 155.95947937021714,
+      "direction": [
+        -0.24720597509360664,
+        -0.9688105879881994,
+        -0.017182854244230484
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 4,
+      "starIndex": 0,
+      "altitudeDegrees": 11.50530133441681,
+      "azimuthDegrees": 106.96330180007457,
+      "hourAngleDegrees": -77.98624319755167,
+      "direction": [
+        0.9372723211439815,
+        -0.28589659350264285,
+        0.19945860182242758
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 4,
+      "starIndex": 1,
+      "altitudeDegrees": 1.2256817786052443,
+      "azimuthDegrees": 359.9681073802983,
+      "hourAngleDegrees": 1.4902902630231045,
+      "direction": [
+        -0.0005565038326868734,
+        0.9997710411034485,
+        0.021390551054397983
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 4,
+      "starIndex": 2,
+      "altitudeDegrees": -10.720108494140284,
+      "azimuthDegrees": 309.5182966394477,
+      "hourAngleDegrees": 103.78852580013962,
+      "direction": [
+        -0.757958246173879,
+        0.6252191882611443,
+        -0.18601146117133044
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 4,
+      "starIndex": 3,
+      "altitudeDegrees": 24.52489052987414,
+      "azimuthDegrees": 81.87393712517915,
+      "hourAngleDegrees": -65.25604123041715,
+      "direction": [
+        0.900646341982941,
+        0.12859897036272688,
+        0.4150885104340925
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 4,
+      "starIndex": 4,
+      "altitudeDegrees": 34.333946822197454,
+      "azimuthDegrees": 100.08874939807097,
+      "hourAngleDegrees": -55.24904711413911,
+      "direction": [
+        0.8129959687222761,
+        -0.14465193932152318,
+        0.5640153998711829
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 4,
+      "starIndex": 5,
+      "altitudeDegrees": -40.49183430142777,
+      "azimuthDegrees": 234.4954702730455,
+      "hourAngleDegrees": 136.36573459141644,
+      "direction": [
+        -0.6190987275539169,
+        -0.44167268261761483,
+        -0.6493396699497733
+      ]
+    },
+    {
+      "dateIndex": 0,
+      "observerIndex": 4,
+      "starIndex": 6,
+      "altitudeDegrees": 10.071890395655284,
+      "azimuthDegrees": 143.83140387397935,
+      "hourAngleDegrees": -73.24982062978283,
+      "direction": [
+        0.5810683342461055,
+        -0.7948429288065328,
+        0.17488370267897807
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 0,
+      "starIndex": 0,
+      "altitudeDegrees": -77.83739975648811,
+      "azimuthDegrees": 70.99883502140176,
+      "hourAngleDegrees": -167.99839448553456,
+      "direction": [
+        0.1992068356849876,
+        0.06859694495271909,
+        -0.977553628073431
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 0,
+      "starIndex": 1,
+      "altitudeDegrees": 20.94808546156767,
+      "azimuthDegrees": 1.0342547791157486,
+      "hourAngleDegrees": -94.57503781208392,
+      "direction": [
+        0.016857140403791666,
+        0.9337526035981215,
+        0.35752190435151804
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 0,
+      "starIndex": 2,
+      "altitudeDegrees": 68.62710127472646,
+      "azimuthDegrees": 329.0190914966101,
+      "hourAngleDegrees": 13.91657520303981,
+      "direction": [
+        -0.18759449578883805,
+        0.3124454463914416,
+        0.9312283007828878
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 0,
+      "starIndex": 3,
+      "altitudeDegrees": -52.68514634467704,
+      "azimuthDegrees": 42.94718285609616,
+      "hourAngleDegrees": -155.38724236961679,
+      "direction": [
+        0.41301486130557474,
+        0.4437235857278607,
+        -0.7953163545467594
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 0,
+      "starIndex": 4,
+      "altitudeDegrees": -54.194319437335,
+      "azimuthDegrees": 74.3407617010172,
+      "hourAngleDegrees": -145.30379333232733,
+      "direction": [
+        0.5633238198442388,
+        0.15791084346279602,
+        -0.8110058196541896
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 0,
+      "starIndex": 5,
+      "altitudeDegrees": 24.86735024240031,
+      "azimuthDegrees": 225.4268247814286,
+      "hourAngleDegrees": 46.14405685786749,
+      "direction": [
+        -0.6463078760716686,
+        -0.6367495657131632,
+        0.4205188698403755
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 0,
+      "starIndex": 6,
+      "altitudeDegrees": -55.74806099564077,
+      "azimuthDegrees": 161.61392003216577,
+      "hourAngleDegrees": -162.97796234378245,
+      "direction": [
+        0.17752790811161728,
+        -0.5341017844006768,
+        -0.8265707022037051
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 1,
+      "starIndex": 0,
+      "altitudeDegrees": -76.29029035058362,
+      "azimuthDegrees": 116.62462996361077,
+      "hourAngleDegrees": -167.22289448553454,
+      "direction": [
+        0.21187140789212472,
+        -0.10621123934475278,
+        -0.9715089701874402
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 1,
+      "starIndex": 1,
+      "altitudeDegrees": 10.757333815547659,
+      "azimuthDegrees": 0.9841429355546256,
+      "hourAngleDegrees": -93.7995378120839,
+      "direction": [
+        0.016873853205837827,
+        0.9822815940205937,
+        0.1866497873729018
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 1,
+      "starIndex": 2,
+      "altitudeDegrees": 59.1569570355753,
+      "azimuthDegrees": 337.30304043381705,
+      "hourAngleDegrees": 14.692075203039831,
+      "direction": [
+        -0.1978243006435676,
+        0.4729847124216873,
+        0.8585749867601881
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 1,
+      "starIndex": 3,
+      "altitudeDegrees": -58.84598501930529,
+      "azimuthDegrees": 55.271060204161046,
+      "hourAngleDegrees": -154.61174236961676,
+      "direction": [
+        0.42517946393700723,
+        0.29472605330930307,
+        -0.8557797479182135
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 1,
+      "starIndex": 4,
+      "altitudeDegrees": -54.944007723228346,
+      "azimuthDegrees": 88.97499735354471,
+      "hourAngleDegrees": -144.5282933323273,
+      "direction": [
+        0.574284768932352,
+        0.010274861736082927,
+        -0.8185911258916868
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 1,
+      "starIndex": 5,
+      "altitudeDegrees": 31.20058249531152,
+      "azimuthDegrees": 229.9386245400384,
+      "hourAngleDegrees": 46.91955685786751,
+      "direction": [
+        -0.6546536650532724,
+        -0.5505157461782378,
+        0.5180357053738052
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 1,
+      "starIndex": 6,
+      "altitudeDegrees": -45.76219426908301,
+      "azimuthDegrees": 164.59165790953628,
+      "hourAngleDegrees": -162.20246234378243,
+      "direction": [
+        0.1853599619611835,
+        -0.672562602533153,
+        -0.7164504380454942
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 2,
+      "starIndex": 0,
+      "altitudeDegrees": -10.617634536441622,
+      "azimuthDegrees": 256.5297742067461,
+      "hourAngleDegrees": 86.14740551446543,
+      "direction": [
+        -0.9558407752548068,
+        -0.22895179314733,
+        -0.18425387044757582
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 2,
+      "starIndex": 1,
+      "altitudeDegrees": 50.5686438413377,
+      "azimuthDegrees": 359.4675139672796,
+      "hourAngleDegrees": 159.57076218791607,
+      "direction": [
+        -0.005902797742213689,
+        0.635125881228838,
+        0.7723860899654438
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 2,
+      "starIndex": 2,
+      "altitudeDegrees": 28.24054681619981,
+      "azimuthDegrees": 62.235685058301634,
+      "hourAngleDegrees": -91.9376247969602,
+      "direction": [
+        0.7795440058188173,
+        0.41038665031982413,
+        0.4731743233008593
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 2,
+      "starIndex": 3,
+      "altitudeDegrees": 0.38457028848667574,
+      "azimuthDegrees": 281.4407912947719,
+      "hourAngleDegrees": 98.75855763038322,
+      "direction": [
+        -0.9801081276319373,
+        0.19835071878925908,
+        0.00671196734216151
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 2,
+      "starIndex": 4,
+      "altitudeDegrees": -18.145042211295188,
+      "azimuthDegrees": 279.730205930823,
+      "hourAngleDegrees": 108.84200666767266,
+      "direction": [
+        -0.9366010833663154,
+        0.16060439742148716,
+        -0.31142356713313335
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 2,
+      "starIndex": 5,
+      "altitudeDegrees": -3.748774803005329,
+      "azimuthDegrees": 129.14042249552662,
+      "hourAngleDegrees": -59.71014314213251,
+      "direction": [
+        0.7739417313284601,
+        -0.6298725409776227,
+        -0.06538179127783818
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 2,
+      "starIndex": 6,
+      "altitudeDegrees": -39.03416878930667,
+      "azimuthDegrees": 231.3112265028247,
+      "hourAngleDegrees": 91.16783765621754,
+      "direction": [
+        -0.6063104860450395,
+        -0.4855512744214626,
+        -0.6297837362297645
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 3,
+      "starIndex": 0,
+      "altitudeDegrees": -15.62063253359463,
+      "azimuthDegrees": 123.11026195996065,
+      "hourAngleDegrees": -122.64329448553457,
+      "direction": [
+        0.8066839227482331,
+        -0.5260765376878882,
+        -0.26926664344817497
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 3,
+      "starIndex": 1,
+      "altitudeDegrees": -33.23279317774715,
+      "azimuthDegrees": 0.877187731604966,
+      "hourAngleDegrees": -49.21993781208388,
+      "direction": [
+        0.012805405654381884,
+        0.8363527530947854,
+        -0.5480420549344727
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 3,
+      "starIndex": 2,
+      "altitudeDegrees": -1.021480169829258,
+      "azimuthDegrees": 317.8877082666634,
+      "hourAngleDegrees": 59.2716752030398,
+      "direction": [
+        -0.6704792123530191,
+        0.7417141059995385,
+        -0.017827247790406786
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 3,
+      "starIndex": 3,
+      "altitudeDegrees": -20.721515585825017,
+      "azimuthDegrees": 95.05273413561538,
+      "hourAngleDegrees": -110.03214236961679,
+      "direction": [
+        0.931676664885348,
+        -0.08237528018368744,
+        -0.3538260947453905
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 3,
+      "starIndex": 4,
+      "altitudeDegrees": -3.5502850259649663,
+      "azimuthDegrees": 102.41238139983922,
+      "hourAngleDegrees": -99.94869333232734,
+      "direction": [
+        0.9747515463066163,
+        -0.2145338598403679,
+        -0.06192451820445448
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 3,
+      "starIndex": 5,
+      "altitudeDegrees": 13.159345586242027,
+      "azimuthDegrees": 246.94892410051776,
+      "hourAngleDegrees": 91.49915685786748,
+      "direction": [
+        -0.8959935024810376,
+        -0.38126967484645047,
+        0.22766000648828286
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 3,
+      "starIndex": 6,
+      "altitudeDegrees": 12.102325721380412,
+      "azimuthDegrees": 146.66540330633688,
+      "hourAngleDegrees": -117.62286234378247,
+      "direction": [
+        0.5373140039041682,
+        -0.8169070194353459,
+        0.20965825241504532
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 4,
+      "starIndex": 0,
+      "altitudeDegrees": 71.5022769809797,
+      "azimuthDegrees": 205.3364256237161,
+      "hourAngleDegrees": 8.147405514465428,
+      "direction": [
+        -0.1357688614291428,
+        -0.286749273555076,
+        0.9483362644030178
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 4,
+      "starIndex": 1,
+      "altitudeDegrees": 0.14203353373950003,
+      "azimuthDegrees": 359.0414887835371,
+      "hourAngleDegrees": 81.5707621879161,
+      "direction": [
+        -0.016728344936306785,
+        0.9998569984158914,
+        0.002478950273051129
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 4,
+      "starIndex": 2,
+      "altitudeDegrees": -50.17393766720103,
+      "azimuthDegrees": 12.285601853689768,
+      "hourAngleDegrees": -169.93762479696016,
+      "direction": [
+        0.1362799964152192,
+        0.6257920004733974,
+        -0.7679922751698556
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 4,
+      "starIndex": 3,
+      "altitudeDegrees": 68.01702718588902,
+      "azimuthDegrees": 290.1236075420444,
+      "hourAngleDegrees": 20.758557630383216,
+      "direction": [
+        -0.35147908993047383,
+        0.1287873201152668,
+        0.9272951393807549
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 4,
+      "starIndex": 4,
+      "altitudeDegrees": 58.1772230098803,
+      "azimuthDegrees": 254.19445172418074,
+      "hourAngleDegrees": 30.842006667672685,
+      "direction": [
+        -0.5073574986457838,
+        -0.14362076663977966,
+        0.849683143270299
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 4,
+      "starIndex": 5,
+      "altitudeDegrees": -41.532008275113434,
+      "azimuthDegrees": 126.32613653408261,
+      "hourAngleDegrees": -137.7101431421325,
+      "direction": [
+        0.6031039467299586,
+        -0.44344760403539735,
+        -0.6630383487506682
+      ]
+    },
+    {
+      "dateIndex": 1,
+      "observerIndex": 4,
+      "starIndex": 6,
+      "altitudeDegrees": 36.191885691463234,
+      "azimuthDegrees": 189.85636647235205,
+      "hourAngleDegrees": 13.167837656217555,
+      "direction": [
+        -0.13814884799365337,
+        -0.7951319559068365,
+        0.5904913788479853
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 0,
+      "starIndex": 0,
+      "altitudeDegrees": -45.884227166338405,
+      "azimuthDegrees": 267.37293169330053,
+      "hourAngleDegrees": 133.44718576153068,
+      "direction": [
+        -0.695378868682417,
+        -0.03190617274485303,
+        -0.7179346941963017
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 0,
+      "starIndex": 1,
+      "altitudeDegrees": 20.282863378951607,
+      "azimuthDegrees": 0.28839364830933994,
+      "hourAngleDegrees": -160.05316400253577,
+      "direction": [
+        0.004721289852848003,
+        0.9379807756650664,
+        0.3466551224270105
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 0,
+      "starIndex": 2,
+      "altitudeDegrees": 48.02514496046199,
+      "azimuthDegrees": 54.84359959280123,
+      "hourAngleDegrees": -44.53564890029658,
+      "direction": [
+        0.5468033124546516,
+        0.3851044894915683,
+        0.7434384101336567
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 0,
+      "starIndex": 3,
+      "altitudeDegrees": -46.12582463807518,
+      "azimuthDegrees": 306.8041143265177,
+      "hourAngleDegrees": 145.9714270575549,
+      "direction": [
+        -0.5549386722122617,
+        0.41520932149766876,
+        -0.7208635719917726
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 0,
+      "starIndex": 4,
+      "altitudeDegrees": -63.63130731697997,
+      "azimuthDegrees": 295.51859034326196,
+      "hourAngleDegrees": 156.11053238138186,
+      "direction": [
+        -0.4008172950101441,
+        0.19133970494886537,
+        -0.8959545821808337
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 0,
+      "starIndex": 5,
+      "altitudeDegrees": 41.0282687454567,
+      "azimuthDegrees": 165.03238517799386,
+      "hourAngleDegrees": -12.564065210672716,
+      "direction": [
+        0.19483751054352286,
+        -0.7287909714375197,
+        0.656431309762384
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 0,
+      "starIndex": 6,
+      "altitudeDegrees": -45.257973783203155,
+      "azimuthDegrees": 214.65395624249973,
+      "hourAngleDegrees": 138.67472608568943,
+      "direction": [
+        -0.4002597001348762,
+        -0.5790420894874129,
+        -0.7102833456093349
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 1,
+      "starIndex": 0,
+      "altitudeDegrees": -45.243714501118006,
+      "azimuthDegrees": 257.1285057702676,
+      "hourAngleDegrees": 134.2226857615307,
+      "direction": [
+        -0.6864002918287416,
+        -0.1568472830681253,
+        -0.7101081390686672
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 1,
+      "starIndex": 1,
+      "altitudeDegrees": 10.081306494783528,
+      "azimuthDegrees": 0.2849745844787302,
+      "hourAngleDegrees": -159.27766400253577,
+      "direction": [
+        0.004896931681395299,
+        0.984548165216889,
+        0.1750455095915488
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 1,
+      "starIndex": 2,
+      "altitudeDegrees": 42.118308870519684,
+      "azimuthDegrees": 46.63220076873597,
+      "hourAngleDegrees": -43.760148900296564,
+      "direction": [
+        0.5392315132212213,
+        0.5093521367778471,
+        0.6706636831594456
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 1,
+      "starIndex": 3,
+      "altitudeDegrees": -52.21615651802035,
+      "azimuthDegrees": 297.4377732355592,
+      "hourAngleDegrees": 146.74692705755493,
+      "direction": [
+        -0.5437644715280131,
+        0.28231569268284024,
+        -0.7903278112080256
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 1,
+      "starIndex": 4,
+      "altitudeDegrees": -67.06208278141621,
+      "azimuthDegrees": 274.4991866843392,
+      "hourAngleDegrees": 156.88603238138188,
+      "direction": [
+        -0.3885325029920299,
+        0.030572621754467275,
+        -0.9209276892991146
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 1,
+      "starIndex": 5,
+      "altitudeDegrees": 51.048892868598074,
+      "azimuthDegrees": 163.07758002363417,
+      "hourAngleDegrees": -11.788565210672695,
+      "direction": [
+        0.1829873236778764,
+        -0.6014359914332531,
+        0.7776827036664169
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 1,
+      "starIndex": 6,
+      "altitudeDegrees": -36.994094520204364,
+      "azimuthDegrees": 209.5630382659713,
+      "hourAngleDegrees": 139.45022608568945,
+      "direction": [
+        -0.3940620680525749,
+        -0.6947178123587184,
+        -0.6017327045405164
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 2,
+      "starIndex": 0,
+      "altitudeDegrees": 17.68826277360826,
+      "azimuthDegrees": 207.75299204149474,
+      "hourAngleDegrees": 27.592985761530677,
+      "direction": [
+        -0.44364603824087967,
+        -0.8431255683678882,
+        0.30383789875112266
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 2,
+      "starIndex": 1,
+      "altitudeDegrees": 51.4144597016073,
+      "azimuthDegrees": 358.7317539622407,
+      "hourAngleDegrees": 94.09263599746424,
+      "direction": [
+        -0.013804124480791833,
+        0.6235295611269889,
+        0.7816778956501862
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 2,
+      "starIndex": 2,
+      "altitudeDegrees": 3.8864377390329112,
+      "azimuthDegrees": 22.712370513532303,
+      "hourAngleDegrees": -150.38984890029658,
+      "direction": [
+        0.3852173083565321,
+        0.9203334258683736,
+        0.06777913079946592
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 2,
+      "starIndex": 3,
+      "altitudeDegrees": 34.97019923647503,
+      "azimuthDegrees": 231.2391191279984,
+      "hourAngleDegrees": 40.11722705755491,
+      "direction": [
+        -0.638979127341878,
+        -0.5130345097093075,
+        0.5731503002430884
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 2,
+      "starIndex": 4,
+      "altitudeDegrees": 16.39828121968606,
+      "azimuthDegrees": 232.49406712677728,
+      "hourAngleDegrees": 50.25633238138187,
+      "direction": [
+        -0.7610211892218868,
+        -0.5840773073087718,
+        0.2823126788549174
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 2,
+      "starIndex": 5,
+      "altitudeDegrees": -37.83600911071134,
+      "azimuthDegrees": 85.89617342240511,
+      "hourAngleDegrees": -118.41826521067271,
+      "direction": [
+        0.787744693092678,
+        0.056519122901785894,
+        -0.6134035272565159
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 2,
+      "starIndex": 6,
+      "altitudeDegrees": -17.75822449906509,
+      "azimuthDegrees": 200.18029276126757,
+      "hourAngleDegrees": 32.82052608568942,
+      "direction": [
+        -0.32853800100068026,
+        -0.8938887892441411,
+        -0.3050010071493546
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 3,
+      "starIndex": 0,
+      "altitudeDegrees": -39.41598459621995,
+      "azimuthDegrees": 181.48497695041272,
+      "hourAngleDegrees": 178.80228576153067,
+      "direction": [
+        -0.02002067373917901,
+        -0.7722970040727231,
+        -0.6349460686730217
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 3,
+      "starIndex": 1,
+      "altitudeDegrees": -34.19706928963657,
+      "azimuthDegrees": 0.8710233188117857,
+      "hourAngleDegrees": -114.69806400253576,
+      "direction": [
+        0.012573417542648627,
+        0.8270137502633365,
+        -0.5620410714944861
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 3,
+      "starIndex": 2,
+      "altitudeDegrees": 17.35492108886134,
+      "azimuthDegrees": 359.33065819372536,
+      "hourAngleDegrees": 0.8194510997034093,
+      "direction": [
+        -0.011150135363312942,
+        0.9544101811942715,
+        0.2982899269403808
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 3,
+      "starIndex": 3,
+      "altitudeDegrees": -61.54388058961704,
+      "azimuthDegrees": 155.8738602899566,
+      "hourAngleDegrees": -168.6734729424451,
+      "direction": [
+        0.19476198712092058,
+        -0.4348635023617359,
+        -0.8791822920682576
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 3,
+      "starIndex": 4,
+      "altitudeDegrees": -43.24779612544912,
+      "azimuthDegrees": 150.18251167854226,
+      "hourAngleDegrees": -158.53436761861815,
+      "direction": [
+        0.3621874152641008,
+        -0.6319675142156114,
+        -0.6851549731268474
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 3,
+      "starIndex": 5,
+      "altitudeDegrees": 60.81143262910165,
+      "azimuthDegrees": 275.92806860367784,
+      "hourAngleDegrees": 32.79103478932728,
+      "direction": [
+        -0.4850774934570168,
+        0.05036806695875227,
+        0.8730194059540123
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 3,
+      "starIndex": 6,
+      "altitudeDegrees": -3.3712936170509424,
+      "azimuthDegrees": 177.55436766990323,
+      "hourAngleDegrees": -175.97017391431058,
+      "direction": [
+        0.042597529776042864,
+        -0.997360154661712,
+        -0.05880622713748185
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 4,
+      "starIndex": 0,
+      "altitudeDegrees": 37.62141442547388,
+      "azimuthDegrees": 111.27532024469059,
+      "hourAngleDegrees": -50.40701423846931,
+      "direction": [
+        0.7380806568557788,
+        -0.28739943440115057,
+        0.6104412413011107
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 4,
+      "starIndex": 1,
+      "altitudeDegrees": 0.7618910260832312,
+      "azimuthDegrees": 359.78018403644677,
+      "hourAngleDegrees": 16.09263599746424,
+      "direction": [
+        -0.0038361637136583846,
+        0.9999042307035854,
+        0.013297115064305217
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 4,
+      "starIndex": 2,
+      "altitudeDegrees": -31.179921087747516,
+      "azimuthDegrees": 317.0511334035321,
+      "hourAngleDegrees": 131.61015109970344,
+      "direction": [
+        -0.5829221544181719,
+        0.6262270247128248,
+        -0.5177272210419307
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 4,
+      "starIndex": 3,
+      "altitudeDegrees": 51.50712538378417,
+      "azimuthDegrees": 78.04890696896028,
+      "hourAngleDegrees": -37.8827729424451,
+      "direction": [
+        0.6089262332192856,
+        0.12888810950992927,
+        0.7826855675968023
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 4,
+      "starIndex": 4,
+      "altitudeDegrees": 61.158318390567146,
+      "azimuthDegrees": 107.23153934294236,
+      "hourAngleDegrees": -27.74366761861814,
+      "direction": [
+        0.46073913375377035,
+        -0.14290055735454976,
+        0.875955981391522
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 4,
+      "starIndex": 5,
+      "altitudeDegrees": -59.22176043093761,
+      "azimuthDegrees": 209.6518123744779,
+      "hourAngleDegrees": 163.5817347893273,
+      "direction": [
+        -0.2531605036008454,
+        -0.44470624097330613,
+        -0.8591543043341854
+      ]
+    },
+    {
+      "dateIndex": 2,
+      "observerIndex": 4,
+      "starIndex": 6,
+      "altitudeDegrees": 25.294232895423892,
+      "azimuthDegrees": 151.60518497376694,
+      "hourAngleDegrees": -45.179473914310584,
+      "direction": [
+        0.42995203126129095,
+        -0.7953516709315124,
+        0.4272668608267451
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 0,
+      "starIndex": 0,
+      "altitudeDegrees": 7.38756984164076,
+      "azimuthDegrees": 111.13557815612492,
+      "hourAngleDegrees": -74.9722649583333,
+      "direction": [
+        0.9249872980780829,
+        -0.3575829490194812,
+        0.1285804532763015
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 0,
+      "starIndex": 1,
+      "altitudeDegrees": 21.749130483232932,
+      "azimuthDegrees": 0.15981135104918348,
+      "hourAngleDegrees": -11.638098291666635,
+      "direction": [
+        0.0025906797498402726,
+        0.9288115633101833,
+        0.37054334191795574
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 0,
+      "starIndex": 2,
+      "altitudeDegrees": 0.6337609889146744,
+      "azimuthDegrees": 311.8252942961373,
+      "hourAngleDegrees": 107.08023504166664,
+      "direction": [
+        -0.7451360875820157,
+        0.6668207146414824,
+        0.01106099037109039
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 0,
+      "starIndex": 3,
+      "altitudeDegrees": 28.29254401865435,
+      "azimuthDegrees": 92.87061885931986,
+      "hourAngleDegrees": -62.478098291666626,
+      "direction": [
+        0.8794341128577396,
+        -0.044098092954882616,
+        0.47397362726196374
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 0,
+      "starIndex": 4,
+      "altitudeDegrees": 30.898587684364355,
+      "azimuthDegrees": 114.09064688363641,
+      "hourAngleDegrees": -52.319764958333295,
+      "direction": [
+        0.7833397135639525,
+        -0.3502513369588004,
+        0.513520100981566
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 0,
+      "starIndex": 5,
+      "altitudeDegrees": -52.202615962669306,
+      "azimuthDegrees": 253.59201475638585,
+      "hourAngleDegrees": 138.96315170833333,
+      "direction": [
+        -0.5879115706838558,
+        -0.17312082264734133,
+        -0.7901829951485602
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 0,
+      "starIndex": 6,
+      "altitudeDegrees": -5.101503912618562,
+      "azimuthDegrees": 145.21033444482651,
+      "hourAngleDegrees": -69.67309829166665,
+      "direction": [
+        0.5683052848537021,
+        -0.8179989354231816,
+        -0.08892044114765878
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 1,
+      "starIndex": 0,
+      "altitudeDegrees": 11.664242089543588,
+      "azimuthDegrees": 109.78432581800146,
+      "hourAngleDegrees": -74.19676495833328,
+      "direction": [
+        0.9215415268366314,
+        -0.33149061368461424,
+        0.20217612953711456
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 1,
+      "starIndex": 1,
+      "altitudeDegrees": 11.545715760644091,
+      "azimuthDegrees": 0.14153119468465397,
+      "hourAngleDegrees": -10.862598291666615,
+      "direction": [
+        0.002420199467673187,
+        0.9797623297516743,
+        0.20014974352746007
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 1,
+      "starIndex": 2,
+      "altitudeDegrees": -6.727347378046475,
+      "azimuthDegrees": 311.6590846521127,
+      "hourAngleDegrees": 107.85573504166665,
+      "direction": [
+        -0.741969051993308,
+        0.6601204660529184,
+        -0.11714476591905344
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 1,
+      "starIndex": 3,
+      "altitudeDegrees": 29.073938305486774,
+      "azimuthDegrees": 87.48511766026847,
+      "hourAngleDegrees": -61.702598291666604,
+      "direction": [
+        0.8731515685378453,
+        0.038349853183296236,
+        0.48593788401473725
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 1,
+      "starIndex": 4,
+      "altitudeDegrees": 35.29676095278307,
+      "azimuthDegrees": 108.25822269845666,
+      "hourAngleDegrees": -51.54426495833328,
+      "direction": [
+        0.7750794899620591,
+        -0.2557062209255395,
+        0.5778114855384354
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 1,
+      "starIndex": 5,
+      "altitudeDegrees": -49.00468056830198,
+      "azimuthDegrees": 241.90798051476267,
+      "hourAngleDegrees": 139.73865170833335,
+      "direction": [
+        -0.5787159386773766,
+        -0.30890195282081007,
+        -0.7547631720375955
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 1,
+      "starIndex": 6,
+      "altitudeDegrees": 3.724178057563307,
+      "azimuthDegrees": 145.48650469063458,
+      "hourAngleDegrees": -68.89759829166663,
+      "direction": [
+        0.5654038426421697,
+        -0.822252728364955,
+        0.06495340962456238
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 2,
+      "starIndex": 0,
+      "altitudeDegrees": -55.23197574486337,
+      "azimuthDegrees": 358.6118672995013,
+      "hourAngleDegrees": 179.1735350416667,
+      "direction": [
+        -0.013814498622163803,
+        0.5700878567432414,
+        -0.8214675862270622
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 2,
+      "starIndex": 1,
+      "altitudeDegrees": 51.1335891305851,
+      "azimuthDegrees": 1.0402370347181404,
+      "hourAngleDegrees": -117.49229829166663,
+      "direction": [
+        0.011392110668003554,
+        0.6274032938638728,
+        0.7786111524138931
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 2,
+      "starIndex": 2,
+      "altitudeDegrees": 77.27676376576039,
+      "azimuthDegrees": 184.3432182196631,
+      "hourAngleDegrees": 1.2260350416666363,
+      "direction": [
+        -0.016679106849013577,
+        -0.21960934324640172,
+        0.9754453053624295
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 2,
+      "starIndex": 3,
+      "altitudeDegrees": -30.26485441781301,
+      "azimuthDegrees": 13.426319335013424,
+      "hourAngleDegrees": -168.33229829166663,
+      "direction": [
+        0.2005477208407268,
+        0.8400992271854623,
+        -0.503997916809166
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 2,
+      "starIndex": 4,
+      "altitudeDegrees": -43.14668147559262,
+      "azimuthDegrees": 30.289178384301398,
+      "hourAngleDegrees": -158.17396495833327,
+      "direction": [
+        0.3679870638487494,
+        0.6300075183689365,
+        -0.6838684432247115
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 2,
+      "starIndex": 5,
+      "altitudeDegrees": 6.8284581873941175,
+      "azimuthDegrees": 209.51333378149386,
+      "hourAngleDegrees": 33.10895170833332,
+      "direction": [
+        -0.4891316886178893,
+        -0.8640680871309986,
+        0.11889714879503754
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 2,
+      "starIndex": 6,
+      "altitudeDegrees": -86.99457748714391,
+      "azimuthDegrees": 115.6543803984194,
+      "hourAngleDegrees": -175.52729829166665,
+      "direction": [
+        0.047261977499295726,
+        -0.022699324961568342,
+        -0.9986245771705927
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 3,
+      "starIndex": 0,
+      "altitudeDegrees": 58.3886595994547,
+      "azimuthDegrees": 64.55694578037154,
+      "hourAngleDegrees": -29.61716495833331,
+      "direction": [
+        0.47331815870550853,
+        0.22518400271687564,
+        0.851623206330143
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 3,
+      "starIndex": 1,
+      "altitudeDegrees": -33.25577649621441,
+      "azimuthDegrees": 359.5115602707341,
+      "hourAngleDegrees": 33.717001708333356,
+      "direction": [
+        -0.007128682733812412,
+        0.8362004875176481,
+        -0.5483775401652845
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 3,
+      "starIndex": 2,
+      "altitudeDegrees": -67.34691758680849,
+      "azimuthDegrees": 290.5164026279238,
+      "hourAngleDegrees": 152.43533504166663,
+      "direction": [
+        -0.3607211121170181,
+        0.13498581287602285,
+        -0.9228537855994637
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 3,
+      "starIndex": 3,
+      "altitudeDegrees": 45.64703092674664,
+      "azimuthDegrees": 24.686111408132245,
+      "hourAngleDegrees": -17.122998291666637,
+      "direction": [
+        0.2919671454085853,
+        0.6351876305804403,
+        0.7150467536878747
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 3,
+      "starIndex": 4,
+      "altitudeDegrees": 63.54203814522672,
+      "azimuthDegrees": 15.626994732384404,
+      "hourAngleDegrees": -6.964664958333307,
+      "direction": [
+        0.12001699554021819,
+        0.4290719884600231,
+        0.8952614978320362
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 3,
+      "starIndex": 5,
+      "altitudeDegrees": -29.560129005799983,
+      "azimuthDegrees": 175.5542811715794,
+      "hourAngleDegrees": -175.68174829166668,
+      "direction": [
+        0.06742517548603312,
+        -0.8672212884362434,
+        -0.49333668279751886
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 3,
+      "starIndex": 6,
+      "altitudeDegrees": 64.40222296433895,
+      "azimuthDegrees": 144.71520670273256,
+      "hourAngleDegrees": -24.317998291666672,
+      "direction": [
+        0.2495702305616317,
+        -0.35267911546835795,
+        0.901849289809484
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 4,
+      "starIndex": 0,
+      "altitudeDegrees": -10.695669788131369,
+      "azimuthDegrees": 252.97941679904272,
+      "hourAngleDegrees": 101.17353504166671,
+      "direction": [
+        -0.9395874379703375,
+        -0.2876298404462764,
+        -0.1855923524641755
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 4,
+      "starIndex": 1,
+      "altitudeDegrees": -0.7090964440306766,
+      "azimuthDegrees": 359.803442374708,
+      "hourAngleDegrees": 164.50770170833337,
+      "direction": [
+        -0.003430308280381688,
+        0.9999175334767377,
+        -0.012375751730641156
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 4,
+      "starIndex": 2,
+      "altitudeDegrees": 10.273565193083497,
+      "azimuthDegrees": 50.46221177709258,
+      "hourAngleDegrees": -76.77396495833335,
+      "direction": [
+        0.7588405054648416,
+        0.626380863845988,
+        0.1783482567153866
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 4,
+      "starIndex": 3,
+      "altitudeDegrees": -23.458318157368264,
+      "azimuthDegrees": 278.0785544366743,
+      "hourAngleDegrees": 113.6677017083334,
+      "direction": [
+        -0.9082464353030789,
+        0.12891578956791847,
+        -0.3980818156602111
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 4,
+      "starIndex": 4,
+      "altitudeDegrees": -33.43423999984587,
+      "azimuthDegrees": 260.15716814708713,
+      "hourAngleDegrees": 123.8260350416667,
+      "direction": [
+        -0.8222349492479107,
+        -0.14265772506864308,
+        -0.5509795474548262
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 4,
+      "starIndex": 5,
+      "altitudeDegrees": 39.37485839039321,
+      "azimuthDegrees": 125.1587746172924,
+      "hourAngleDegrees": -44.891048291666664,
+      "direction": [
+        0.6319832757000696,
+        -0.44513450136555155,
+        0.6343913736247141
+      ]
+    },
+    {
+      "dateIndex": 3,
+      "observerIndex": 4,
+      "starIndex": 6,
+      "altitudeDegrees": -9.895373661256269,
+      "azimuthDegrees": 216.15328796321742,
+      "hourAngleDegrees": 106.47270170833336,
+      "direction": [
+        -0.5811710448224751,
+        -0.7954294100314491,
+        -0.17184955722076725
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 0,
+      "starIndex": 0,
+      "altitudeDegrees": 38.43486935789502,
+      "azimuthDegrees": 134.3593262200999,
+      "hourAngleDegrees": -35.79229026615048,
+      "direction": [
+        0.560046294793139,
+        -0.5476595591216066,
+        0.621624609383512
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 0,
+      "starIndex": 1,
+      "altitudeDegrees": 21.619085017200977,
+      "azimuthDegrees": 359.78167885529575,
+      "hourAngleDegrees": 18.962157293268536,
+      "direction": [
+        -0.0035423655160449733,
+        0.9296470643875289,
+        0.3684342374457083
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 0,
+      "starIndex": 2,
+      "altitudeDegrees": -22.363875356063463,
+      "azimuthDegrees": 332.1539152332486,
+      "hourAngleDegrees": 146.33508206071474,
+      "direction": [
+        -0.431965729869954,
+        0.8177010223327169,
+        -0.38048737994044884
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 0,
+      "starIndex": 3,
+      "altitudeDegrees": 63.637279225469726,
+      "azimuthDegrees": 117.6819471628177,
+      "hourAngleDegrees": -23.36189064670179,
+      "direction": [
+        0.3932260888382688,
+        -0.20629028899382515,
+        0.8960008703811632
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 0,
+      "starIndex": 4,
+      "altitudeDegrees": 58.063970631197066,
+      "azimuthDegrees": 154.77827369353116,
+      "hourAngleDegrees": -13.162841658259003,
+      "direction": [
+        0.22540683926955543,
+        -0.47854281817740735,
+        0.8486392213310281
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 0,
+      "starIndex": 5,
+      "altitudeDegrees": -84.2495511683521,
+      "azimuthDegrees": 197.88473436754902,
+      "hourAngleDegrees": 178.0297995830529,
+      "direction": [
+        -0.03077045474400113,
+        -0.09535401738380866,
+        -0.9949677333881817
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 0,
+      "starIndex": 6,
+      "altitudeDegrees": 11.685557914020265,
+      "azimuthDegrees": 161.78942576616052,
+      "hourAngleDegrees": -30.341320311926182,
+      "direction": [
+        0.30603311535259026,
+        -0.9302263663796143,
+        0.20254046410475043
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 1,
+      "starIndex": 0,
+      "altitudeDegrees": 45.74147208585813,
+      "azimuthDegrees": 128.06240686087654,
+      "hourAngleDegrees": -35.01679026615046,
+      "direction": [
+        0.5494820702929406,
+        -0.43026709149858167,
+        0.7161980762330593
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 1,
+      "starIndex": 1,
+      "altitudeDegrees": 11.410948116585168,
+      "azimuthDegrees": 359.78480678317396,
+      "hourAngleDegrees": 19.73765729326856,
+      "direction": [
+        -0.0036815814693112858,
+        0.9802264745214523,
+        0.19784464765347978
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 1,
+      "starIndex": 2,
+      "altitudeDegrees": -31.670264055001628,
+      "azimuthDegrees": 330.1859074263993,
+      "hourAngleDegrees": 147.11058206071476,
+      "direction": [
+        -0.4231480823400269,
+        0.738436985044805,
+        -0.5250300177417442
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 1,
+      "starIndex": 3,
+      "altitudeDegrees": 67.44634323485806,
+      "azimuthDegrees": 96.77674583888435,
+      "hourAngleDegrees": -22.58639064670177,
+      "direction": [
+        0.3808687975260885,
+        -0.04525908407224272,
+        0.9235207492958526
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 1,
+      "starIndex": 4,
+      "altitudeDegrees": 67.35523071209172,
+      "azimuthDegrees": 146.52923979441587,
+      "hourAngleDegrees": -12.387341658258984,
+      "direction": [
+        0.2123410135585148,
+        -0.3211682694425544,
+        0.9229096579103598
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 1,
+      "starIndex": 5,
+      "altitudeDegrees": -74.29333452170503,
+      "azimuthDegrees": 183.95271599162598,
+      "hourAngleDegrees": 178.8052995830529,
+      "direction": [
+        -0.018661074323576034,
+        -0.27006848878709094,
+        -0.9626602597330727
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 1,
+      "starIndex": 6,
+      "altitudeDegrees": 21.60295807403323,
+      "azimuthDegrees": 161.24558734513778,
+      "hourAngleDegrees": -29.56582031192616,
+      "direction": [
+        0.29892855154954734,
+        -0.8803923505734735,
+        0.36817255481662914
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 2,
+      "starIndex": 0,
+      "altitudeDegrees": -43.877610071979234,
+      "azimuthDegrees": 55.520878237176426,
+      "hourAngleDegrees": -141.64649026615047,
+      "direction": [
+        0.5941970409691334,
+        0.40806159470434406,
+        -0.6931201998433415
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 2,
+      "starIndex": 1,
+      "altitudeDegrees": 51.50749743804637,
+      "azimuthDegrees": 1.0021040327741535,
+      "hourAngleDegrees": -86.89204270673149,
+      "direction": [
+        0.010885444009254336,
+        0.6223170274187888,
+        0.7826896092918085
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 2,
+      "starIndex": 2,
+      "altitudeDegrees": 59.25745081274767,
+      "azimuthDegrees": 261.7450236484225,
+      "hourAngleDegrees": 40.480882060714755,
+      "direction": [
+        -0.5058849330254174,
+        -0.07339468668702935,
+        0.8594728934085016
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 2,
+      "starIndex": 3,
+      "altitudeDegrees": -16.83338924783606,
+      "azimuthDegrees": 53.38793395260356,
+      "hourAngleDegrees": -129.2160906467018,
+      "direction": [
+        0.7682972725192678,
+        0.5708389864085154,
+        -0.2895896279833807
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 2,
+      "starIndex": 4,
+      "altitudeDegrees": -24.221035112002195,
+      "azimuthDegrees": 71.64958169478354,
+      "hourAngleDegrees": -119.017041658259,
+      "direction": [
+        0.8655948193408759,
+        0.2871133661331139,
+        -0.41025787465684177
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 2,
+      "starIndex": 5,
+      "altitudeDegrees": -10.272467747652957,
+      "azimuthDegrees": 239.98981443759425,
+      "hourAngleDegrees": 72.17559958305289,
+      "direction": [
+        -0.8520562728907689,
+        -0.4921369011271701,
+        -0.17832940973501155
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 2,
+      "starIndex": 6,
+      "altitudeDegrees": -63.477971410058295,
+      "azimuthDegrees": 110.09714289207824,
+      "hourAngleDegrees": -136.19552031192617,
+      "direction": [
+        0.4193525428794848,
+        -0.15343752691349724,
+        -0.8947627451538087
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 3,
+      "starIndex": 0,
+      "altitudeDegrees": 70.84365425260141,
+      "azimuthDegrees": 331.0010590132869,
+      "hourAngleDegrees": 9.562809733849512,
+      "direction": [
+        -0.15908352790605682,
+        0.28700679195836615,
+        0.9446266630361065
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 3,
+      "starIndex": 1,
+      "altitudeDegrees": -33.59625119086001,
+      "azimuthDegrees": 359.32419697439053,
+      "hourAngleDegrees": 64.3172572932685,
+      "direction": [
+        -0.009824495195776765,
+        0.8328995062448228,
+        -0.5533370508029247
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 3,
+      "starIndex": 2,
+      "altitudeDegrees": -79.37834460191112,
+      "azimuthDegrees": 58.93717843131156,
+      "hourAngleDegrees": -168.30981793928527,
+      "direction": [
+        0.15789133223770804,
+        0.09510645964560759,
+        -0.9828657530598368
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 3,
+      "starIndex": 3,
+      "altitudeDegrees": 43.75638722713624,
+      "azimuthDegrees": 329.0588185024605,
+      "hourAngleDegrees": 21.9932093532982,
+      "direction": [
+        -0.37136946785843683,
+        0.6195022513622923,
+        0.69159357927875
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 3,
+      "starIndex": 4,
+      "altitudeDegrees": 50.78262553605319,
+      "azimuthDegrees": 303.4810624079613,
+      "hourAngleDegrees": 32.19225834174099,
+      "direction": [
+        -0.5273515236648947,
+        0.3487957516297352,
+        0.7747527954989011
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 3,
+      "starIndex": 5,
+      "altitudeDegrees": -16.948813349111894,
+      "azimuthDegrees": 140.00658889317472,
+      "hourAngleDegrees": -136.61510041694712,
+      "direction": [
+        0.6147842263041952,
+        -0.7328424446759845,
+        -0.291517248835946
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 3,
+      "starIndex": 6,
+      "altitudeDegrees": 68.31606099115211,
+      "azimuthDegrees": 205.13496822584003,
+      "hourAngleDegrees": 15.013779688073809,
+      "direction": [
+        -0.1569400491790038,
+        -0.33449953684522793,
+        0.9292361813952467
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 4,
+      "starIndex": 0,
+      "altitudeDegrees": -47.50546914884785,
+      "azimuthDegrees": 244.75263182245055,
+      "hourAngleDegrees": 140.3535097338495,
+      "direction": [
+        -0.6109906197640801,
+        -0.28812757688267926,
+        -0.7373418216811122
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 4,
+      "starIndex": 1,
+      "altitudeDegrees": -0.603031139729273,
+      "azimuthDegrees": 0.1628063697541818,
+      "hourAngleDegrees": -164.89204270673142,
+      "direction": [
+        0.0028413459920516603,
+        0.9999405771182966,
+        -0.010524684569205649
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 4,
+      "starIndex": 2,
+      "altitudeDegrees": 38.17479421893387,
+      "azimuthDegrees": 37.135157879421676,
+      "hourAngleDegrees": -37.51911793928522,
+      "direction": [
+        0.47458386683825526,
+        0.6267126559837595,
+        0.6180626183216642
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 4,
+      "starIndex": 3,
+      "altitudeDegrees": -61.86779417464011,
+      "azimuthDegrees": 285.8732653730739,
+      "hourAngleDegrees": 152.7839093532982,
+      "direction": [
+        -0.4535286071961797,
+        0.12896226122850973,
+        -0.8818619719851418
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 4,
+      "starIndex": 4,
+      "altitudeDegrees": -71.17471964146841,
+      "azimuthDegrees": 243.8619021292443,
+      "hourAngleDegrees": 162.982958341741,
+      "direction": [
+        -0.2896840875322989,
+        -0.14215369696685834,
+        -0.9465069761334218
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 4,
+      "starIndex": 5,
+      "altitudeDegrees": 62.92323451798117,
+      "azimuthDegrees": 168.49006680027105,
+      "hourAngleDegrees": -5.824400416947094,
+      "direction": [
+        0.09082639658281001,
+        -0.44603018144713313,
+        0.8903974634521482
+      ]
+    },
+    {
+      "dateIndex": 4,
+      "observerIndex": 4,
+      "starIndex": 6,
+      "altitudeDegrees": -30.072376416085042,
+      "azimuthDegrees": 203.16909826681385,
+      "hourAngleDegrees": 145.80447968807383,
+      "direction": [
+        -0.34048556872467683,
+        -0.7955971415629159,
+        -0.5010935699319546
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 0,
+      "starIndex": 0,
+      "altitudeDegrees": -72.47725308260428,
+      "azimuthDegrees": 280.9984112403935,
+      "hourAngleDegrees": 162.01995828642197,
+      "direction": [
+        -0.2955542339175746,
+        0.05744141829846671,
+        -0.9535974928014734
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 0,
+      "starIndex": 1,
+      "altitudeDegrees": 20.541853263129973,
+      "azimuthDegrees": 0.26197676097167893,
+      "hourAngleDegrees": -153.23754275332658,
+      "direction": [
+        0.004281613926087553,
+        0.9364063322947707,
+        0.3508915054834522
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 0,
+      "starIndex": 2,
+      "altitudeDegrees": 67.6219726900033,
+      "azimuthDegrees": 33.830327876186885,
+      "hourAngleDegrees": -15.788328116863442,
+      "direction": [
+        0.21195795519957775,
+        0.31625675817516824,
+        0.9246921045062226
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 0,
+      "starIndex": 3,
+      "altitudeDegrees": -61.03248318955071,
+      "azimuthDegrees": 348.4651939393738,
+      "hourAngleDegrees": 174.39551744943162,
+      "direction": [
+        -0.09684490616696581,
+        0.47453220254695255,
+        -0.8748944238566443
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 0,
+      "starIndex": 4,
+      "altitudeDegrees": -76.36638598004033,
+      "azimuthDegrees": 19.81371066208209,
+      "hourAngleDegrees": -175.3704757238742,
+      "direction": [
+        0.07989776179347283,
+        0.22175805544245464,
+        -0.9718228812426546
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 0,
+      "starIndex": 5,
+      "altitudeDegrees": 40.04640803909599,
+      "azimuthDegrees": 198.48831934048255,
+      "hourAngleDegrees": 15.744318041835504,
+      "direction": [
+        -0.2427561829746244,
+        -0.7260135970603102,
+        0.6434078741444964
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 0,
+      "starIndex": 6,
+      "altitudeDegrees": -56.89313105451878,
+      "azimuthDegrees": 193.77283905134374,
+      "hourAngleDegrees": 167.60141396837022,
+      "direction": [
+        -0.13003607737122774,
+        -0.5304975653086719,
+        -0.8376532407765611
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 1,
+      "starIndex": 0,
+      "altitudeDegrees": -72.2761785167498,
+      "azimuthDegrees": 248.47688634719492,
+      "hourAngleDegrees": 162.795458286422,
+      "direction": [
+        -0.2832011651439334,
+        -0.11168789966751204,
+        -0.9525349931257006
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 1,
+      "starIndex": 1,
+      "altitudeDegrees": 10.33991380292706,
+      "azimuthDegrees": 0.2560385530580219,
+      "hourAngleDegrees": -152.46204275332656,
+      "direction": [
+        0.004396130263177098,
+        0.9837504181639783,
+        0.17948757283139924
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 1,
+      "starIndex": 2,
+      "altitudeDegrees": 58.95685097242932,
+      "azimuthDegrees": 23.036101597650646,
+      "hourAngleDegrees": -15.012828116863421,
+      "direction": [
+        0.20179263605336,
+        0.4745620696482159,
+        0.8567791863052219
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 1,
+      "starIndex": 3,
+      "altitudeDegrees": -71.14291755311537,
+      "azimuthDegrees": 345.03191456135943,
+      "hourAngleDegrees": 175.17101744943167,
+      "direction": [
+        -0.0834786463307521,
+        0.31224213889726954,
+        -0.9463277245772964
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 1,
+      "starIndex": 4,
+      "altitudeDegrees": -84.035906512299,
+      "azimuthDegrees": 63.81863438631388,
+      "hourAngleDegrees": -174.59497572387417,
+      "direction": [
+        0.09324471543903548,
+        0.04584442538460233,
+        -0.9945872066861955
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 1,
+      "starIndex": 5,
+      "altitudeDegrees": 49.33715963607312,
+      "azimuthDegrees": 202.9794925410522,
+      "hourAngleDegrees": 16.519818041835524,
+      "direction": [
+        -0.25438827061835645,
+        -0.5998981024049989,
+        0.7585571003574374
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 1,
+      "starIndex": 6,
+      "altitudeDegrees": -47.06137954644561,
+      "azimuthDegrees": 190.31843808055018,
+      "hourAngleDegrees": 168.3769139683702,
+      "direction": [
+        -0.12201833875590341,
+        -0.6701975107392393,
+        -0.7320838897327115
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 2,
+      "starIndex": 0,
+      "altitudeDegrees": 6.099929336524462,
+      "azimuthDegrees": 233.11527386947878,
+      "hourAngleDegrees": 56.16575828642196,
+      "direction": [
+        -0.7953160291876872,
+        -0.5968086975637513,
+        0.10626284500891522
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 2,
+      "starIndex": 1,
+      "altitudeDegrees": 51.37167404832692,
+      "azimuthDegrees": 359.14303496596136,
+      "hourAngleDegrees": 100.90825724667343,
+      "direction": [
+        -0.00933671027153565,
+        0.6241960641758904,
+        0.7812119426305727
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 2,
+      "starIndex": 2,
+      "altitudeDegrees": 13.651266730145377,
+      "azimuthDegrees": 43.03819823716462,
+      "hourAngleDegrees": -121.64252811686343,
+      "direction": [
+        0.6632057125460882,
+        0.7102511236417908,
+        0.23601170354838175
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 2,
+      "starIndex": 3,
+      "altitudeDegrees": 19.07820879779884,
+      "azimuthDegrees": 257.56612241412466,
+      "hourAngleDegrees": 68.54131744943162,
+      "direction": [
+        -0.9229067321154182,
+        -0.20348635058744197,
+        0.32685848457802724
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 2,
+      "starIndex": 4,
+      "altitudeDegrees": 0.5228321758478945,
+      "azimuthDegrees": 256.1701813676441,
+      "hourAngleDegrees": 78.7753242761258,
+      "direction": [
+        -0.970969580778112,
+        -0.23902888378130052,
+        0.009125016265351378
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 2,
+      "starIndex": 5,
+      "altitudeDegrees": -20.525271504273828,
+      "azimuthDegrees": 107.19924371414483,
+      "hourAngleDegrees": -90.1098819581645,
+      "direction": [
+        0.8946386848254972,
+        -0.2769239938237128,
+        -0.3506204860792203
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 2,
+      "starIndex": 6,
+      "altitudeDegrees": -26.360255620030614,
+      "azimuthDegrees": 216.54049604423554,
+      "hourAngleDegrees": 61.747213968370225,
+      "direction": [
+        -0.5334820457149675,
+        -0.7198949245359499,
+        -0.4440137436241725
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 3,
+      "starIndex": 0,
+      "altitudeDegrees": -33.03503639329804,
+      "azimuthDegrees": 148.3216588339189,
+      "hourAngleDegrees": -152.62494171357804,
+      "direction": [
+        0.44025285979236267,
+        -0.7134332173354767,
+        -0.5451517805593198
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 3,
+      "starIndex": 1,
+      "altitudeDegrees": -34.03451093420761,
+      "azimuthDegrees": 0.6256639919062204,
+      "hourAngleDegrees": -107.88244275332659,
+      "direction": [
+        0.009049145118871277,
+        0.8286511954891619,
+        -0.5596921557311666
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 3,
+      "starIndex": 2,
+      "altitudeDegrees": 12.308480070777527,
+      "azimuthDegrees": 336.8313276505167,
+      "hourAngleDegrees": 29.56677188313655,
+      "direction": [
+        -0.38439571231243164,
+        0.898218436272276,
+        0.21317499172371368
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 3,
+      "starIndex": 3,
+      "altitudeDegrees": -44.8236903974203,
+      "azimuthDegrees": 116.6179906393648,
+      "hourAngleDegrees": -140.24938255056838,
+      "direction": [
+        0.6341053632525954,
+        -0.3177853866005867,
+        -0.7049275397921476
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 3,
+      "starIndex": 4,
+      "altitudeDegrees": -26.71235382593441,
+      "azimuthDegrees": 121.92720967878007,
+      "hourAngleDegrees": -130.0153757238742,
+      "direction": [
+        0.7581404924996894,
+        -0.4724005757428421,
+        -0.44951161238633175
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 3,
+      "starIndex": 5,
+      "altitudeDegrees": 37.444781071313365,
+      "azimuthDegrees": 260.57471912516013,
+      "hourAngleDegrees": 61.09941804183549,
+      "direction": [
+        -0.7832214817867901,
+        -0.1300165570410482,
+        0.6079965504531228
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 3,
+      "starIndex": 6,
+      "altitudeDegrees": 1.2328748834384584,
+      "azimuthDegrees": 160.75903639667055,
+      "hourAngleDegrees": -147.04348603162978,
+      "direction": [
+        0.3294654562467389,
+        -0.9439224396445498,
+        0.021516065523454097
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 4,
+      "starIndex": 0,
+      "altitudeDegrees": 62.71977667470796,
+      "azimuthDegrees": 129.01949118248143,
+      "hourAngleDegrees": -21.83424171357802,
+      "direction": [
+        0.3561011145759319,
+        -0.2885656302500169,
+        0.8887754909065559
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 4,
+      "starIndex": 1,
+      "altitudeDegrees": 0.5018356407356315,
+      "azimuthDegrees": 359.78792518576563,
+      "hourAngleDegrees": 22.90825724667342,
+      "direction": [
+        -0.003701253342642271,
+        0.9999547930460946,
+        0.008758572248702448
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 4,
+      "starIndex": 2,
+      "altitudeDegrees": -47.19610089256615,
+      "azimuthDegrees": 337.33226029286567,
+      "hourAngleDegrees": 160.35747188313658,
+      "direction": [
+        -0.2618667810877156,
+        0.6270040884636752,
+        -0.7336836252858545
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 4,
+      "starIndex": 3,
+      "altitudeDegrees": 78.00451227865908,
+      "azimuthDegrees": 51.63765421374833,
+      "hourAngleDegrees": -9.458682550568367,
+      "direction": [
+        0.16296346635736306,
+        0.1289889657741555,
+        0.9781639716025664
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 4,
+      "starIndex": 4,
+      "altitudeDegrees": 81.81536119820213,
+      "azimuthDegrees": 185.39893003344966,
+      "hourAngleDegrees": 0.7753242761258202,
+      "direction": [
+        -0.013394948322729451,
+        -0.14173200174726217,
+        0.9898144346493162
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 4,
+      "starIndex": 5,
+      "altitudeDegrees": -61.097733168722975,
+      "azimuthDegrees": 157.58079177427044,
+      "hourAngleDegrees": -168.10988195816446,
+      "direction": [
+        0.18432759278524144,
+        -0.4467870632005249,
+        -0.8754454058904235
+      ]
+    },
+    {
+      "dateIndex": 5,
+      "observerIndex": 4,
+      "starIndex": 6,
+      "altitudeDegrees": 35.55111874124407,
+      "azimuthDegrees": 167.97512809656067,
+      "hourAngleDegrees": -16.252786031629807,
+      "direction": [
+        0.16950179401271684,
+        -0.7957445430576059,
+        0.581429070498296
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 0,
+      "starIndex": 0,
+      "altitudeDegrees": -11.757089263669023,
+      "azimuthDegrees": 256.29902138329726,
+      "hourAngleDegrees": 96.41753159665541,
+      "direction": [
+        -0.9511623195375642,
+        -0.23188559124555713,
+        -0.20376288784913432
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 0,
+      "starIndex": 1,
+      "altitudeDegrees": 20.87234141522719,
+      "azimuthDegrees": 359.53754657007795,
+      "hourAngleDegrees": 109.79609486423769,
+      "direction": [
+        -0.007541584456165244,
+        0.9343461393092047,
+        0.35628698609670656
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 0,
+      "starIndex": 2,
+      "altitudeDegrees": 19.61925941740094,
+      "azimuthDegrees": 54.770329031378985,
+      "hourAngleDegrees": -81.24971979857511,
+      "direction": [
+        0.7694239756026667,
+        0.54336585473292,
+        0.3357682142165189
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 0,
+      "starIndex": 3,
+      "altitudeDegrees": -14.480599017803055,
+      "azimuthDegrees": 284.0061768767134,
+      "hourAngleDegrees": 108.67275164658531,
+      "direction": [
+        -0.9394464692975492,
+        0.2343378895498275,
+        -0.25005216424918586
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 0,
+      "starIndex": 4,
+      "altitudeDegrees": -29.88859476952362,
+      "azimuthDegrees": 272.6890605411487,
+      "hourAngleDegrees": 118.98327919071684,
+      "direction": [
+        -0.8660412682087839,
+        0.0406757503127692,
+        -0.49831516643166146
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 0,
+      "starIndex": 5,
+      "altitudeDegrees": 21.997020869636067,
+      "azimuthDegrees": 132.33108053161936,
+      "hourAngleDegrees": -50.073427897954936,
+      "direction": [
+        0.6854498101585449,
+        -0.6243913637938003,
+        0.3745583833974791
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 0,
+      "starIndex": 6,
+      "altitudeDegrees": -23.94464168514454,
+      "azimuthDegrees": 220.3172313825317,
+      "hourAngleDegrees": 102.28512387899694,
+      "direction": [
+        -0.5913353681190184,
+        -0.6968537692967981,
+        -0.4058537995736766
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 1,
+      "starIndex": 0,
+      "altitudeDegrees": -9.909312921063458,
+      "azimuthDegrees": 254.58134576399448,
+      "hourAngleDegrees": 97.19303159665543,
+      "direction": [
+        -0.9496271996233463,
+        -0.26190357483181725,
+        -0.17208921879605366
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 1,
+      "starIndex": 1,
+      "altitudeDegrees": 10.661424807525732,
+      "azimuthDegrees": 359.56248698011353,
+      "hourAngleDegrees": 110.57159486423771,
+      "direction": [
+        -0.007504153186838224,
+        0.9827089253463032,
+        0.1850050154175892
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 1,
+      "starIndex": 2,
+      "altitudeDegrees": 14.146481822564414,
+      "azimuthDegrees": 52.35043357123455,
+      "hourAngleDegrees": -80.47421979857509,
+      "direction": [
+        0.7677506005153258,
+        0.5923063393643043,
+        0.2444017507245276
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 1,
+      "starIndex": 3,
+      "altitudeDegrees": -17.462154162743378,
+      "azimuthDegrees": 281.40983777946985,
+      "hourAngleDegrees": 109.44825164658533,
+      "direction": [
+        -0.9350633516284695,
+        0.188708929521951,
+        -0.30007577103127203
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 1,
+      "starIndex": 4,
+      "altitudeDegrees": -30.604430676293088,
+      "azimuthDegrees": 266.932035745516,
+      "hourAngleDegrees": 119.75877919071681,
+      "direction": [
+        -0.8594690593330736,
+        -0.046065231148369724,
+        -0.5091079753140475
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 1,
+      "starIndex": 5,
+      "altitudeDegrees": 29.230299988949465,
+      "azimuthDegrees": 129.05886513605705,
+      "hourAngleDegrees": -49.29792789795492,
+      "direction": [
+        0.6776226853248932,
+        -0.5498816965617965,
+        0.4883212222701375
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 1,
+      "starIndex": 6,
+      "altitudeDegrees": -16.48805753279584,
+      "azimuthDegrees": 217.93887282893235,
+      "hourAngleDegrees": 103.06062387899696,
+      "direction": [
+        -0.5895383357207417,
+        -0.7562362860174346,
+        -0.28381548658622363
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 2,
+      "starIndex": 0,
+      "altitudeDegrees": 21.193941960220236,
+      "azimuthDegrees": 170.30995576601455,
+      "hourAngleDegrees": -9.43666840334459,
+      "direction": [
+        0.1569334059477004,
+        -0.9190597717199072,
+        0.36152599091048276
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 2,
+      "starIndex": 1,
+      "altitudeDegrees": 51.93604770211034,
+      "azimuthDegrees": 359.94879432843254,
+      "hourAngleDegrees": 3.9418948642376885,
+      "direction": [
+        -0.0005510069712170053,
+        0.6165404058063432,
+        0.7873230749822256
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 2,
+      "starIndex": 2,
+      "altitudeDegrees": 0.5690943271437117,
+      "azimuthDegrees": 354.47503332012167,
+      "hourAngleDegrees": 172.8960802014249,
+      "direction": [
+        -0.09627473883128311,
+        0.9953052405996659,
+        0.00993240644604721
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 2,
+      "starIndex": 3,
+      "altitudeDegrees": 45.872662592080076,
+      "azimuthDegrees": 184.01600018094297,
+      "hourAngleDegrees": 2.8185516465853153,
+      "direction": [
+        -0.04876227626290305,
+        -0.6945457222503891,
+        0.7177941767089963
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 2,
+      "starIndex": 4,
+      "altitudeDegrees": 29.36016891791919,
+      "azimuthDegrees": 194.9527957354501,
+      "hourAngleDegrees": 13.129079190716816,
+      "direction": [
+        -0.22488134152992406,
+        -0.8420429154845723,
+        0.4902979815519772
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 2,
+      "starIndex": 5,
+      "altitudeDegrees": -59.2151023482888,
+      "azimuthDegrees": 45.42522803465543,
+      "hourAngleDegrees": -155.92762789795495,
+      "direction": [
+        0.364584835511141,
+        0.3592129778405778,
+        -0.8590948342681493
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 2,
+      "starIndex": 6,
+      "altitudeDegrees": -14.278329254710263,
+      "azimuthDegrees": 177.77204631394477,
+      "hourAngleDegrees": -3.5690761210030497,
+      "direction": [
+        0.03767443421398178,
+        -0.9683765036088788,
+        -0.24663248825914938
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 3,
+      "starIndex": 0,
+      "altitudeDegrees": -27.5777505841566,
+      "azimuthDegrees": 221.9277419989894,
+      "hourAngleDegrees": 141.7726315966554,
+      "direction": [
+        -0.5922750781287186,
+        -0.6594587195610299,
+        -0.4629518646928072
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 3,
+      "starIndex": 1,
+      "altitudeDegrees": -34.28530821276286,
+      "azimuthDegrees": 359.766430789592,
+      "hourAngleDegrees": 155.15119486423768,
+      "direction": [
+        -0.003368212069996056,
+        0.8262359013642112,
+        -0.563314202239142
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 3,
+      "starIndex": 2,
+      "altitudeDegrees": 10.011435759541051,
+      "azimuthDegrees": 27.611908274375985,
+      "hourAngleDegrees": -35.89461979857512,
+      "direction": [
+        0.45642283383300614,
+        0.8726145800691695,
+        0.173844733617545
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 3,
+      "starIndex": 3,
+      "altitudeDegrees": -54.30316842541179,
+      "azimuthDegrees": 228.09584921755365,
+      "hourAngleDegrees": 154.0278516465853,
+      "direction": [
+        -0.4342748039933699,
+        -0.389709288914093,
+        -0.8121157951613749
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 3,
+      "starIndex": 4,
+      "altitudeDegrees": -45.481755579134614,
+      "azimuthDegrees": 202.40726943654622,
+      "hourAngleDegrees": 164.33837919071684,
+      "direction": [
+        -0.26726453390435606,
+        -0.6481989232965623,
+        -0.7130272258154416
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 3,
+      "starIndex": 5,
+      "altitudeDegrees": 81.70543759423526,
+      "azimuthDegrees": 30.64090501996474,
+      "hourAngleDegrees": -4.718327897954947,
+      "direction": [
+        0.07352411207704536,
+        0.12412015708776501,
+        0.9895394845824954
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 3,
+      "starIndex": 6,
+      "altitudeDegrees": 1.099197241485009,
+      "azimuthDegrees": 198.90378146219996,
+      "hourAngleDegrees": 147.64022387899695,
+      "direction": [
+        -0.3239202396967435,
+        -0.9458898848000618,
+        0.019183434200637634
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 4,
+      "starIndex": 0,
+      "altitudeDegrees": 2.4534500785216817,
+      "azimuthDegrees": 106.84747112613279,
+      "hourAngleDegrees": -87.43666840334457,
+      "direction": [
+        0.9562023723378205,
+        -0.28955918949106835,
+        0.042807696934078744
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 4,
+      "starIndex": 1,
+      "altitudeDegrees": 0.12613613046988428,
+      "azimuthDegrees": 0.4415836878544161,
+      "hourAngleDegrees": -74.0581051357623,
+      "direction": [
+        0.007706994300947303,
+        0.9999678773265719,
+        0.0022014890041482486
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 4,
+      "starIndex": 2,
+      "altitudeDegrees": -3.8096942638374487,
+      "azimuthDegrees": 308.9803138706123,
+      "hourAngleDegrees": 94.89608020142491,
+      "direction": [
+        -0.7756443591315701,
+        0.6276632795826895,
+        -0.06644272428850576
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 4,
+      "starIndex": 3,
+      "altitudeDegrees": 14.69192769970457,
+      "azimuthDegrees": 82.33589887434402,
+      "hourAngleDegrees": -75.18144835341467,
+      "direction": [
+        0.9586625287585842,
+        0.12900467733947535,
+        0.2536216654364031
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 4,
+      "starIndex": 4,
+      "altitudeDegrees": 24.86147543410682,
+      "azimuthDegrees": 98.93016039969375,
+      "hourAngleDegrees": -64.87092080928319,
+      "direction": [
+        0.8963285515378145,
+        -0.14084474135011532,
+        0.42042583951529744
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 4,
+      "starIndex": 5,
+      "altitudeDegrees": -31.755361999357728,
+      "azimuthDegrees": 238.17363765119876,
+      "hourAngleDegrees": 126.07237210204508,
+      "direction": [
+        -0.7224600471060368,
+        -0.4484045394056667,
+        -0.5262935011720502
+      ]
+    },
+    {
+      "dateIndex": 6,
+      "observerIndex": 4,
+      "starIndex": 6,
+      "altitudeDegrees": 5.090644745647903,
+      "azimuthDegrees": 143.05670198596485,
+      "hourAngleDegrees": -81.56907612100306,
+      "direction": [
+        0.5986536693666186,
+        -0.7960781847869951,
+        0.0887316621061851
+      ]
+    }
+  ]
+}

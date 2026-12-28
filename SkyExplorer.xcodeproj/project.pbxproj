@@ -1,0 +1,1490 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0076165784110673139193D8 /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76B1468D017E255943377381 /* DIContainer.swift */; };
+		0112648CA2BCFA25B59DD906 /* ManualLocationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EE9D88717A7430FF9555510 /* ManualLocationView.swift */; };
+		019D126405CE0A7041EE4BFA /* SkyMapState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9B1079D9DBFA0C602FD9BF6 /* SkyMapState.swift */; };
+		022505BE925611C11EC40D3E /* SolarSystemDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B280CA48CFD873F5037536FF /* SolarSystemDetailView.swift */; };
+		03346712DDC687FDBE242BC7 /* ARTWORK-ATTRIBUTION.txt in Resources */ = {isa = PBXBuildFile; fileRef = 3653ECD1F790BF6F5C7FA04B /* ARTWORK-ATTRIBUTION.txt */; };
+		060B22C65040296349AB5FFE /* SatelliteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB26C8B935CFE4F4D55121EB /* SatelliteView.swift */; };
+		08281B7D6DF0458B21DE8D90 /* LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 331EFC485A29DCE3EF4A6EDC /* LICENSE.txt */; };
+		0DF6EDCBDBABD456CC6C1F46 /* Star.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ECC6E5BC39B36F6AB12B264 /* Star.swift */; };
+		127A82CB5DF17F90387F0D14 /* AppCornerRadius.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8D3C8E77F6439D3678A0885 /* AppCornerRadius.swift */; };
+		132C88093DC4149125171D1E /* AstronomyEngine in Frameworks */ = {isa = PBXBuildFile; productRef = 4C562941182B3D66325EE06D /* AstronomyEngine */; };
+		15AC04D1EDEBD270B92DE1CD /* ScientificDataView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FC9B175DD7B344FF3C0B8C6 /* ScientificDataView.swift */; };
+		1897A5027F212A61B0E2B6E7 /* ObservationReminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD88D6722A66F22210F6F8D2 /* ObservationReminders.swift */; };
+		19A1C87EA1D2DF38CC0585AB /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE028939F575C84D8F5E0873 /* AboutView.swift */; };
+		1B95BEB3C1D9699DA9BA1873 /* ObservationHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 571B84AD60BFD4DDBD65A451 /* ObservationHubView.swift */; };
+		1D863B0897AB4C44D6020E4D /* MILKYWAY-ATTRIBUTION.txt in Resources */ = {isa = PBXBuildFile; fileRef = 0ACEB425EF80DC78DBC5B253 /* MILKYWAY-ATTRIBUTION.txt */; };
+		1E32351EABC2170E333B36C8 /* MoonCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC343D106506483CEC67972C /* MoonCalendarView.swift */; };
+		2340BE49F1E5A681F85DEE92 /* SubscriptionModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED00C29D73390C57F04503A /* SubscriptionModel.swift */; };
+		235D5662B552AC627FB223E2 /* TonightSkyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C86850B702D50D678EFDF7E /* TonightSkyView.swift */; };
+		23C297E450BD1CF01B0E56E6 /* SolarSystemDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06A9CE055F185D8946B04245 /* SolarSystemDetailViewModel.swift */; };
+		23FEA9791A4E91AADBF3FF25 /* MotionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED6D5CEE49A51E7455DB5A2 /* MotionService.swift */; };
+		2CA526E7B45872741C69C477 /* SkyTrackingController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D461ED8F2E8AAC6829E00A2C /* SkyTrackingController.swift */; };
+		2DF6A4F7B97F478534442740 /* SolarSystemRenderState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F7ADF4C1DBD28032F689548 /* SolarSystemRenderState.swift */; };
+		33027027E93FE4C4C991DE30 /* constellation_data_roman87.dat in Resources */ = {isa = PBXBuildFile; fileRef = 8C04852166DA7A377AA217EA /* constellation_data_roman87.dat */; };
+		3630CBC3FED85710DEBFA1C7 /* AstronomyEventsEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 945BA7E3D606D6DB52F5E625 /* AstronomyEventsEngine.swift */; };
+		36B09ADF0D248B3D09D5D802 /* AstronomyEngine in Frameworks */ = {isa = PBXBuildFile; productRef = E44EEA14FDA9E135EF35D262 /* AstronomyEngine */; };
+		3B49E1851563915B01422FE0 /* SkyMetalResources.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13356752438DBFC7C8B20B2F /* SkyMetalResources.swift */; };
+		3B6F8B30305148F8CD2E0354 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7437933C868A78FC2A228026 /* LocationService.swift */; };
+		3BE2497B2F196F3C018643CE /* deepsky.sqlite in Resources */ = {isa = PBXBuildFile; fileRef = 993EB3B3556B8CD8529B3059 /* deepsky.sqlite */; };
+		3C7C4DE936520731F6EA7DA5 /* SkyAnnotationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D81A3D7A76BC7A1DEBCFAB5 /* SkyAnnotationsView.swift */; };
+		3E70140811FF5D81BA627C88 /* libsqlite3.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = EFF74FA6B482A56D5C95AD50 /* libsqlite3.tbd */; };
+		3FA8C3C361EEE9DB5F038409 /* boundaries.json in Resources */ = {isa = PBXBuildFile; fileRef = 0A31F4C59AE63CC721CD806B /* boundaries.json */; };
+		40260D42C93AE8BF1A721008 /* OPENNGC-ATTRIBUTION.txt in Resources */ = {isa = PBXBuildFile; fileRef = D6F0C97B9957772498BD806A /* OPENNGC-ATTRIBUTION.txt */; };
+		4274FB353989054C3D105AD6 /* MeteorShowerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31C5DB9313F1AF438C51CFDF /* MeteorShowerView.swift */; };
+		440C464AF91B2B046903391F /* SkyCameraCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC37AC6D846DE4B42D11191E /* SkyCameraCapture.swift */; };
+		452DBCFBA0D037AED66182BE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4D53F69E929114CC3214264A /* Assets.xcassets */; };
+		46FB9DC74A010AFF574B2203 /* SkyCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2393FBC338AD55B9152D7D40 /* SkyCamera.swift */; };
+		494EBA29ED171AD3AB56D260 /* ConstellationDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9E94FB847B0A020DF7CEF2A /* ConstellationDetailView.swift */; };
+		4A108FEE6B4783537DA0914E /* CONSTELLATION-GPL-3.0.txt in Resources */ = {isa = PBXBuildFile; fileRef = 22630634BE2CED17CF83A58D /* CONSTELLATION-GPL-3.0.txt */; };
+		4F31E523B8D77F410E0FB9A9 /* AppSpacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D2FF0B1A037C7566BB484A7 /* AppSpacing.swift */; };
+		4F98B7D26FF231D2C20DB971 /* ROMAN87-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = C8B3AA5090C5F0D0E420557F /* ROMAN87-LICENSE.txt */; };
+		4F9D1E37030BCB30732483A8 /* SkyExplorerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA52689F7258B577FA02A596 /* SkyExplorerUITests.swift */; };
+		4FC41115358BEE5EC0DFFC88 /* ObservationTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D63B74CF5521A849C74D837 /* ObservationTarget.swift */; };
+		5252AA562B91C565917FD1E2 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 525CFEF59C2329204641C654 /* SearchView.swift */; };
+		52A7E7ED0DEA7C550E4409EF /* SQLiteStarCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = E789CFC84EB5CFACB5A7EC4F /* SQLiteStarCatalog.swift */; };
+		556A7AC732F7E59AD1417645 /* AstronomyEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51944090BE32E31B77982BA4 /* AstronomyEvent.swift */; };
+		56127CCC1706AD330072AD7F /* artwork.json in Resources */ = {isa = PBXBuildFile; fileRef = 079148DFA56B490B72EFF993 /* artwork.json */; };
+		591A230401CFD9D071159E33 /* SatelliteRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ED3AF9BF82C23C8109DFA15 /* SatelliteRepository.swift */; };
+		5DB10E10E62113C680887CE3 /* SkyExplorerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAE610950CC30150C7B64676 /* SkyExplorerApp.swift */; };
+		624F74B82F091F7CBD5345C7 /* eclipses.json in Resources */ = {isa = PBXBuildFile; fileRef = 53D96CA7B0D7E3A5D3A2A01C /* eclipses.json */; };
+		1E9CFB4FB41F46CCA38E6247 /* meadow.ktx in Resources */ = {isa = PBXBuildFile; fileRef = 27AD3768AFF44638B7206CA2 /* meadow.ktx */; };
+		1E73DE0C71C348D6B2C30EB4 /* ridge.ktx in Resources */ = {isa = PBXBuildFile; fileRef = 3DDC1EA23A664EC4BF4E1044 /* ridge.ktx */; };
+		62BB81FFB3BCE4C3A2E63515 /* SkyShaders.metal.txt in Resources */ = {isa = PBXBuildFile; fileRef = BDAFE25DD91FEF437AA577BB /* SkyShaders.metal.txt */; };
+		63D3F4E2D8781EBBF3E7AE7D /* stars.sqlite in Resources */ = {isa = PBXBuildFile; fileRef = A891ACB59230EC2B496AB4A2 /* stars.sqlite */; };
+		65D409C65AC76885F16A6305 /* ObservationLibraryRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = CED43C189C3109D997B940AF /* ObservationLibraryRepositoryProtocol.swift */; };
+		66EB0A79622C14A2B3D51B88 /* StarSpatialIndex.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB4EC32E5C80C646872A140A /* StarSpatialIndex.swift */; };
+		6982411A39AAF96D3C324D25 /* ConstellationHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC50B424A42EC4C6506BAE8D /* ConstellationHistory.swift */; };
+		69937E5862D0E15E705461EE /* constellations.json in Resources */ = {isa = PBXBuildFile; fileRef = 74EC982877CBE1ED8D04EDFE /* constellations.json */; };
+		6ACA41C2C1570FA65A346E5B /* SkyMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01E203E0FC02083D16C5CBC0 /* SkyMapView.swift */; };
+		6DA34A61E4753711453CA877 /* SatelliteRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2F48C9F7D2BF1C20C55FED7 /* SatelliteRepositoryProtocol.swift */; };
+		71205B3B50FAEA9D6BEF0364 /* SkyMapViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4445E3CD14C4956C6C3B79DA /* SkyMapViewModelTests.swift */; };
+		71708EC2E339F88D5762068E /* UserDefaultsObservationLibraryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B4B43D5322D53BA993D624A /* UserDefaultsObservationLibraryRepository.swift */; };
+		71869CFAFA8102B8D7FAB0F1 /* AppPreferencesRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1472D95980491EBD04A53B9 /* AppPreferencesRepositoryProtocol.swift */; };
+		74A9437D6EED1C5E46A0B3D2 /* ObservationLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DBD04F18EDE6A6FB79162DA /* ObservationLibrary.swift */; };
+		75164AB36149D0299B9C803D /* EclipseCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = A993AB9AB2EBBEB9C976F4FB /* EclipseCatalog.swift */; };
+		77BEC72ABACE350AA95FB017 /* ConstellationMembership.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA1B1DD9BB2D5474D470A5B1 /* ConstellationMembership.swift */; };
+		78CD42AEC72C55BC8A1C6566 /* MetalSkyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60F4EF556024567ACE0C6E0 /* MetalSkyView.swift */; };
+		7964E1626665632EDD59F67C /* milkyway.ktx in Resources */ = {isa = PBXBuildFile; fileRef = FA9285AC32116D5EEFC8E30B /* milkyway.ktx */; };
+		C84B77F5115D439B878669CF /* milkyway.png in Resources */ = {isa = PBXBuildFile; fileRef = D66E73AC7D0849B2B72C5211 /* milkyway.png */; };
+		7CC13F3E68E4866C0C778703 /* TelescopeProfilesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E25AE6047256696D26DF545 /* TelescopeProfilesView.swift */; };
+		7F9056DFA35048F50B08DDA2 /* import_constellations.py in Resources */ = {isa = PBXBuildFile; fileRef = 70A737E2048CCF7D068B1BE8 /* import_constellations.py */; };
+		812F9EABB97CF2311FCE9CCB /* AppAnimation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182FA0464E68E93FF9BF6465 /* AppAnimation.swift */; };
+		8260B9A432A32451DCCF24DA /* Constellation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26AC33B2F499EB004DB95B2B /* Constellation.swift */; };
+		82E146B7DB4DCACCFA2100A0 /* ObservationTargetPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63FE6B3DD27B339D5E58CB0A /* ObservationTargetPickerView.swift */; };
+		8374FFDD02907AA8CE4E73C3 /* Artwork in Resources */ = {isa = PBXBuildFile; fileRef = E14DC793CF710D273FE9DF6B /* Artwork */; };
+		85638F818906EDBDDE2B211E /* SolarSystemRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 085A2A7844EAC4980AE046B7 /* SolarSystemRepository.swift */; };
+		8640BC75855DA53BA15EF04A /* SmallBodyRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC226AE3A0A613A855EF1EEF /* SmallBodyRepository.swift */; };
+		868D074FD99E8423E4070993 /* StarDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68AE6FE2BBD785806714A46F /* StarDetailView.swift */; };
+		899856829F8BDC763BB69B80 /* PROVENANCE.md in Resources */ = {isa = PBXBuildFile; fileRef = 0ECACED57D254A22A24FBBF9 /* PROVENANCE.md */; };
+		8AA9823B1DF524F529F43DB4 /* ECLIPSE-ATTRIBUTION.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8C7A405E31E681BD109E3569 /* ECLIPSE-ATTRIBUTION.txt */; };
+		8B9B54685A9EB9E7F5898770 /* UserDefaultsPreferencesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57532B79569E390721BF1E9C /* UserDefaultsPreferencesRepository.swift */; };
+		8BC8E6E0F68C796C07897E61 /* StarSearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB1BAED7ED785328E9E32971 /* StarSearchViewModel.swift */; };
+		8DAD5A58C86787C84F1FE97C /* ObservationTimeController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B64ABDBDC699ABC463956D2 /* ObservationTimeController.swift */; };
+		8DDC183B9EEC2AA5A8706824 /* ConstellationRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02854E1F89067C172F02532C /* ConstellationRenderer.swift */; };
+		8FBDD62B28877D448805A18A /* SkyMapCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7912A87631C3146C65992E0 /* SkyMapCoordinator.swift */; };
+		916692D38BCE9144334E1FEE /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C03A18015575F25BCAC71B4C /* RootView.swift */; };
+		91DC086A506F435AEB199CD5 /* AppGlassButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9EECEF85A98D9B314F0088C /* AppGlassButton.swift */; };
+		92789B9E80E48110BAE2BB1E /* AppTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01961939505AD336CC8510EE /* AppTypography.swift */; };
+		935BDBA35038DAF957664D42 /* AppGlassSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84F07639E0538E9DC1C1A3C9 /* AppGlassSurface.swift */; };
+		9776162F33F35A33295CC764 /* ConstellationRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60FFE94FF8625683DD86536 /* ConstellationRepositoryProtocol.swift */; };
+		982F5734FACE1663E9169C81 /* constellation_lines_iau.dat in Resources */ = {isa = PBXBuildFile; fileRef = 15BBCEEF40270E0D35B0E0AC /* constellation_lines_iau.dat */; };
+		98CED1317BCD05B7A99D9ADF /* DeepSkyDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20A7DFC24FCA1E089F94CCF /* DeepSkyDetailView.swift */; };
+		9BD6D95DABB2B126830FC704 /* InteractiveSkyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FB44E108411386DB7D1E709 /* InteractiveSkyTests.swift */; };
+		9DD44982AC639EBA2F900C21 /* DeviceOrientationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4884A37692E3C18709A93F21 /* DeviceOrientationService.swift */; };
+		A41065DB0C6BB2508C9DAECA /* MemoryPreferencesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01BF8B7F9B3849AFCFB5FAEE /* MemoryPreferencesRepository.swift */; };
+		A43964D3F9AC4A70987C5D3F /* SolarSystemRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 595180681C6063FF5B4ADCB8 /* SolarSystemRepositoryProtocol.swift */; };
+		A4B4F44E1CC3B9DB4ED080ED /* LocalStarRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F8DC6FB9182D5BBF3A2A17C /* LocalStarRepository.swift */; };
+		A6267ED85A2DF17E8E7ECE55 /* SkyCoordinateGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EF9399CB440811D1E18F146 /* SkyCoordinateGrid.swift */; };
+		A69332C99BCE788AE8B6646F /* SubscriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47A6D8C49AFA8A7C21AC4869 /* SubscriptionView.swift */; };
+		A7B471F422E29DE7165ABCE8 /* smallbodies.json in Resources */ = {isa = PBXBuildFile; fileRef = C6C1116F5AAC797705F4A024 /* smallbodies.json */; };
+		A7DBA33F2B5A37299DF7BE37 /* AppIconButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22C40A64027F703D059B987E /* AppIconButton.swift */; };
+		A9319F2905692412D58D49FB /* DeepSkyRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C89F8AADC6E5D48E53B5438 /* DeepSkyRepository.swift */; };
+		A9488E95C32E9646563DF40B /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C6682FFEC3B57574B0744EE /* AppConfiguration.swift */; };
+		ABCCDF004F81194E85A58695 /* TimeTravelPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC8408E214465E33CA14A1CE /* TimeTravelPanel.swift */; };
+		ABF0816DB6EE34E1EB22BF22 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F476580E689A1224CEA72379 /* InfoPlist.xcstrings */; };
+		AC03B96708FA47E7ADBFC13A /* AppCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F869A1C4AC630DF67C406797 /* AppCoordinatorTests.swift */; };
+		AE3E63AA230265D13B1C8648 /* SmallBodyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08964ABA8471952FC7F1D847 /* SmallBodyView.swift */; };
+		BAF261503E43EC0BCBBD9393 /* SkyArtworkGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F24220A5DFFF667B2B0996 /* SkyArtworkGeometry.swift */; };
+		BC8698174F624659BDD1ABFD /* DIContainerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AA3ABF904E7777684635042 /* DIContainerTests.swift */; };
+		BD1A1AEFFF022256BBEF2B1C /* ObservationPlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = F07C2886AA30E79DCEB37CB8 /* ObservationPlanner.swift */; };
+		C13D3CAB35A4F345460F3A45 /* constellation_lines_supplement.dat in Resources */ = {isa = PBXBuildFile; fileRef = A5F1B5BC3C86E320397B07BD /* constellation_lines_supplement.dat */; };
+		C35B870F4761E26528E7ED5E /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C9208A47E80ACA1552FE8B0 /* AppRoute.swift */; };
+		C82A0F2A24FA30AD60ED6965 /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D4BCA7253E8686F9DC6F29A /* AppPreferences.swift */; };
+		C8753FD0643398C1CD31222F /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB09D9A58CD83A10F67E74E9 /* AppCoordinator.swift */; };
+		CD7F42A447D9C0A02E306662 /* MeteorShower.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65ACBB202ABAA0679D5206B9 /* MeteorShower.swift */; };
+		D187D3B65071D2EEFA295A98 /* MetalSkyRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B229F329AACF948C8E23B64 /* MetalSkyRenderer.swift */; };
+		D1FD865954875BAE98FCC19E /* ScientificDownload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D853BBBE4312A08030307E6 /* ScientificDownload.swift */; };
+		D485130DCF07E58264B4248C /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = D19588C69B63734C67CC3DFC /* Localizable.xcstrings */; };
+		D4F8AC86A458D86AA979DCC4 /* ObservationPlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45750830ED66F1FDC66955E7 /* ObservationPlannerView.swift */; };
+		D813BDE3A48004CB6725EEC5 /* StarSelectionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35C6D35C12E20BBDF928908D /* StarSelectionEngine.swift */; };
+		D993BFFE7BE9E638DD9499B8 /* SkyMapViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B40164E7269BFB6D6C8DD8 /* SkyMapViewModel.swift */; };
+		D9BF5343EE8DAEE90FBA60DE /* LocalConstellationRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23AFEDD35E9063AD83A6FA38 /* LocalConstellationRepository.swift */; };
+		DACA4595220FADB482DA0A0D /* AstronomyCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 037A5B22B778B67728D5D047 /* AstronomyCalendarView.swift */; };
+		DDDD8B290B0C158EB8D41054 /* DeepSkyObject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2257EFD32AF0ECA9C7CE5B44 /* DeepSkyObject.swift */; };
+		E01C8394536847EEDDB7CEC8 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 262F59FA74267B5031ED7FA3 /* SettingsView.swift */; };
+		E0D666B5E24833E74B2BF844 /* SmallBodyRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DEFFD22985A9BB0026DF1C4 /* SmallBodyRepositoryProtocol.swift */; };
+		E27FACD2E61E89CEBF4EB46E /* ObserverDateFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23BCF754439305613EAADEB1 /* ObserverDateFormat.swift */; };
+		E3C07597AA28A5A5457BC9B4 /* SMALLBODY-ATTRIBUTION.txt in Resources */ = {isa = PBXBuildFile; fileRef = 2D3D79F681C594AD9C636ABA /* SMALLBODY-ATTRIBUTION.txt */; };
+		EE98A4CC914C1BDD2F77FEB9 /* CONSTELLATION-ATTRIBUTION.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8C9E97331FEAA67995479D59 /* CONSTELLATION-ATTRIBUTION.txt */; };
+		F18E5F64D0D8101799AFB5C0 /* StarRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF8B38A416B38D27D083B0B3 /* StarRepositoryProtocol.swift */; };
+		F29AED42E11195B90667E95A /* ReminderDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5CA393680921764B75B5B7F /* ReminderDelegate.swift */; };
+		F3D88EDF0F1C130A699E5F2F /* DeepSkyRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = F253AD93D1615B0B190E42BB /* DeepSkyRepositoryProtocol.swift */; };
+		F8BFEE51FCB4F0F273C76F5E /* SkyRenderCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C6EB287BB75D6D0771F7EDC /* SkyRenderCatalog.swift */; };
+		FBACA41EC06A723F4C1BCAE4 /* ConstellationSelectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 494FDB2A0F8AE4312C453D54 /* ConstellationSelectionService.swift */; };
+		FD0D100F2A4DBFD0CBF02A48 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F9EF7D9BB2BDC4E76677816 /* AppColors.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		21DCD730607D9CDC876D7721 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4E4B54216D6CF0B663FB3547 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AC2AF5CE356A8E3F42168400;
+			remoteInfo = SkyExplorer;
+		};
+		564F696A3D3E6BBF0011F832 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4E4B54216D6CF0B663FB3547 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AC2AF5CE356A8E3F42168400;
+			remoteInfo = SkyExplorer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01961939505AD336CC8510EE /* AppTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTypography.swift; sourceTree = "<group>"; };
+		01BF8B7F9B3849AFCFB5FAEE /* MemoryPreferencesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryPreferencesRepository.swift; sourceTree = "<group>"; };
+		01E203E0FC02083D16C5CBC0 /* SkyMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyMapView.swift; sourceTree = "<group>"; };
+		02854E1F89067C172F02532C /* ConstellationRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationRenderer.swift; sourceTree = "<group>"; };
+		037A5B22B778B67728D5D047 /* AstronomyCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AstronomyCalendarView.swift; sourceTree = "<group>"; };
+		06A9CE055F185D8946B04245 /* SolarSystemDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolarSystemDetailViewModel.swift; sourceTree = "<group>"; };
+		079148DFA56B490B72EFF993 /* artwork.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = artwork.json; sourceTree = "<group>"; };
+		085A2A7844EAC4980AE046B7 /* SolarSystemRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolarSystemRepository.swift; sourceTree = "<group>"; };
+		08964ABA8471952FC7F1D847 /* SmallBodyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmallBodyView.swift; sourceTree = "<group>"; };
+		0A31F4C59AE63CC721CD806B /* boundaries.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = boundaries.json; sourceTree = "<group>"; };
+		0ACEB425EF80DC78DBC5B253 /* MILKYWAY-ATTRIBUTION.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "MILKYWAY-ATTRIBUTION.txt"; sourceTree = "<group>"; };
+		0C6EB287BB75D6D0771F7EDC /* SkyRenderCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyRenderCatalog.swift; sourceTree = "<group>"; };
+		0D853BBBE4312A08030307E6 /* ScientificDownload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScientificDownload.swift; sourceTree = "<group>"; };
+		0E25AE6047256696D26DF545 /* TelescopeProfilesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelescopeProfilesView.swift; sourceTree = "<group>"; };
+		0ECACED57D254A22A24FBBF9 /* PROVENANCE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = PROVENANCE.md; sourceTree = "<group>"; };
+		0ED3AF9BF82C23C8109DFA15 /* SatelliteRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SatelliteRepository.swift; sourceTree = "<group>"; };
+		0F7ADF4C1DBD28032F689548 /* SolarSystemRenderState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolarSystemRenderState.swift; sourceTree = "<group>"; };
+		13356752438DBFC7C8B20B2F /* SkyMetalResources.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyMetalResources.swift; sourceTree = "<group>"; };
+		15BBCEEF40270E0D35B0E0AC /* constellation_lines_iau.dat */ = {isa = PBXFileReference; path = constellation_lines_iau.dat; sourceTree = "<group>"; };
+		182FA0464E68E93FF9BF6465 /* AppAnimation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppAnimation.swift; sourceTree = "<group>"; };
+		1B2087343D8569EEA8C17B3D /* SkyExplorerTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SkyExplorerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DEFFD22985A9BB0026DF1C4 /* SmallBodyRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmallBodyRepositoryProtocol.swift; sourceTree = "<group>"; };
+		2257EFD32AF0ECA9C7CE5B44 /* DeepSkyObject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepSkyObject.swift; sourceTree = "<group>"; };
+		22630634BE2CED17CF83A58D /* CONSTELLATION-GPL-3.0.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "CONSTELLATION-GPL-3.0.txt"; sourceTree = "<group>"; };
+		22C40A64027F703D059B987E /* AppIconButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIconButton.swift; sourceTree = "<group>"; };
+		2393FBC338AD55B9152D7D40 /* SkyCamera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyCamera.swift; sourceTree = "<group>"; };
+		23AFEDD35E9063AD83A6FA38 /* LocalConstellationRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalConstellationRepository.swift; sourceTree = "<group>"; };
+		23BCF754439305613EAADEB1 /* ObserverDateFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObserverDateFormat.swift; sourceTree = "<group>"; };
+		262F59FA74267B5031ED7FA3 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		26AC33B2F499EB004DB95B2B /* Constellation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constellation.swift; sourceTree = "<group>"; };
+		2C9208A47E80ACA1552FE8B0 /* AppRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRoute.swift; sourceTree = "<group>"; };
+		2D3D79F681C594AD9C636ABA /* SMALLBODY-ATTRIBUTION.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "SMALLBODY-ATTRIBUTION.txt"; sourceTree = "<group>"; };
+		2D4BCA7253E8686F9DC6F29A /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferences.swift; sourceTree = "<group>"; };
+		2D63B74CF5521A849C74D837 /* ObservationTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationTarget.swift; sourceTree = "<group>"; };
+		2DBD04F18EDE6A6FB79162DA /* ObservationLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationLibrary.swift; sourceTree = "<group>"; };
+		2DCD53E01CB8891C0F0DE9A9 /* AstronomyEngine */ = {isa = PBXFileReference; lastKnownFileType = folder; name = AstronomyEngine; path = Packages/AstronomyEngine; sourceTree = SOURCE_ROOT; };
+		2EE9D88717A7430FF9555510 /* ManualLocationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualLocationView.swift; sourceTree = "<group>"; };
+		2FC9B175DD7B344FF3C0B8C6 /* ScientificDataView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScientificDataView.swift; sourceTree = "<group>"; };
+		31C5DB9313F1AF438C51CFDF /* MeteorShowerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeteorShowerView.swift; sourceTree = "<group>"; };
+		331EFC485A29DCE3EF4A6EDC /* LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = LICENSE.txt; path = ../Packages/AstronomyEngine/Sources/CSGP4/LICENSE.txt; sourceTree = "<group>"; };
+		35C6D35C12E20BBDF928908D /* StarSelectionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarSelectionEngine.swift; sourceTree = "<group>"; };
+		3653ECD1F790BF6F5C7FA04B /* ARTWORK-ATTRIBUTION.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "ARTWORK-ATTRIBUTION.txt"; sourceTree = "<group>"; };
+		3D2FF0B1A037C7566BB484A7 /* AppSpacing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSpacing.swift; sourceTree = "<group>"; };
+		4445E3CD14C4956C6C3B79DA /* SkyMapViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyMapViewModelTests.swift; sourceTree = "<group>"; };
+		45750830ED66F1FDC66955E7 /* ObservationPlannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationPlannerView.swift; sourceTree = "<group>"; };
+		47A6D8C49AFA8A7C21AC4869 /* SubscriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionView.swift; sourceTree = "<group>"; };
+		4884A37692E3C18709A93F21 /* DeviceOrientationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceOrientationService.swift; sourceTree = "<group>"; };
+		494FDB2A0F8AE4312C453D54 /* ConstellationSelectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationSelectionService.swift; sourceTree = "<group>"; };
+		49D7C5BA97A3CF1F0A86C585 /* SkyExplorer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SkyExplorer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4AA3ABF904E7777684635042 /* DIContainerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIContainerTests.swift; sourceTree = "<group>"; };
+		4B64ABDBDC699ABC463956D2 /* ObservationTimeController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationTimeController.swift; sourceTree = "<group>"; };
+		4C89F8AADC6E5D48E53B5438 /* DeepSkyRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepSkyRepository.swift; sourceTree = "<group>"; };
+		4D53F69E929114CC3214264A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		51944090BE32E31B77982BA4 /* AstronomyEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AstronomyEvent.swift; sourceTree = "<group>"; };
+		525CFEF59C2329204641C654 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		53D96CA7B0D7E3A5D3A2A01C /* eclipses.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = eclipses.json; sourceTree = "<group>"; };
+		571B84AD60BFD4DDBD65A451 /* ObservationHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationHubView.swift; sourceTree = "<group>"; };
+		57532B79569E390721BF1E9C /* UserDefaultsPreferencesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsPreferencesRepository.swift; sourceTree = "<group>"; };
+		595180681C6063FF5B4ADCB8 /* SolarSystemRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolarSystemRepositoryProtocol.swift; sourceTree = "<group>"; };
+		5B4B43D5322D53BA993D624A /* UserDefaultsObservationLibraryRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsObservationLibraryRepository.swift; sourceTree = "<group>"; };
+		5ECC6E5BC39B36F6AB12B264 /* Star.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Star.swift; sourceTree = "<group>"; };
+		5F8DC6FB9182D5BBF3A2A17C /* LocalStarRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalStarRepository.swift; sourceTree = "<group>"; };
+		5F9EF7D9BB2BDC4E76677816 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		63FE6B3DD27B339D5E58CB0A /* ObservationTargetPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationTargetPickerView.swift; sourceTree = "<group>"; };
+		65ACBB202ABAA0679D5206B9 /* MeteorShower.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeteorShower.swift; sourceTree = "<group>"; };
+		68AE6FE2BBD785806714A46F /* StarDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarDetailView.swift; sourceTree = "<group>"; };
+		6FB44E108411386DB7D1E709 /* InteractiveSkyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractiveSkyTests.swift; sourceTree = "<group>"; };
+		70A737E2048CCF7D068B1BE8 /* import_constellations.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = import_constellations.py; sourceTree = "<group>"; };
+		7437933C868A78FC2A228026 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		74EC982877CBE1ED8D04EDFE /* constellations.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = constellations.json; sourceTree = "<group>"; };
+		76B1468D017E255943377381 /* DIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIContainer.swift; sourceTree = "<group>"; };
+		84F07639E0538E9DC1C1A3C9 /* AppGlassSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGlassSurface.swift; sourceTree = "<group>"; };
+		8C04852166DA7A377AA217EA /* constellation_data_roman87.dat */ = {isa = PBXFileReference; path = constellation_data_roman87.dat; sourceTree = "<group>"; };
+		8C6682FFEC3B57574B0744EE /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		8C7A405E31E681BD109E3569 /* ECLIPSE-ATTRIBUTION.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "ECLIPSE-ATTRIBUTION.txt"; sourceTree = "<group>"; };
+		8C86850B702D50D678EFDF7E /* TonightSkyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TonightSkyView.swift; sourceTree = "<group>"; };
+		8C9E97331FEAA67995479D59 /* CONSTELLATION-ATTRIBUTION.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "CONSTELLATION-ATTRIBUTION.txt"; sourceTree = "<group>"; };
+		945BA7E3D606D6DB52F5E625 /* AstronomyEventsEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AstronomyEventsEngine.swift; sourceTree = "<group>"; };
+		993EB3B3556B8CD8529B3059 /* deepsky.sqlite */ = {isa = PBXFileReference; lastKnownFileType = file; path = deepsky.sqlite; sourceTree = "<group>"; };
+		9B229F329AACF948C8E23B64 /* MetalSkyRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalSkyRenderer.swift; sourceTree = "<group>"; };
+		9D81A3D7A76BC7A1DEBCFAB5 /* SkyAnnotationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyAnnotationsView.swift; sourceTree = "<group>"; };
+		9EF9399CB440811D1E18F146 /* SkyCoordinateGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyCoordinateGrid.swift; sourceTree = "<group>"; };
+		A1B40164E7269BFB6D6C8DD8 /* SkyMapViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyMapViewModel.swift; sourceTree = "<group>"; };
+		A5F1B5BC3C86E320397B07BD /* constellation_lines_supplement.dat */ = {isa = PBXFileReference; path = constellation_lines_supplement.dat; sourceTree = "<group>"; };
+		A60F4EF556024567ACE0C6E0 /* MetalSkyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalSkyView.swift; sourceTree = "<group>"; };
+		A60FFE94FF8625683DD86536 /* ConstellationRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationRepositoryProtocol.swift; sourceTree = "<group>"; };
+		A7F6CEB4BD68D557A236202D /* SkyExplorerUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SkyExplorerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A891ACB59230EC2B496AB4A2 /* stars.sqlite */ = {isa = PBXFileReference; lastKnownFileType = file; path = stars.sqlite; sourceTree = "<group>"; };
+		A993AB9AB2EBBEB9C976F4FB /* EclipseCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EclipseCatalog.swift; sourceTree = "<group>"; };
+		A9E94FB847B0A020DF7CEF2A /* ConstellationDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationDetailView.swift; sourceTree = "<group>"; };
+		A9EECEF85A98D9B314F0088C /* AppGlassButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGlassButton.swift; sourceTree = "<group>"; };
+		AAE610950CC30150C7B64676 /* SkyExplorerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyExplorerApp.swift; sourceTree = "<group>"; };
+		B280CA48CFD873F5037536FF /* SolarSystemDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolarSystemDetailView.swift; sourceTree = "<group>"; };
+		BC50B424A42EC4C6506BAE8D /* ConstellationHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationHistory.swift; sourceTree = "<group>"; };
+		27AD3768AFF44638B7206CA2 /* meadow.ktx */ = {isa = PBXFileReference; lastKnownFileType = file; path = meadow.ktx; sourceTree = "<group>"; };
+		3DDC1EA23A664EC4BF4E1044 /* ridge.ktx */ = {isa = PBXFileReference; lastKnownFileType = file; path = ridge.ktx; sourceTree = "<group>"; };
+		BDAFE25DD91FEF437AA577BB /* SkyShaders.metal.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = SkyShaders.metal.txt; sourceTree = "<group>"; };
+		BED00C29D73390C57F04503A /* SubscriptionModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionModel.swift; sourceTree = "<group>"; };
+		BED6D5CEE49A51E7455DB5A2 /* MotionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionService.swift; sourceTree = "<group>"; };
+		C03A18015575F25BCAC71B4C /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		C6C1116F5AAC797705F4A024 /* smallbodies.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = smallbodies.json; sourceTree = "<group>"; };
+		C8B3AA5090C5F0D0E420557F /* ROMAN87-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "ROMAN87-LICENSE.txt"; sourceTree = "<group>"; };
+		CA52689F7258B577FA02A596 /* SkyExplorerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyExplorerUITests.swift; sourceTree = "<group>"; };
+		CB26C8B935CFE4F4D55121EB /* SatelliteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SatelliteView.swift; sourceTree = "<group>"; };
+		CC343D106506483CEC67972C /* MoonCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoonCalendarView.swift; sourceTree = "<group>"; };
+		CE028939F575C84D8F5E0873 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		CED43C189C3109D997B940AF /* ObservationLibraryRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationLibraryRepositoryProtocol.swift; sourceTree = "<group>"; };
+		CF8B38A416B38D27D083B0B3 /* StarRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarRepositoryProtocol.swift; sourceTree = "<group>"; };
+		D0F24220A5DFFF667B2B0996 /* SkyArtworkGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyArtworkGeometry.swift; sourceTree = "<group>"; };
+		D19588C69B63734C67CC3DFC /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		D461ED8F2E8AAC6829E00A2C /* SkyTrackingController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyTrackingController.swift; sourceTree = "<group>"; };
+		D6F0C97B9957772498BD806A /* OPENNGC-ATTRIBUTION.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OPENNGC-ATTRIBUTION.txt"; sourceTree = "<group>"; };
+		D8D3C8E77F6439D3678A0885 /* AppCornerRadius.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCornerRadius.swift; sourceTree = "<group>"; };
+		DB4EC32E5C80C646872A140A /* StarSpatialIndex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarSpatialIndex.swift; sourceTree = "<group>"; };
+		DC37AC6D846DE4B42D11191E /* SkyCameraCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyCameraCapture.swift; sourceTree = "<group>"; };
+		DD88D6722A66F22210F6F8D2 /* ObservationReminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationReminders.swift; sourceTree = "<group>"; };
+		E1472D95980491EBD04A53B9 /* AppPreferencesRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferencesRepositoryProtocol.swift; sourceTree = "<group>"; };
+		E14DC793CF710D273FE9DF6B /* Artwork */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Artwork; path = Resources/App/Constellations/Artwork; sourceTree = SOURCE_ROOT; };
+		E789CFC84EB5CFACB5A7EC4F /* SQLiteStarCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SQLiteStarCatalog.swift; sourceTree = "<group>"; };
+		E7912A87631C3146C65992E0 /* SkyMapCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyMapCoordinator.swift; sourceTree = "<group>"; };
+		EA1B1DD9BB2D5474D470A5B1 /* ConstellationMembership.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationMembership.swift; sourceTree = "<group>"; };
+		EB09D9A58CD83A10F67E74E9 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		EB1BAED7ED785328E9E32971 /* StarSearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarSearchViewModel.swift; sourceTree = "<group>"; };
+		EFF74FA6B482A56D5C95AD50 /* libsqlite3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.tbd; path = usr/lib/libsqlite3.tbd; sourceTree = SDKROOT; };
+		F07C2886AA30E79DCEB37CB8 /* ObservationPlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationPlanner.swift; sourceTree = "<group>"; };
+		F20A7DFC24FCA1E089F94CCF /* DeepSkyDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepSkyDetailView.swift; sourceTree = "<group>"; };
+		F253AD93D1615B0B190E42BB /* DeepSkyRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepSkyRepositoryProtocol.swift; sourceTree = "<group>"; };
+		F2F48C9F7D2BF1C20C55FED7 /* SatelliteRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SatelliteRepositoryProtocol.swift; sourceTree = "<group>"; };
+		F476580E689A1224CEA72379 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		F5CA393680921764B75B5B7F /* ReminderDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderDelegate.swift; sourceTree = "<group>"; };
+		F869A1C4AC630DF67C406797 /* AppCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinatorTests.swift; sourceTree = "<group>"; };
+		F9B1079D9DBFA0C602FD9BF6 /* SkyMapState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyMapState.swift; sourceTree = "<group>"; };
+		FA9285AC32116D5EEFC8E30B /* milkyway.ktx */ = {isa = PBXFileReference; lastKnownFileType = file; path = milkyway.ktx; sourceTree = "<group>"; };
+		D66E73AC7D0849B2B72C5211 /* milkyway.png */ = {isa = PBXFileReference; explicitFileType = file; path = milkyway.png; sourceTree = "<group>"; };
+		FC226AE3A0A613A855EF1EEF /* SmallBodyRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmallBodyRepository.swift; sourceTree = "<group>"; };
+		FC71199653441E4CECE1A0FD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		FC8408E214465E33CA14A1CE /* TimeTravelPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeTravelPanel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		08BBD8D0B5F21F6F6715A963 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				132C88093DC4149125171D1E /* AstronomyEngine in Frameworks */,
+				3E70140811FF5D81BA627C88 /* libsqlite3.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		66832269F58D20B922F04D47 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				36B09ADF0D248B3D09D5D802 /* AstronomyEngine in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03A9D656ABCD17712DA2A5CF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				525CFEF59C2329204641C654 /* SearchView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		0B15826CE3413D89AAE68C3E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A9E94FB847B0A020DF7CEF2A /* ConstellationDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		0BECAA62A951F88FA176DF78 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				97D0A36997BC2482DD0E6A36 /* Repositories */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		0F5F220EFE8DF25D88B8A535 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				DC37AC6D846DE4B42D11191E /* SkyCameraCapture.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		0FB5756992719F7CD318D77A /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				23BCF754439305613EAADEB1 /* ObserverDateFormat.swift */,
+				D1C94E9D733442C46536F9AC /* DesignSystem */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		14E28C556461125FDAD007B3 /* Location */ = {
+			isa = PBXGroup;
+			children = (
+				7437933C868A78FC2A228026 /* LocationService.swift */,
+				DD88D6722A66F22210F6F8D2 /* ObservationReminders.swift */,
+			);
+			path = Location;
+			sourceTree = "<group>";
+		};
+		15AB81C816E9F8FB73E04D65 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				06A9CE055F185D8946B04245 /* SolarSystemDetailViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		16C1FA9C85B62129D187CA25 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				E30ED6BCBDBEF9161EF4ED27 /* Constellations */,
+				CAA6D89CAB1EE612B7BD51EE /* DeepSky */,
+				3CE4E4BE2D431C06C1303141 /* Meteors */,
+				B1FFA4E3973AB0CD298681F3 /* Observation */,
+				4C0633236DC5B72CAC52C428 /* Satellites */,
+				CECEF695DCCB40ADB99F139C /* Search */,
+				A9E1C4BFC4C9C3521638A395 /* Settings */,
+				590B6A299573246556D64654 /* SkyMap */,
+				A742D7C0E083312A4487C461 /* SmallBodies */,
+				AC20C2F725F0C97C78E2BD24 /* SolarSystem */,
+				930B692DD1D0FF3AC6EDB1DF /* StarDetails */,
+				8E72E358620F39A7F7392BCD /* Subscription */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		224F8FCED33C2B0C7C2D6C39 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E38C48E72550F35B96700CFB /* App */,
+				54665A3B6F485EC6F3071348 /* Licenses */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		25E28B5CF9E0B9235C3CE5DF /* Constellations */ = {
+			isa = PBXGroup;
+			children = (
+				E14DC793CF710D273FE9DF6B /* Artwork */,
+				3653ECD1F790BF6F5C7FA04B /* ARTWORK-ATTRIBUTION.txt */,
+				079148DFA56B490B72EFF993 /* artwork.json */,
+				0A31F4C59AE63CC721CD806B /* boundaries.json */,
+				8C04852166DA7A377AA217EA /* constellation_data_roman87.dat */,
+				8C9E97331FEAA67995479D59 /* CONSTELLATION-ATTRIBUTION.txt */,
+				22630634BE2CED17CF83A58D /* CONSTELLATION-GPL-3.0.txt */,
+				74EC982877CBE1ED8D04EDFE /* constellations.json */,
+				C8B3AA5090C5F0D0E420557F /* ROMAN87-LICENSE.txt */,
+			);
+			path = Constellations;
+			sourceTree = "<group>";
+		};
+		267665941F0421DCD3BEFCE1 /* Motion */ = {
+			isa = PBXGroup;
+			children = (
+				4884A37692E3C18709A93F21 /* DeviceOrientationService.swift */,
+				BED6D5CEE49A51E7455DB5A2 /* MotionService.swift */,
+			);
+			path = Motion;
+			sourceTree = "<group>";
+		};
+		32291A32BA07A8D57548C513 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8C6682FFEC3B57574B0744EE /* AppConfiguration.swift */,
+				EB09D9A58CD83A10F67E74E9 /* AppCoordinator.swift */,
+				2C9208A47E80ACA1552FE8B0 /* AppRoute.swift */,
+				76B1468D017E255943377381 /* DIContainer.swift */,
+				FC71199653441E4CECE1A0FD /* Info.plist */,
+				F5CA393680921764B75B5B7F /* ReminderDelegate.swift */,
+				C03A18015575F25BCAC71B4C /* RootView.swift */,
+				AAE610950CC30150C7B64676 /* SkyExplorerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3291C367F1897677921463D2 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B280CA48CFD873F5037536FF /* SolarSystemDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3CE4E4BE2D431C06C1303141 /* Meteors */ = {
+			isa = PBXGroup;
+			children = (
+				65ACBB202ABAA0679D5206B9 /* MeteorShower.swift */,
+				31C5DB9313F1AF438C51CFDF /* MeteorShowerView.swift */,
+			);
+			path = Meteors;
+			sourceTree = "<group>";
+		};
+		44FDDE537CFEE5917F8C0700 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				EB1BAED7ED785328E9E32971 /* StarSearchViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		4C0633236DC5B72CAC52C428 /* Satellites */ = {
+			isa = PBXGroup;
+			children = (
+				CB26C8B935CFE4F4D55121EB /* SatelliteView.swift */,
+			);
+			path = Satellites;
+			sourceTree = "<group>";
+		};
+		54665A3B6F485EC6F3071348 /* Licenses */ = {
+			isa = PBXGroup;
+			children = (
+				331EFC485A29DCE3EF4A6EDC /* LICENSE.txt */,
+			);
+			name = Licenses;
+			sourceTree = "<group>";
+		};
+		590B6A299573246556D64654 /* SkyMap */ = {
+			isa = PBXGroup;
+			children = (
+				A5071F551007BE7BAE05092C /* Components */,
+				A15E4F324A2183B2F8C6DFBB /* Coordinator */,
+				8362256276C62915C36635C9 /* Models */,
+				F7A00EB323CB14C3F882D076 /* ViewModels */,
+				9C6161F3C00D5BD8CBE5BCBA /* Views */,
+			);
+			path = SkyMap;
+			sourceTree = "<group>";
+		};
+		5A4C53D8E362117783293D4F /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				0F5F220EFE8DF25D88B8A535 /* Camera */,
+				14E28C556461125FDAD007B3 /* Location */,
+				267665941F0421DCD3BEFCE1 /* Motion */,
+				C5132CB0488A9F305B5B7280 /* Networking */,
+				807193736D19D0CD7EF1AA47 /* Rendering */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		72215302F87108D2ECFDA2A6 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				FD19CF0817D836BDEF8113A9 /* Entities */,
+				89740763921C18257AA639EC /* Repositories */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		7BAA54A159F5B309F3721C15 /* Tools */ = {
+			isa = PBXGroup;
+			children = (
+				70A737E2048CCF7D068B1BE8 /* import_constellations.py */,
+				E1C30E10716937D33BA8101C /* StarCatalog */,
+			);
+			path = Tools;
+			sourceTree = "<group>";
+		};
+		807193736D19D0CD7EF1AA47 /* Rendering */ = {
+			isa = PBXGroup;
+			children = (
+				B16F00A5AB25591D91B23E2B /* Geometry */,
+				C7E5977BD89DBD98622A533F /* Metal */,
+			);
+			path = Rendering;
+			sourceTree = "<group>";
+		};
+		8362256276C62915C36635C9 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F9B1079D9DBFA0C602FD9BF6 /* SkyMapState.swift */,
+				D461ED8F2E8AAC6829E00A2C /* SkyTrackingController.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		89740763921C18257AA639EC /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				E1472D95980491EBD04A53B9 /* AppPreferencesRepositoryProtocol.swift */,
+				A60FFE94FF8625683DD86536 /* ConstellationRepositoryProtocol.swift */,
+				F253AD93D1615B0B190E42BB /* DeepSkyRepositoryProtocol.swift */,
+				CED43C189C3109D997B940AF /* ObservationLibraryRepositoryProtocol.swift */,
+				F2F48C9F7D2BF1C20C55FED7 /* SatelliteRepositoryProtocol.swift */,
+				1DEFFD22985A9BB0026DF1C4 /* SmallBodyRepositoryProtocol.swift */,
+				595180681C6063FF5B4ADCB8 /* SolarSystemRepositoryProtocol.swift */,
+				CF8B38A416B38D27D083B0B3 /* StarRepositoryProtocol.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		8CA1F47B49DAA33B573DEF26 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CE028939F575C84D8F5E0873 /* AboutView.swift */,
+				2FC9B175DD7B344FF3C0B8C6 /* ScientificDataView.swift */,
+				262F59FA74267B5031ED7FA3 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8E72E358620F39A7F7392BCD /* Subscription */ = {
+			isa = PBXGroup;
+			children = (
+				BED00C29D73390C57F04503A /* SubscriptionModel.swift */,
+				47A6D8C49AFA8A7C21AC4869 /* SubscriptionView.swift */,
+			);
+			path = Subscription;
+			sourceTree = "<group>";
+		};
+		8EF973A72E0E50774B8CE645 /* Shaders */ = {
+			isa = PBXGroup;
+			children = (
+				BDAFE25DD91FEF437AA577BB /* SkyShaders.metal.txt */,
+			);
+			path = Shaders;
+			sourceTree = "<group>";
+		};
+		930B692DD1D0FF3AC6EDB1DF /* StarDetails */ = {
+			isa = PBXGroup;
+			children = (
+				A3DCD7F414E56870BF2F2114 /* Views */,
+			);
+			path = StarDetails;
+			sourceTree = "<group>";
+		};
+		97D0A36997BC2482DD0E6A36 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				4C89F8AADC6E5D48E53B5438 /* DeepSkyRepository.swift */,
+				23AFEDD35E9063AD83A6FA38 /* LocalConstellationRepository.swift */,
+				5F8DC6FB9182D5BBF3A2A17C /* LocalStarRepository.swift */,
+				01BF8B7F9B3849AFCFB5FAEE /* MemoryPreferencesRepository.swift */,
+				0ED3AF9BF82C23C8109DFA15 /* SatelliteRepository.swift */,
+				FC226AE3A0A613A855EF1EEF /* SmallBodyRepository.swift */,
+				085A2A7844EAC4980AE046B7 /* SolarSystemRepository.swift */,
+				E789CFC84EB5CFACB5A7EC4F /* SQLiteStarCatalog.swift */,
+				5B4B43D5322D53BA993D624A /* UserDefaultsObservationLibraryRepository.swift */,
+				57532B79569E390721BF1E9C /* UserDefaultsPreferencesRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		9C6161F3C00D5BD8CBE5BCBA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				01E203E0FC02083D16C5CBC0 /* SkyMapView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A15E4F324A2183B2F8C6DFBB /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				E7912A87631C3146C65992E0 /* SkyMapCoordinator.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
+		A3DCD7F414E56870BF2F2114 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				68AE6FE2BBD785806714A46F /* StarDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A5071F551007BE7BAE05092C /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				FC8408E214465E33CA14A1CE /* TimeTravelPanel.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A742D7C0E083312A4487C461 /* SmallBodies */ = {
+			isa = PBXGroup;
+			children = (
+				08964ABA8471952FC7F1D847 /* SmallBodyView.swift */,
+			);
+			path = SmallBodies;
+			sourceTree = "<group>";
+		};
+		A9E1C4BFC4C9C3521638A395 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				E9E43C6F2AB789857B33E284 /* Components */,
+				8CA1F47B49DAA33B573DEF26 /* Views */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		AC20C2F725F0C97C78E2BD24 /* SolarSystem */ = {
+			isa = PBXGroup;
+			children = (
+				15AB81C816E9F8FB73E04D65 /* ViewModels */,
+				3291C367F1897677921463D2 /* Views */,
+			);
+			path = SolarSystem;
+			sourceTree = "<group>";
+		};
+		B16F00A5AB25591D91B23E2B /* Geometry */ = {
+			isa = PBXGroup;
+			children = (
+				02854E1F89067C172F02532C /* ConstellationRenderer.swift */,
+				494FDB2A0F8AE4312C453D54 /* ConstellationSelectionService.swift */,
+				D0F24220A5DFFF667B2B0996 /* SkyArtworkGeometry.swift */,
+				2393FBC338AD55B9152D7D40 /* SkyCamera.swift */,
+				9EF9399CB440811D1E18F146 /* SkyCoordinateGrid.swift */,
+				0C6EB287BB75D6D0771F7EDC /* SkyRenderCatalog.swift */,
+				0F7ADF4C1DBD28032F689548 /* SolarSystemRenderState.swift */,
+				35C6D35C12E20BBDF928908D /* StarSelectionEngine.swift */,
+				DB4EC32E5C80C646872A140A /* StarSpatialIndex.swift */,
+			);
+			path = Geometry;
+			sourceTree = "<group>";
+		};
+		B1FFA4E3973AB0CD298681F3 /* Observation */ = {
+			isa = PBXGroup;
+			children = (
+				037A5B22B778B67728D5D047 /* AstronomyCalendarView.swift */,
+				945BA7E3D606D6DB52F5E625 /* AstronomyEventsEngine.swift */,
+				A993AB9AB2EBBEB9C976F4FB /* EclipseCatalog.swift */,
+				CC343D106506483CEC67972C /* MoonCalendarView.swift */,
+				571B84AD60BFD4DDBD65A451 /* ObservationHubView.swift */,
+				2DBD04F18EDE6A6FB79162DA /* ObservationLibrary.swift */,
+				F07C2886AA30E79DCEB37CB8 /* ObservationPlanner.swift */,
+				45750830ED66F1FDC66955E7 /* ObservationPlannerView.swift */,
+				63FE6B3DD27B339D5E58CB0A /* ObservationTargetPickerView.swift */,
+				0E25AE6047256696D26DF545 /* TelescopeProfilesView.swift */,
+				8C86850B702D50D678EFDF7E /* TonightSkyView.swift */,
+			);
+			path = Observation;
+			sourceTree = "<group>";
+		};
+		B3D45AAC1C9F00541118FC01 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F869A1C4AC630DF67C406797 /* AppCoordinatorTests.swift */,
+				4AA3ABF904E7777684635042 /* DIContainerTests.swift */,
+				6FB44E108411386DB7D1E709 /* InteractiveSkyTests.swift */,
+				4445E3CD14C4956C6C3B79DA /* SkyMapViewModelTests.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B9E373A69455282ACBE1DD9D /* SkyExplorerTests */ = {
+			isa = PBXGroup;
+			children = (
+				B3D45AAC1C9F00541118FC01 /* App */,
+			);
+			path = SkyExplorerTests;
+			sourceTree = "<group>";
+		};
+		BD30506D5AAD27E73E700BB0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				EFF74FA6B482A56D5C95AD50 /* libsqlite3.tbd */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		C5132CB0488A9F305B5B7280 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				0D853BBBE4312A08030307E6 /* ScientificDownload.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		C7E5977BD89DBD98622A533F /* Metal */ = {
+			isa = PBXGroup;
+			children = (
+				9B229F329AACF948C8E23B64 /* MetalSkyRenderer.swift */,
+				A60F4EF556024567ACE0C6E0 /* MetalSkyView.swift */,
+				9D81A3D7A76BC7A1DEBCFAB5 /* SkyAnnotationsView.swift */,
+				13356752438DBFC7C8B20B2F /* SkyMetalResources.swift */,
+			);
+			path = Metal;
+			sourceTree = "<group>";
+		};
+		CA530A36882E7637B2735932 = {
+			isa = PBXGroup;
+			children = (
+				32291A32BA07A8D57548C513 /* App */,
+				5A4C53D8E362117783293D4F /* Core */,
+				0BECAA62A951F88FA176DF78 /* Data */,
+				72215302F87108D2ECFDA2A6 /* Domain */,
+				16C1FA9C85B62129D187CA25 /* Features */,
+				F5E2A9FB31D2D98B2474552D /* Packages */,
+				224F8FCED33C2B0C7C2D6C39 /* Resources */,
+				0FB5756992719F7CD318D77A /* Shared */,
+				B9E373A69455282ACBE1DD9D /* SkyExplorerTests */,
+				F9B2BE93EC2F3BCC7F3BCBB1 /* SkyExplorerUITests */,
+				7BAA54A159F5B309F3721C15 /* Tools */,
+				BD30506D5AAD27E73E700BB0 /* Frameworks */,
+				D94C37F3D78CE4D615CF5296 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CAA6D89CAB1EE612B7BD51EE /* DeepSky */ = {
+			isa = PBXGroup;
+			children = (
+				F20A7DFC24FCA1E089F94CCF /* DeepSkyDetailView.swift */,
+			);
+			path = DeepSky;
+			sourceTree = "<group>";
+		};
+		CECEF695DCCB40ADB99F139C /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				44FDDE537CFEE5917F8C0700 /* ViewModels */,
+				03A9D656ABCD17712DA2A5CF /* Views */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		D1C94E9D733442C46536F9AC /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				182FA0464E68E93FF9BF6465 /* AppAnimation.swift */,
+				5F9EF7D9BB2BDC4E76677816 /* AppColors.swift */,
+				D8D3C8E77F6439D3678A0885 /* AppCornerRadius.swift */,
+				A9EECEF85A98D9B314F0088C /* AppGlassButton.swift */,
+				84F07639E0538E9DC1C1A3C9 /* AppGlassSurface.swift */,
+				22C40A64027F703D059B987E /* AppIconButton.swift */,
+				3D2FF0B1A037C7566BB484A7 /* AppSpacing.swift */,
+				01961939505AD336CC8510EE /* AppTypography.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		D94C37F3D78CE4D615CF5296 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				49D7C5BA97A3CF1F0A86C585 /* SkyExplorer.app */,
+				1B2087343D8569EEA8C17B3D /* SkyExplorerTests.xctest */,
+				A7F6CEB4BD68D557A236202D /* SkyExplorerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E1C30E10716937D33BA8101C /* StarCatalog */ = {
+			isa = PBXGroup;
+			children = (
+				15BBCEEF40270E0D35B0E0AC /* constellation_lines_iau.dat */,
+				A5F1B5BC3C86E320397B07BD /* constellation_lines_supplement.dat */,
+			);
+			path = StarCatalog;
+			sourceTree = "<group>";
+		};
+		E30ED6BCBDBEF9161EF4ED27 /* Constellations */ = {
+			isa = PBXGroup;
+			children = (
+				0B15826CE3413D89AAE68C3E /* Views */,
+			);
+			path = Constellations;
+			sourceTree = "<group>";
+		};
+		E38C48E72550F35B96700CFB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4D53F69E929114CC3214264A /* Assets.xcassets */,
+				F476580E689A1224CEA72379 /* InfoPlist.xcstrings */,
+				D19588C69B63734C67CC3DFC /* Localizable.xcstrings */,
+				F86F75F497E8D0C772328854 /* Catalog */,
+				25E28B5CF9E0B9235C3CE5DF /* Constellations */,
+				27AD3768AFF44638B7206CA2 /* meadow.ktx */,
+				3DDC1EA23A664EC4BF4E1044 /* ridge.ktx */,
+				8EF973A72E0E50774B8CE645 /* Shaders */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		E9E43C6F2AB789857B33E284 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2EE9D88717A7430FF9555510 /* ManualLocationView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		F5E2A9FB31D2D98B2474552D /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				2DCD53E01CB8891C0F0DE9A9 /* AstronomyEngine */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		F7A00EB323CB14C3F882D076 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				4B64ABDBDC699ABC463956D2 /* ObservationTimeController.swift */,
+				A1B40164E7269BFB6D6C8DD8 /* SkyMapViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		F86F75F497E8D0C772328854 /* Catalog */ = {
+			isa = PBXGroup;
+			children = (
+				993EB3B3556B8CD8529B3059 /* deepsky.sqlite */,
+				8C7A405E31E681BD109E3569 /* ECLIPSE-ATTRIBUTION.txt */,
+				53D96CA7B0D7E3A5D3A2A01C /* eclipses.json */,
+				0ACEB425EF80DC78DBC5B253 /* MILKYWAY-ATTRIBUTION.txt */,
+				FA9285AC32116D5EEFC8E30B /* milkyway.ktx */,
+				D66E73AC7D0849B2B72C5211 /* milkyway.png */,
+				D6F0C97B9957772498BD806A /* OPENNGC-ATTRIBUTION.txt */,
+				0ECACED57D254A22A24FBBF9 /* PROVENANCE.md */,
+				C6C1116F5AAC797705F4A024 /* smallbodies.json */,
+				2D3D79F681C594AD9C636ABA /* SMALLBODY-ATTRIBUTION.txt */,
+				A891ACB59230EC2B496AB4A2 /* stars.sqlite */,
+			);
+			path = Catalog;
+			sourceTree = "<group>";
+		};
+		F9B2BE93EC2F3BCC7F3BCBB1 /* SkyExplorerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				CA52689F7258B577FA02A596 /* SkyExplorerUITests.swift */,
+			);
+			path = SkyExplorerUITests;
+			sourceTree = "<group>";
+		};
+		FD19CF0817D836BDEF8113A9 /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				2D4BCA7253E8686F9DC6F29A /* AppPreferences.swift */,
+				51944090BE32E31B77982BA4 /* AstronomyEvent.swift */,
+				26AC33B2F499EB004DB95B2B /* Constellation.swift */,
+				BC50B424A42EC4C6506BAE8D /* ConstellationHistory.swift */,
+				EA1B1DD9BB2D5474D470A5B1 /* ConstellationMembership.swift */,
+				2257EFD32AF0ECA9C7CE5B44 /* DeepSkyObject.swift */,
+				2D63B74CF5521A849C74D837 /* ObservationTarget.swift */,
+				5ECC6E5BC39B36F6AB12B264 /* Star.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		045A75FB06E1AB4F4C1D363F /* SkyExplorerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 525449391A30F41EBA30CDE9 /* Build configuration list for PBXNativeTarget "SkyExplorerTests" */;
+			buildPhases = (
+				5A9FE56BE4747AC2123CAB69 /* Sources */,
+				66832269F58D20B922F04D47 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				96AEC0F0019F700426DAE199 /* PBXTargetDependency */,
+			);
+			name = SkyExplorerTests;
+			packageProductDependencies = (
+				E44EEA14FDA9E135EF35D262 /* AstronomyEngine */,
+			);
+			productName = SkyExplorerTests;
+			productReference = 1B2087343D8569EEA8C17B3D /* SkyExplorerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6453202D44BB449327477DCF /* SkyExplorerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0090A722BA099CAFAFC1C767 /* Build configuration list for PBXNativeTarget "SkyExplorerUITests" */;
+			buildPhases = (
+				B3FBEDEFFEFB1738D6535491 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5BCC03BB501213608AC91B6A /* PBXTargetDependency */,
+			);
+			name = SkyExplorerUITests;
+			packageProductDependencies = (
+			);
+			productName = SkyExplorerUITests;
+			productReference = A7F6CEB4BD68D557A236202D /* SkyExplorerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		AC2AF5CE356A8E3F42168400 /* SkyExplorer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B102869BAD7C4B9F5445B344 /* Build configuration list for PBXNativeTarget "SkyExplorer" */;
+			buildPhases = (
+				B8DD40D0055F2C58277264AD /* Sources */,
+				9A93923E8CB5EE1F537B17EC /* Resources */,
+				08BBD8D0B5F21F6F6715A963 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SkyExplorer;
+			packageProductDependencies = (
+				4C562941182B3D66325EE06D /* AstronomyEngine */,
+			);
+			productName = SkyExplorer;
+			productReference = 49D7C5BA97A3CF1F0A86C585 /* SkyExplorer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4E4B54216D6CF0B663FB3547 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					045A75FB06E1AB4F4C1D363F = {
+						ProvisioningStyle = Automatic;
+					};
+					6453202D44BB449327477DCF = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = AC2AF5CE356A8E3F42168400;
+					};
+					AC2AF5CE356A8E3F42168400 = {
+						DevelopmentTeam = 48H36G968L;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = CC718F3098B7C2C1458EF66F /* Build configuration list for PBXProject "SkyExplorer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				vi,
+			);
+			mainGroup = CA530A36882E7637B2735932;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				62C7CA6B754C3A520FA9F211 /* XCLocalSwiftPackageReference "Packages/AstronomyEngine" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D94C37F3D78CE4D615CF5296 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AC2AF5CE356A8E3F42168400 /* SkyExplorer */,
+				045A75FB06E1AB4F4C1D363F /* SkyExplorerTests */,
+				6453202D44BB449327477DCF /* SkyExplorerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9A93923E8CB5EE1F537B17EC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03346712DDC687FDBE242BC7 /* ARTWORK-ATTRIBUTION.txt in Resources */,
+				8374FFDD02907AA8CE4E73C3 /* Artwork in Resources */,
+				452DBCFBA0D037AED66182BE /* Assets.xcassets in Resources */,
+				EE98A4CC914C1BDD2F77FEB9 /* CONSTELLATION-ATTRIBUTION.txt in Resources */,
+				4A108FEE6B4783537DA0914E /* CONSTELLATION-GPL-3.0.txt in Resources */,
+				8AA9823B1DF524F529F43DB4 /* ECLIPSE-ATTRIBUTION.txt in Resources */,
+				ABF0816DB6EE34E1EB22BF22 /* InfoPlist.xcstrings in Resources */,
+				08281B7D6DF0458B21DE8D90 /* LICENSE.txt in Resources */,
+				D485130DCF07E58264B4248C /* Localizable.xcstrings in Resources */,
+				1D863B0897AB4C44D6020E4D /* MILKYWAY-ATTRIBUTION.txt in Resources */,
+				40260D42C93AE8BF1A721008 /* OPENNGC-ATTRIBUTION.txt in Resources */,
+				899856829F8BDC763BB69B80 /* PROVENANCE.md in Resources */,
+				4F98B7D26FF231D2C20DB971 /* ROMAN87-LICENSE.txt in Resources */,
+				E3C07597AA28A5A5457BC9B4 /* SMALLBODY-ATTRIBUTION.txt in Resources */,
+				1E9CFB4FB41F46CCA38E6247 /* meadow.ktx in Resources */,
+				1E73DE0C71C348D6B2C30EB4 /* ridge.ktx in Resources */,
+				62BB81FFB3BCE4C3A2E63515 /* SkyShaders.metal.txt in Resources */,
+				56127CCC1706AD330072AD7F /* artwork.json in Resources */,
+				3FA8C3C361EEE9DB5F038409 /* boundaries.json in Resources */,
+				33027027E93FE4C4C991DE30 /* constellation_data_roman87.dat in Resources */,
+				982F5734FACE1663E9169C81 /* constellation_lines_iau.dat in Resources */,
+				C13D3CAB35A4F345460F3A45 /* constellation_lines_supplement.dat in Resources */,
+				69937E5862D0E15E705461EE /* constellations.json in Resources */,
+				3BE2497B2F196F3C018643CE /* deepsky.sqlite in Resources */,
+				624F74B82F091F7CBD5345C7 /* eclipses.json in Resources */,
+				7F9056DFA35048F50B08DDA2 /* import_constellations.py in Resources */,
+				7964E1626665632EDD59F67C /* milkyway.ktx in Resources */,
+				C84B77F5115D439B878669CF /* milkyway.png in Resources */,
+				A7B471F422E29DE7165ABCE8 /* smallbodies.json in Resources */,
+				63D3F4E2D8781EBBF3E7AE7D /* stars.sqlite in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5A9FE56BE4747AC2123CAB69 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC03B96708FA47E7ADBFC13A /* AppCoordinatorTests.swift in Sources */,
+				BC8698174F624659BDD1ABFD /* DIContainerTests.swift in Sources */,
+				9BD6D95DABB2B126830FC704 /* InteractiveSkyTests.swift in Sources */,
+				71205B3B50FAEA9D6BEF0364 /* SkyMapViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3FBEDEFFEFB1738D6535491 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F9D1E37030BCB30732483A8 /* SkyExplorerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8DD40D0055F2C58277264AD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19A1C87EA1D2DF38CC0585AB /* AboutView.swift in Sources */,
+				812F9EABB97CF2311FCE9CCB /* AppAnimation.swift in Sources */,
+				FD0D100F2A4DBFD0CBF02A48 /* AppColors.swift in Sources */,
+				A9488E95C32E9646563DF40B /* AppConfiguration.swift in Sources */,
+				C8753FD0643398C1CD31222F /* AppCoordinator.swift in Sources */,
+				127A82CB5DF17F90387F0D14 /* AppCornerRadius.swift in Sources */,
+				91DC086A506F435AEB199CD5 /* AppGlassButton.swift in Sources */,
+				935BDBA35038DAF957664D42 /* AppGlassSurface.swift in Sources */,
+				A7DBA33F2B5A37299DF7BE37 /* AppIconButton.swift in Sources */,
+				C82A0F2A24FA30AD60ED6965 /* AppPreferences.swift in Sources */,
+				71869CFAFA8102B8D7FAB0F1 /* AppPreferencesRepositoryProtocol.swift in Sources */,
+				C35B870F4761E26528E7ED5E /* AppRoute.swift in Sources */,
+				4F31E523B8D77F410E0FB9A9 /* AppSpacing.swift in Sources */,
+				92789B9E80E48110BAE2BB1E /* AppTypography.swift in Sources */,
+				DACA4595220FADB482DA0A0D /* AstronomyCalendarView.swift in Sources */,
+				556A7AC732F7E59AD1417645 /* AstronomyEvent.swift in Sources */,
+				3630CBC3FED85710DEBFA1C7 /* AstronomyEventsEngine.swift in Sources */,
+				8260B9A432A32451DCCF24DA /* Constellation.swift in Sources */,
+				494EBA29ED171AD3AB56D260 /* ConstellationDetailView.swift in Sources */,
+				6982411A39AAF96D3C324D25 /* ConstellationHistory.swift in Sources */,
+				77BEC72ABACE350AA95FB017 /* ConstellationMembership.swift in Sources */,
+				8DDC183B9EEC2AA5A8706824 /* ConstellationRenderer.swift in Sources */,
+				9776162F33F35A33295CC764 /* ConstellationRepositoryProtocol.swift in Sources */,
+				FBACA41EC06A723F4C1BCAE4 /* ConstellationSelectionService.swift in Sources */,
+				0076165784110673139193D8 /* DIContainer.swift in Sources */,
+				98CED1317BCD05B7A99D9ADF /* DeepSkyDetailView.swift in Sources */,
+				DDDD8B290B0C158EB8D41054 /* DeepSkyObject.swift in Sources */,
+				A9319F2905692412D58D49FB /* DeepSkyRepository.swift in Sources */,
+				F3D88EDF0F1C130A699E5F2F /* DeepSkyRepositoryProtocol.swift in Sources */,
+				9DD44982AC639EBA2F900C21 /* DeviceOrientationService.swift in Sources */,
+				75164AB36149D0299B9C803D /* EclipseCatalog.swift in Sources */,
+				D9BF5343EE8DAEE90FBA60DE /* LocalConstellationRepository.swift in Sources */,
+				A4B4F44E1CC3B9DB4ED080ED /* LocalStarRepository.swift in Sources */,
+				3B6F8B30305148F8CD2E0354 /* LocationService.swift in Sources */,
+				0112648CA2BCFA25B59DD906 /* ManualLocationView.swift in Sources */,
+				A41065DB0C6BB2508C9DAECA /* MemoryPreferencesRepository.swift in Sources */,
+				D187D3B65071D2EEFA295A98 /* MetalSkyRenderer.swift in Sources */,
+				78CD42AEC72C55BC8A1C6566 /* MetalSkyView.swift in Sources */,
+				CD7F42A447D9C0A02E306662 /* MeteorShower.swift in Sources */,
+				4274FB353989054C3D105AD6 /* MeteorShowerView.swift in Sources */,
+				1E32351EABC2170E333B36C8 /* MoonCalendarView.swift in Sources */,
+				23FEA9791A4E91AADBF3FF25 /* MotionService.swift in Sources */,
+				1B95BEB3C1D9699DA9BA1873 /* ObservationHubView.swift in Sources */,
+				74A9437D6EED1C5E46A0B3D2 /* ObservationLibrary.swift in Sources */,
+				65D409C65AC76885F16A6305 /* ObservationLibraryRepositoryProtocol.swift in Sources */,
+				BD1A1AEFFF022256BBEF2B1C /* ObservationPlanner.swift in Sources */,
+				D4F8AC86A458D86AA979DCC4 /* ObservationPlannerView.swift in Sources */,
+				1897A5027F212A61B0E2B6E7 /* ObservationReminders.swift in Sources */,
+				4FC41115358BEE5EC0DFFC88 /* ObservationTarget.swift in Sources */,
+				82E146B7DB4DCACCFA2100A0 /* ObservationTargetPickerView.swift in Sources */,
+				8DAD5A58C86787C84F1FE97C /* ObservationTimeController.swift in Sources */,
+				E27FACD2E61E89CEBF4EB46E /* ObserverDateFormat.swift in Sources */,
+				F29AED42E11195B90667E95A /* ReminderDelegate.swift in Sources */,
+				916692D38BCE9144334E1FEE /* RootView.swift in Sources */,
+				52A7E7ED0DEA7C550E4409EF /* SQLiteStarCatalog.swift in Sources */,
+				591A230401CFD9D071159E33 /* SatelliteRepository.swift in Sources */,
+				6DA34A61E4753711453CA877 /* SatelliteRepositoryProtocol.swift in Sources */,
+				060B22C65040296349AB5FFE /* SatelliteView.swift in Sources */,
+				15AC04D1EDEBD270B92DE1CD /* ScientificDataView.swift in Sources */,
+				D1FD865954875BAE98FCC19E /* ScientificDownload.swift in Sources */,
+				5252AA562B91C565917FD1E2 /* SearchView.swift in Sources */,
+				E01C8394536847EEDDB7CEC8 /* SettingsView.swift in Sources */,
+				3C7C4DE936520731F6EA7DA5 /* SkyAnnotationsView.swift in Sources */,
+				BAF261503E43EC0BCBBD9393 /* SkyArtworkGeometry.swift in Sources */,
+				46FB9DC74A010AFF574B2203 /* SkyCamera.swift in Sources */,
+				440C464AF91B2B046903391F /* SkyCameraCapture.swift in Sources */,
+				A6267ED85A2DF17E8E7ECE55 /* SkyCoordinateGrid.swift in Sources */,
+				5DB10E10E62113C680887CE3 /* SkyExplorerApp.swift in Sources */,
+				8FBDD62B28877D448805A18A /* SkyMapCoordinator.swift in Sources */,
+				019D126405CE0A7041EE4BFA /* SkyMapState.swift in Sources */,
+				6ACA41C2C1570FA65A346E5B /* SkyMapView.swift in Sources */,
+				D993BFFE7BE9E638DD9499B8 /* SkyMapViewModel.swift in Sources */,
+				3B49E1851563915B01422FE0 /* SkyMetalResources.swift in Sources */,
+				F8BFEE51FCB4F0F273C76F5E /* SkyRenderCatalog.swift in Sources */,
+				2CA526E7B45872741C69C477 /* SkyTrackingController.swift in Sources */,
+				8640BC75855DA53BA15EF04A /* SmallBodyRepository.swift in Sources */,
+				E0D666B5E24833E74B2BF844 /* SmallBodyRepositoryProtocol.swift in Sources */,
+				AE3E63AA230265D13B1C8648 /* SmallBodyView.swift in Sources */,
+				022505BE925611C11EC40D3E /* SolarSystemDetailView.swift in Sources */,
+				23C297E450BD1CF01B0E56E6 /* SolarSystemDetailViewModel.swift in Sources */,
+				2DF6A4F7B97F478534442740 /* SolarSystemRenderState.swift in Sources */,
+				85638F818906EDBDDE2B211E /* SolarSystemRepository.swift in Sources */,
+				A43964D3F9AC4A70987C5D3F /* SolarSystemRepositoryProtocol.swift in Sources */,
+				0DF6EDCBDBABD456CC6C1F46 /* Star.swift in Sources */,
+				868D074FD99E8423E4070993 /* StarDetailView.swift in Sources */,
+				F18E5F64D0D8101799AFB5C0 /* StarRepositoryProtocol.swift in Sources */,
+				8BC8E6E0F68C796C07897E61 /* StarSearchViewModel.swift in Sources */,
+				D813BDE3A48004CB6725EEC5 /* StarSelectionEngine.swift in Sources */,
+				66EB0A79622C14A2B3D51B88 /* StarSpatialIndex.swift in Sources */,
+				2340BE49F1E5A681F85DEE92 /* SubscriptionModel.swift in Sources */,
+				A69332C99BCE788AE8B6646F /* SubscriptionView.swift in Sources */,
+				7CC13F3E68E4866C0C778703 /* TelescopeProfilesView.swift in Sources */,
+				ABCCDF004F81194E85A58695 /* TimeTravelPanel.swift in Sources */,
+				235D5662B552AC627FB223E2 /* TonightSkyView.swift in Sources */,
+				71708EC2E339F88D5762068E /* UserDefaultsObservationLibraryRepository.swift in Sources */,
+				8B9B54685A9EB9E7F5898770 /* UserDefaultsPreferencesRepository.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5BCC03BB501213608AC91B6A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AC2AF5CE356A8E3F42168400 /* SkyExplorer */;
+			targetProxy = 564F696A3D3E6BBF0011F832 /* PBXContainerItemProxy */;
+		};
+		96AEC0F0019F700426DAE199 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AC2AF5CE356A8E3F42168400 /* SkyExplorer */;
+			targetProxy = 21DCD730607D9CDC876D7721 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2303B3F6D176884E5C99A135 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 48H36G968L;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.skyexplorer.ios.linhpq;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		375A0AFC9787ACB97AC3B8A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.skyexplorer.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SkyExplorer.app/SkyExplorer";
+			};
+			name = Debug;
+		};
+		42C6D4756D9F257264E2AC9C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.skyexplorer.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SkyExplorer;
+			};
+			name = Debug;
+		};
+		65237B193E80AE8FFD090D42 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		B8C9C84D7C8C437859C1D20D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 48H36G968L;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.skyexplorer.ios.linhpq;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C4BA3D4EC41D01FD4D2E99F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.skyexplorer.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SkyExplorer;
+			};
+			name = Release;
+		};
+		F3100C412E3CC17A9F0A1AC9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.skyexplorer.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SkyExplorer.app/SkyExplorer";
+			};
+			name = Release;
+		};
+		FF9E213BE14AB19B79C7BF2D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0090A722BA099CAFAFC1C767 /* Build configuration list for PBXNativeTarget "SkyExplorerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				42C6D4756D9F257264E2AC9C /* Debug */,
+				C4BA3D4EC41D01FD4D2E99F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		525449391A30F41EBA30CDE9 /* Build configuration list for PBXNativeTarget "SkyExplorerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				375A0AFC9787ACB97AC3B8A8 /* Debug */,
+				F3100C412E3CC17A9F0A1AC9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B102869BAD7C4B9F5445B344 /* Build configuration list for PBXNativeTarget "SkyExplorer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B8C9C84D7C8C437859C1D20D /* Debug */,
+				2303B3F6D176884E5C99A135 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CC718F3098B7C2C1458EF66F /* Build configuration list for PBXProject "SkyExplorer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65237B193E80AE8FFD090D42 /* Debug */,
+				FF9E213BE14AB19B79C7BF2D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		62C7CA6B754C3A520FA9F211 /* XCLocalSwiftPackageReference "Packages/AstronomyEngine" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/AstronomyEngine;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4C562941182B3D66325EE06D /* AstronomyEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AstronomyEngine;
+		};
+		E44EEA14FDA9E135EF35D262 /* AstronomyEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AstronomyEngine;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 4E4B54216D6CF0B663FB3547 /* Project object */;
+}

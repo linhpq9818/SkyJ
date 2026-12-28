@@ -1,0 +1,117 @@
+name: SkyExplorer
+options:
+  minimumXcodeGenVersion: 2.40.0
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: en
+  knownRegions:
+    - en
+    - vi
+    - Base
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    SWIFT_EMIT_LOC_STRINGS: YES
+    CODE_SIGN_STYLE: Automatic
+packages:
+  AstronomyEngine:
+    path: Packages/AstronomyEngine
+targets:
+  SkyExplorer:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - Core
+      - Domain
+      - Data
+      - Features
+      - Shared
+      - path: Resources/App
+        group: Resources
+        excludes:
+          - Catalog/stars.json
+          - Constellations/Artwork
+      - path: Resources/App/Constellations/Artwork
+        type: folder
+        buildPhase: resources
+        createIntermediateGroups: true
+      - path: Packages/AstronomyEngine/Sources/CSGP4/LICENSE.txt
+        group: Resources/Licenses
+        buildPhase: resources
+      - path: Tools/StarCatalog/constellation_lines_iau.dat
+        group: Tools/StarCatalog
+        buildPhase: resources
+      - path: Tools/StarCatalog/constellation_lines_supplement.dat
+        group: Tools/StarCatalog
+        buildPhase: resources
+      - path: Tools/import_constellations.py
+        group: Tools
+        buildPhase: resources
+    dependencies:
+      - package: AstronomyEngine
+      - sdk: libsqlite3.tbd
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: SkyExplorer
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        NSLocationWhenInUseUsageDescription: SkyExplorer uses your location to calculate the sky above you.
+        NSMotionUsageDescription: SkyExplorer uses device orientation to align the sky map with the direction you are pointing.
+        CFBundleURLTypes:
+          - CFBundleURLName: app.skyexplorer.navigation
+            CFBundleURLSchemes:
+              - skyexplorer
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.skyexplorer.ios.linhpq
+        DEVELOPMENT_TEAM: 48H36G968L
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+  SkyExplorerTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - SkyExplorerTests
+    dependencies:
+      - target: SkyExplorer
+      - package: AstronomyEngine
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: app.skyexplorer.tests
+  SkyExplorerUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - SkyExplorerUITests
+    dependencies:
+      - target: SkyExplorer
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: app.skyexplorer.uitests
+schemes:
+  SkyExplorer:
+    build:
+      targets:
+        SkyExplorer: all
+        SkyExplorerTests: [test]
+        SkyExplorerUITests: [test]
+    test:
+      targets:
+        - SkyExplorerTests
+        - SkyExplorerUITests

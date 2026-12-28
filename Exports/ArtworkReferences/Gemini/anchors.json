@@ -1,0 +1,37 @@
+{
+  "id": "Gem",
+  "canvas": [
+    2048,
+    2048
+  ],
+  "origin": "top-left",
+  "anchors": [
+    {
+      "starID": "HIP 37740",
+      "u": 0.0546875,
+      "v": 0.31640625,
+      "name": null,
+      "bayer": "Kap",
+      "pixelX": 112.0,
+      "pixelY": 648.0
+    },
+    {
+      "starID": "HIP 32362",
+      "u": 0.45703125,
+      "v": 0.984375,
+      "name": "Alzirr",
+      "bayer": "Xi",
+      "pixelX": 936.0,
+      "pixelY": 2016.0
+    },
+    {
+      "starID": "HIP 28734",
+      "u": 0.97265625,
+      "v": 0.64453125,
+      "name": null,
+      "bayer": null,
+      "pixelX": 1992.0,
+      "pixelY": 1320.0
+    }
+  ]
+}

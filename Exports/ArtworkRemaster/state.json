@@ -1,0 +1,2467 @@
+{
+  "andromeda.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00075,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "And",
+    "filename": "andromeda.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0355,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0001,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 339846,
+    "quality": "medium",
+    "sourceSHA256": "1e631fa6846b3805b9708b03089cf38df160b51a2ca50b7ec17dcd1e8e55eefb",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9971,
+    "transparentFraction": 0.8329
+  },
+  "antlia.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00054,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Ant",
+    "filename": "antlia.png",
+    "flags": [],
+    "ktxBytes": 158536,
+    "meanAlpha": 0.0981,
+    "mipLevels": 10,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0018,
+    "outputSize": [
+      512,
+      512
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 149734,
+    "quality": "medium",
+    "sourceSHA256": "54d70b95614ef0f3a937e6ae49eadb798eb58b0cddd2db6c346849a1e3eed41d",
+    "sourceSize": [
+      128,
+      128
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9985,
+    "transparentFraction": 0.7089
+  },
+  "apus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00051,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Aps",
+    "filename": "apus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0906,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0409,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 414223,
+    "quality": "medium",
+    "sourceSHA256": "521a9258b2e067b722ffbe19b6b4947bea03fa52175be9c127d96261cf0cc5e0",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9964,
+    "transparentFraction": 0.7322
+  },
+  "aquarius.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00435,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Aqr",
+    "filename": "aquarius.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.108,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0011,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 501638,
+    "quality": "medium",
+    "sourceSHA256": "775c2a9b2758e6b2dd4b9aee9c67ea9666021107f55f19eb58d4a49f66f81e6d",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9992,
+    "transparentFraction": 0.7012
+  },
+  "aquila.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00013,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Aql",
+    "filename": "aquila.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.062,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 428891,
+    "quality": "medium",
+    "sourceSHA256": "c627aca0719e0e771114661289ce8b651df891f8aa8c6ebe338d13b986eae7db",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9959,
+    "transparentFraction": 0.6466
+  },
+  "ara.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 4e-05,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Ara",
+    "filename": "ara.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0597,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.013,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 476086,
+    "quality": "medium",
+    "sourceSHA256": "47abcf063c4e35e4c0938bb8c56ca42f9ffdb696e206913b46d74a4ee35ce766",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9962,
+    "transparentFraction": 0.779
+  },
+  "argonavis.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00847,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Car",
+    "filename": "argonavis.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1293,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0024,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 701463,
+    "quality": "medium",
+    "sourceSHA256": "6445e77a9e878e1fcedf738ac85d9b3162708defe37113dfd4f41879cb1d519f",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9982,
+    "transparentFraction": 0.5931
+  },
+  "aries.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00127,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Ari",
+    "filename": "aries.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0898,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 537966,
+    "quality": "medium",
+    "sourceSHA256": "70158bca8ab737c5529707be030a77d99ec0f0a0cec00c640396a1ebbdf26d5e",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9974,
+    "transparentFraction": 0.603
+  },
+  "auriga.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00178,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Aur",
+    "filename": "auriga.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1142,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0064,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 676121,
+    "quality": "medium",
+    "sourceSHA256": "059dfbbce1388bab8f9ad3ccf86bcd3b060f3eb9e0d09ca1b96d13b064ef2c8e",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9987,
+    "transparentFraction": 0.6579
+  },
+  "bootes.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00062,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Boo",
+    "filename": "bootes.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0418,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 424571,
+    "quality": "medium",
+    "sourceSHA256": "dc958bf2f6e4779302df7a890e24c028fb037d7bb6d5963f820abaae8fee0a78",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.995,
+    "transparentFraction": 0.7572
+  },
+  "caelum.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 1e-05,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Cae",
+    "filename": "caelum.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.083,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0264,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 249158,
+    "quality": "medium",
+    "sourceSHA256": "e5a7dc7a01770e98ee15b7b8065952b460eb53b68967e5b21414893db40fed60",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9971,
+    "transparentFraction": 0.8291
+  },
+  "camelopardalis.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00142,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Cam",
+    "filename": "camelopardalis.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.045,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 266179,
+    "quality": "medium",
+    "sourceSHA256": "18490202bf130ba4bfbeda97e20c3ab841b153d12e7c59a08cc3131230a273a8",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9964,
+    "transparentFraction": 0.7799
+  },
+  "cancer.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00044,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Cnc",
+    "filename": "cancer.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0817,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 389221,
+    "quality": "medium",
+    "sourceSHA256": "4d8b1123815f81fa99ceab520141e2225c466f5e48ca5e82ab9742ef8902d7ef",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9977,
+    "transparentFraction": 0.7101
+  },
+  "canes-venatici.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.0004,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "CVn",
+    "filename": "canes-venatici.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1243,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 357301,
+    "quality": "medium",
+    "sourceSHA256": "4cefc086d9500502b2172e3aae15800233a62c86203f4ef17c57dea024289d1c",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9993,
+    "transparentFraction": 0.6962
+  },
+  "canis-major.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00235,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "CMa",
+    "filename": "canis-major.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1175,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.003,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 308176,
+    "quality": "medium",
+    "sourceSHA256": "802bd40c4e93c540e2fa601f1363fff4d6145575b91e441846ae8959bc238298",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9994,
+    "transparentFraction": 0.7082
+  },
+  "canis-minor.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00105,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "CMi",
+    "filename": "canis-minor.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1357,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0042,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 380453,
+    "quality": "medium",
+    "sourceSHA256": "198114abce3010a74f7804dcdfb0004b3ba1a2aa2e805463b23be373c8c3dd96",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9994,
+    "transparentFraction": 0.6537
+  },
+  "capricornus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00037,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Cap",
+    "filename": "capricornus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0867,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0014,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 491863,
+    "quality": "medium",
+    "sourceSHA256": "7135358cd50bbc2717a8f7e3ce3fa47431261e7cee01d21d26688b2aca8424f7",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9974,
+    "transparentFraction": 0.654
+  },
+  "cassiopeia.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00074,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Cas",
+    "filename": "cassiopeia.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1016,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0001,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 536765,
+    "quality": "medium",
+    "sourceSHA256": "e0cf5e4d328b0105a44aea2001a9fc9a5e6cb99f041a29242d9d4e331410f004",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9991,
+    "transparentFraction": 0.698
+  },
+  "centaurus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00106,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Cen",
+    "filename": "centaurus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1402,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0042,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 378125,
+    "quality": "medium",
+    "sourceSHA256": "76c4e6b98f224ad7e4853e46be5c7b897dfb344f7e495a321a9a711ddd5cc232",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.999,
+    "transparentFraction": 0.7505
+  },
+  "cepheus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00735,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Cep",
+    "filename": "cepheus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0757,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0013,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 467581,
+    "quality": "medium",
+    "sourceSHA256": "3efd152711397e3424e220f6a2ead2e590ce9782a7de9eac8f009100457198b6",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9976,
+    "transparentFraction": 0.7106
+  },
+  "cetus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00057,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Cet",
+    "filename": "cetus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1148,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0024,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 507520,
+    "quality": "medium",
+    "sourceSHA256": "794eef84ea06637886179d5384b0b1446b91978f3215f28ddf272b5b91a8e3d2",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9981,
+    "transparentFraction": 0.6307
+  },
+  "chamaeleon.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.0,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Cha",
+    "filename": "chamaeleon.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0616,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 335372,
+    "quality": "medium",
+    "sourceSHA256": "07d3f1dc0b38a295729f7116e1cbbf97b1d3c8b530b41f0fc162ca9c95f7153a",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9977,
+    "transparentFraction": 0.7617
+  },
+  "circinus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00063,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Cir",
+    "filename": "circinus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0381,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0014,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 250069,
+    "quality": "medium",
+    "sourceSHA256": "40aa1396ce2cbc2b6009fd088b04256ea807081d7d37ffda5f815c2fb8002709",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9987,
+    "transparentFraction": 0.8853
+  },
+  "columba.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00016,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Col",
+    "filename": "columba.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1391,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0403,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 458242,
+    "quality": "medium",
+    "sourceSHA256": "6cc00cc6477dc19843c7c994c0a587f024f17b9786f6ad3c5023f5539c4a9665",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9991,
+    "transparentFraction": 0.6439
+  },
+  "coma-berenices.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00043,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Com",
+    "filename": "coma-berenices.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0932,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0043,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 506898,
+    "quality": "medium",
+    "sourceSHA256": "0a9c1b6e7b3e2041ec29aa1df42f92504f3f77efbd5cd3416612a6615eb85a57",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9987,
+    "transparentFraction": 0.7319
+  },
+  "corona-australis.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 5e-05,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "CrA",
+    "filename": "corona-australis.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1206,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0173,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 467226,
+    "quality": "medium",
+    "sourceSHA256": "2c91843c5326cf5a5952f942ea83327a233376afddc95cd6804f166f6142572e",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9991,
+    "transparentFraction": 0.7162
+  },
+  "corona-borealis.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 4e-05,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "CrB",
+    "filename": "corona-borealis.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0874,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 549831,
+    "quality": "medium",
+    "sourceSHA256": "090649da2d64f53ed7f8f593c4642e242addffaded11a4887e7a590cbfa664e2",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.996,
+    "transparentFraction": 0.6028
+  },
+  "corvus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00135,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Crv",
+    "filename": "corvus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1664,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0316,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 428603,
+    "quality": "medium",
+    "sourceSHA256": "c0e7f48acaa272c44a4f9e63dc508577851f1bb184e36a31b4b2ba6219e2e5d7",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9963,
+    "transparentFraction": 0.6459
+  },
+  "crater.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.0009,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.00039,
+    "constellation": "Crt",
+    "filename": "crater.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.2383,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0379,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 506485,
+    "quality": "medium",
+    "sourceSHA256": "78521af72845d29eb707e07435a927247411b8d89472d131b5fa9d2f297f80b7",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.999,
+    "transparentFraction": 0.48
+  },
+  "crux.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 1e-05,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Cru",
+    "filename": "crux.png",
+    "flags": [],
+    "ktxBytes": 158536,
+    "meanAlpha": 0.0716,
+    "mipLevels": 10,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      512,
+      512
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 218675,
+    "quality": "medium",
+    "sourceSHA256": "228b444d397b904c5f470e28014a53d63505d46fbaff36029ecd439a39c76225",
+    "sourceSize": [
+      128,
+      128
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9954,
+    "transparentFraction": 0.6358
+  },
+  "cygnus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00066,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Cyg",
+    "filename": "cygnus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1035,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0214,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 337308,
+    "quality": "medium",
+    "sourceSHA256": "d9ad9d2ffea6fb50eedf1ace1353efcca35bedf7fe4c45c6b67b8b01ec5e87a0",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9975,
+    "transparentFraction": 0.7818
+  },
+  "delphinus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00932,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Del",
+    "filename": "delphinus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1414,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0644,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 358339,
+    "quality": "medium",
+    "sourceSHA256": "109625afb21447ae6b8d03d06bab84695009141b682ac5978b19e0404fbb40f0",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9989,
+    "transparentFraction": 0.6866
+  },
+  "dorado.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00051,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Dor",
+    "filename": "dorado.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1056,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.001,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 356597,
+    "quality": "medium",
+    "sourceSHA256": "465d2e1d9b171aa22190ce1f4b854acebf11bd61aaa56819b6fd6f29a5b26dcc",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9991,
+    "transparentFraction": 0.7431
+  },
+  "draco.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00066,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Dra",
+    "filename": "draco.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.109,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0012,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 486706,
+    "quality": "medium",
+    "sourceSHA256": "624e24404ad3139806c898f2495638ec0bceedcb15daf4bfc9850e6c34da3367",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9983,
+    "transparentFraction": 0.6423
+  },
+  "equuleus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00046,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Equ",
+    "filename": "equuleus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1446,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 431544,
+    "quality": "medium",
+    "sourceSHA256": "0a44f2bb4e0b0bb2750c04f18f1f5a56bdd26406b7c9d56bf3f51ca45a67a09e",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9985,
+    "transparentFraction": 0.5927
+  },
+  "eridanus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00019,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Eri",
+    "filename": "eridanus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0378,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 274951,
+    "quality": "medium",
+    "sourceSHA256": "21d5ecce9bd6b998fbf597fb575b849995fb64ac8566146a99b0d5746db63691",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9967,
+    "transparentFraction": 0.8442
+  },
+  "fornax.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 1e-05,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "For",
+    "filename": "fornax.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0586,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 455188,
+    "quality": "medium",
+    "sourceSHA256": "8911514ed7bb414e3d4299c70bb7dd48a7c874ae7dec533f39ee07bb518867b0",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9934,
+    "transparentFraction": 0.5941
+  },
+  "gemini.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00174,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Gem",
+    "filename": "gemini.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1157,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 607203,
+    "quality": "medium",
+    "sourceSHA256": "fb481f6bb73c44a7b0009a20fc7b17d574dac1d425a13b48b75a8bb6b2e5511a",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9983,
+    "transparentFraction": 0.6225
+  },
+  "grus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 1e-05,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Gru",
+    "filename": "grus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0744,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0125,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 401895,
+    "quality": "medium",
+    "sourceSHA256": "f2c137013291ddc88e30ae6a702b163895b3714cfaa3c5598eaa4215f995b36a",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9982,
+    "transparentFraction": 0.7236
+  },
+  "hercules.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00147,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Her",
+    "filename": "hercules.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0855,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 519298,
+    "quality": "medium",
+    "sourceSHA256": "b67337cc651db0bcfe1a332d2f735b81e468c2fd6db0df6b0a835323d225ba29",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9984,
+    "transparentFraction": 0.6671
+  },
+  "horlogium.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00184,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Hor",
+    "filename": "horlogium.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0687,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0003,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 473440,
+    "quality": "medium",
+    "sourceSHA256": "be97b257a0af2995ee29f53edc39170a7040dfa9730f1b6903cd9e3ed7d4a29b",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9974,
+    "transparentFraction": 0.7177
+  },
+  "hydra.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00051,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Hya",
+    "filename": "hydra.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.029,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0007,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 205035,
+    "quality": "medium",
+    "sourceSHA256": "10b18b023fe61877c476054587534d98762c8dee26729a7ef3781a2d0a031aa8",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9977,
+    "transparentFraction": 0.8726
+  },
+  "hydrus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00054,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Hyi",
+    "filename": "hydrus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0204,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 247338,
+    "quality": "medium",
+    "sourceSHA256": "168c2062f5f2d824d0470cc528c7b83dab72b42b8ea1dada601973686ada38b7",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9918,
+    "transparentFraction": 0.8611
+  },
+  "indus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 5e-05,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Ind",
+    "filename": "indus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1267,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0173,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 541886,
+    "quality": "medium",
+    "sourceSHA256": "1f9830b780d4619fd76eeee8fcbcd73db44f982e9f091bc3054fc46bbf08e6f9",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9981,
+    "transparentFraction": 0.6685
+  },
+  "lacerta.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.0005,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Lac",
+    "filename": "lacerta.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0815,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0072,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 386336,
+    "quality": "medium",
+    "sourceSHA256": "90b6b685d82a494fa5b798bbbf2a4742e0466924759af8da32ab5dbd6e256da8",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9988,
+    "transparentFraction": 0.7508
+  },
+  "leo-minor.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.0003,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "LMi",
+    "filename": "leo-minor.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1317,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 383349,
+    "quality": "medium",
+    "sourceSHA256": "c78cf7d582b7e54ada517b9db387af91ec85ae2624a26142c6bede3de9ebf7cc",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.999,
+    "transparentFraction": 0.661
+  },
+  "leo.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00229,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Leo",
+    "filename": "leo.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1112,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 388923,
+    "quality": "medium",
+    "sourceSHA256": "1e12035d808d63f4dbc9e4a195fce32ef69281d38efea2ea2242c38cf0fec2ba",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9992,
+    "transparentFraction": 0.7468
+  },
+  "lepus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00269,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Lep",
+    "filename": "lepus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.2054,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 456852,
+    "quality": "medium",
+    "sourceSHA256": "4b8f15f5485c0114360fee3dd0f28ed4a92ec58bb997a8e089e185b9ab7794c0",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9993,
+    "transparentFraction": 0.5347
+  },
+  "libra.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00018,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Lib",
+    "filename": "libra.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0716,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0023,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 333318,
+    "quality": "medium",
+    "sourceSHA256": "b62452cb1273f425cf54be07c95ff5efc759cea23761f31a63bb3c5ca6095681",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9984,
+    "transparentFraction": 0.7934
+  },
+  "lupus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.0,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Lup",
+    "filename": "lupus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0683,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 304863,
+    "quality": "medium",
+    "sourceSHA256": "849acf9d6fe5c61485fbeccbe92eda91ec3017808d8724034e2282110716d3fd",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9978,
+    "transparentFraction": 0.6867
+  },
+  "lynx.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00063,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Lyn",
+    "filename": "lynx.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1277,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0025,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 299593,
+    "quality": "medium",
+    "sourceSHA256": "1be70d1645d9d936c0b93f6dbfde116e69ed962a03c3929502a0d14aca01154e",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9991,
+    "transparentFraction": 0.6769
+  },
+  "lyra.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00015,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Lyr",
+    "filename": "lyra.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0371,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 378527,
+    "quality": "medium",
+    "sourceSHA256": "53604076248c70ef79ae7e98e6661613d65d22ebdf39a423398c06d71ccb13c1",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9902,
+    "transparentFraction": 0.7268
+  },
+  "mensa.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00201,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Men",
+    "filename": "mensa.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.2049,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.1184,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 606662,
+    "quality": "medium",
+    "sourceSHA256": "3ee8230728c0ce50e8f6467ab07fc913aa647e9a2b910f65f0d31464f0b95a1c",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9972,
+    "transparentFraction": 0.5959
+  },
+  "microscopium.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.0,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Mic",
+    "filename": "microscopium.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0493,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0004,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 381461,
+    "quality": "medium",
+    "sourceSHA256": "29b51be3623aaf12d88562198c42d373cf18aa0b848872f65714aab9bfd24320",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9978,
+    "transparentFraction": 0.782
+  },
+  "monoceros.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00115,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Mon",
+    "filename": "monoceros.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1519,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.061,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 356355,
+    "quality": "medium",
+    "sourceSHA256": "b17d0febbba11ee0985d12241a46f7f1383c8a5380fa209b8c51b74e621a84bc",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9982,
+    "transparentFraction": 0.7393
+  },
+  "musca.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00057,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Mus",
+    "filename": "musca.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1206,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.032,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 562543,
+    "quality": "medium",
+    "sourceSHA256": "88ac34def295358256ef5f7ced1291c7534d60e1aeb33c680c5dccbc316ede9e",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9984,
+    "transparentFraction": 0.6209
+  },
+  "norma.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00028,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Nor",
+    "filename": "norma.png",
+    "flags": [],
+    "ktxBytes": 158536,
+    "meanAlpha": 0.0577,
+    "mipLevels": 10,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      512,
+      512
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 126831,
+    "quality": "medium",
+    "sourceSHA256": "c3fbac8305a0d3f871661e46697961828e389f02662cb82c6f8215318d80c6e4",
+    "sourceSize": [
+      128,
+      128
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9972,
+    "transparentFraction": 0.7537
+  },
+  "octans.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.0047,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0047,
+    "constellation": "Oct",
+    "filename": "octans.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0948,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 662165,
+    "quality": "medium",
+    "sourceSHA256": "a3bb68ac580dc35b23eaf950af007c0d9d076eec6e35c9b0ebba83525cc66d10",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9982,
+    "transparentFraction": 0.6813
+  },
+  "ophiuchus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00238,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Oph",
+    "filename": "ophiuchus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0623,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 416845,
+    "quality": "medium",
+    "sourceSHA256": "09967fbed6f14e768da00d492b7ba2daa2165406690014d0f00b711d372a0079",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9973,
+    "transparentFraction": 0.7417
+  },
+  "orion.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00556,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Ori",
+    "filename": "orion.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0866,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0003,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 525221,
+    "quality": "medium",
+    "sourceSHA256": "3edea0a3275ce25e084642f55111e07d8e7fc16cfeb8a04844719f45523744ae",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9984,
+    "transparentFraction": 0.703
+  },
+  "pavo.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.0,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Pav",
+    "filename": "pavo.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0887,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0007,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 824538,
+    "quality": "medium",
+    "sourceSHA256": "b6dfec3495d646920f76b4bbd0233553a88cb5b0290ab8e4b24209fcc303fa02",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9949,
+    "transparentFraction": 0.5215
+  },
+  "pegasus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00584,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Peg",
+    "filename": "pegasus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0945,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0115,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 399332,
+    "quality": "medium",
+    "sourceSHA256": "ad4a6926b939cd113aa78c06418513bc6b0e2342cca6df9d4fa0c9bd20743148",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9974,
+    "transparentFraction": 0.7402
+  },
+  "perseus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.0058,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Per",
+    "filename": "perseus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0545,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 610669,
+    "quality": "medium",
+    "sourceSHA256": "fe9278ddf3dd52f1e1cfbc9f29b14739ebd146656b1d0b39e91309ba5983802e",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.993,
+    "transparentFraction": 0.6593
+  },
+  "phoenix.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00165,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Phe",
+    "filename": "phoenix.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1088,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 592935,
+    "quality": "medium",
+    "sourceSHA256": "a2b7e18c1f854f33cbe1779010bb4fff59e84107c938facbf8b881e8d38ca10e",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9976,
+    "transparentFraction": 0.5952
+  },
+  "pictor.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 8e-05,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Pic",
+    "filename": "pictor.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0712,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 430442,
+    "quality": "medium",
+    "sourceSHA256": "355e4e3e3f2c0e657259e5fea4e1124a667babae0efc98bda62fc16fa08de92b",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9981,
+    "transparentFraction": 0.7461
+  },
+  "pisces.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00073,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Psc",
+    "filename": "pisces.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0663,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0192,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 305289,
+    "quality": "medium",
+    "sourceSHA256": "82a011c9d022af1dd651ef35deef0075c21e0e6ad900f38ef48d8c367d26dab2",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9986,
+    "transparentFraction": 0.8465
+  },
+  "piscis-austrinus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00145,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "PsA",
+    "filename": "piscis-austrinus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1385,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0002,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 397188,
+    "quality": "medium",
+    "sourceSHA256": "32697eddefcdada4cd27e234178265f63db9d185a99bcd14e9beae6703161a07",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9994,
+    "transparentFraction": 0.6825
+  },
+  "pyxis.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.0,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Pyx",
+    "filename": "pyxis.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.2043,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0122,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 646656,
+    "quality": "medium",
+    "sourceSHA256": "c73023861e4c310ff1f5e5c821f4561856dc3aa1c4eb89cf61d0f8f6d6c8f1e8",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9988,
+    "transparentFraction": 0.4602
+  },
+  "reticulum.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 5e-05,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Ret",
+    "filename": "reticulum.png",
+    "flags": [],
+    "ktxBytes": 158536,
+    "meanAlpha": 0.0791,
+    "mipLevels": 10,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0048,
+    "outputSize": [
+      512,
+      512
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 146783,
+    "quality": "medium",
+    "sourceSHA256": "1f5c49e4ecb09046d731bad34af80b5d575430525a427cc3cea40284f51606b9",
+    "sourceSize": [
+      128,
+      128
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9973,
+    "transparentFraction": 0.6758
+  },
+  "sagitta.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00158,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Sge",
+    "filename": "sagitta.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0268,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0031,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 166711,
+    "quality": "medium",
+    "sourceSHA256": "5dd90e4c916e947f496560c7e8b87e2b61631c09db6412dc0c83823f0bf87227",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9986,
+    "transparentFraction": 0.9261
+  },
+  "sagittarius.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00259,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Sgr",
+    "filename": "sagittarius.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0763,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 392015,
+    "quality": "medium",
+    "sourceSHA256": "0ee208629e5edf87be38fb008b41b5dd0fc4fc67ba49cbe6c57356e5182e9317",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9979,
+    "transparentFraction": 0.7078
+  },
+  "scorpius.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00548,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Sco",
+    "filename": "scorpius.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0821,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 450700,
+    "quality": "medium",
+    "sourceSHA256": "e681573f0d51cc934bf170fa4136396a78d234d5d0db3f778cc16ea0df6f2d64",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9987,
+    "transparentFraction": 0.7472
+  },
+  "sculptor.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00169,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Scl",
+    "filename": "sculptor.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0996,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0111,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 479871,
+    "quality": "medium",
+    "sourceSHA256": "4ed0ffcb6e88868b8d91421fed1666d1500f82f07b322bcf7a87effbad58926f",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9986,
+    "transparentFraction": 0.7163
+  },
+  "scutum.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00186,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Sct",
+    "filename": "scutum.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.2487,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0478,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 783696,
+    "quality": "medium",
+    "sourceSHA256": "252312723d04a799482e61eecd7e357a74bbba16d58259a2eef3cfd017b06b53",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9973,
+    "transparentFraction": 0.4234
+  },
+  "sextans.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00011,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Sex",
+    "filename": "sextans.png",
+    "flags": [],
+    "ktxBytes": 158536,
+    "meanAlpha": 0.0922,
+    "mipLevels": 10,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      512,
+      512
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 202711,
+    "quality": "medium",
+    "sourceSHA256": "095c0747d7988485e544242bfbe6cdf8642e01e41ba88d2dd57a804b21ca450c",
+    "sourceSize": [
+      128,
+      128
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9971,
+    "transparentFraction": 0.5867
+  },
+  "taurus.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00386,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Tau",
+    "filename": "taurus.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0811,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 350516,
+    "quality": "medium",
+    "sourceSHA256": "019f267b9fee7fe3188944c2fe265c58c216119a919fd72475a8cd3c1676162a",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9982,
+    "transparentFraction": 0.6714
+  },
+  "telescopium.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.0,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Tel",
+    "filename": "telescopium.png",
+    "flags": [],
+    "ktxBytes": 158536,
+    "meanAlpha": 0.0727,
+    "mipLevels": 10,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0017,
+    "outputSize": [
+      512,
+      512
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 117507,
+    "quality": "medium",
+    "sourceSHA256": "0a5410aebe16156f68ff6fe547abed74753301a0c3bbf9502078e93aa07e6ab7",
+    "sourceSize": [
+      128,
+      128
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9974,
+    "transparentFraction": 0.7256
+  },
+  "triangulum-australe.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00509,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.00948,
+    "constellation": "TrA",
+    "filename": "triangulum-australe.png",
+    "flags": [],
+    "ktxBytes": 158536,
+    "meanAlpha": 0.0691,
+    "mipLevels": 10,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      512,
+      512
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 92270,
+    "quality": "medium",
+    "sourceSHA256": "c283ccbe27b730d65a0ba0092c45668fba9d17452eaf4ffa19d43366fb94d7fd",
+    "sourceSize": [
+      128,
+      128
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9969,
+    "transparentFraction": 0.6285
+  },
+  "triangulum.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00754,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.00058,
+    "constellation": "Tri",
+    "filename": "triangulum.png",
+    "flags": [],
+    "ktxBytes": 158536,
+    "meanAlpha": 0.1413,
+    "mipLevels": 10,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0031,
+    "outputSize": [
+      512,
+      512
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 73684,
+    "quality": "medium",
+    "sourceSHA256": "ae9ccd84362146b52a6f90764165d22a32dacb8cadec026d230ae05c7dc77448",
+    "sourceSize": [
+      128,
+      128
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9998,
+    "transparentFraction": 0.757
+  },
+  "tucana.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 1e-05,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Tuc",
+    "filename": "tucana.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0531,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 213685,
+    "quality": "medium",
+    "sourceSHA256": "a5beec5ec85b19a5aad8a1e89da51c23c18b6200c4fb101bc8d9e68b3f224d2e",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9986,
+    "transparentFraction": 0.8535
+  },
+  "ursa-major.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00051,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "UMa",
+    "filename": "ursa-major.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1073,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 332480,
+    "quality": "medium",
+    "sourceSHA256": "da2a2a5c5024bd850ccd97924d18aab8b9ac45f32d168a8ee32c31dd2679ec4c",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9992,
+    "transparentFraction": 0.6739
+  },
+  "ursa-minor.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00035,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "UMi",
+    "filename": "ursa-minor.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0446,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 292530,
+    "quality": "medium",
+    "sourceSHA256": "e95cd699568b7b8877086d746d86b79f78863634904e8388291983e31265b1b5",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9939,
+    "transparentFraction": 0.7182
+  },
+  "virgo.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.00011,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Vir",
+    "filename": "virgo.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1072,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0022,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 493258,
+    "quality": "medium",
+    "sourceSHA256": "7f59ab17b11794e708cd30e0e638ec65ceb926842d0d6461ebfd2bb5b25c8353",
+    "sourceSize": [
+      512,
+      512
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9993,
+    "transparentFraction": 0.7481
+  },
+  "volans.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.0,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Vol",
+    "filename": "volans.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.0369,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0038,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 192708,
+    "quality": "medium",
+    "sourceSHA256": "86971bc380c10c441f11b4590239043bb54a229c7c3eef96a9f770948e70bcaf",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9988,
+    "transparentFraction": 0.913
+  },
+  "vulpecula.png": {
+    "astcBlock": "6x6",
+    "borderAlphaMean": 0.0,
+    "borderLumMed": 0.0,
+    "borderLumP90": 0.0,
+    "constellation": "Vul",
+    "filename": "vulpecula.png",
+    "flags": [],
+    "ktxBytes": 626396,
+    "meanAlpha": 0.1316,
+    "mipLevels": 11,
+    "noiseFloor": 0.0026,
+    "opaqueFraction": 0.0166,
+    "outputSize": [
+      1024,
+      1024
+    ],
+    "pipelineVersion": "2.0.0",
+    "pngBytes": 349118,
+    "quality": "medium",
+    "sourceSHA256": "16980e83243f003d5a4f665e902e0e62fa3eee50ab21b68a17c09e8eea9d6672",
+    "sourceSize": [
+      256,
+      256
+    ],
+    "strategy": "standard",
+    "structureCorrelation": 0.9991,
+    "transparentFraction": 0.6596
+  }
+}

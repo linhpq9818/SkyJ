@@ -1,0 +1,5 @@
+NASA/JPL Small-Body Database and Horizons APIs.
+Selected osculating heliocentric J2000 ecliptic elements retrieved December 2026;
+the record epoch is TDB. The app uses limited two-body propagation near each epoch.
+https://ssd-api.jpl.nasa.gov/doc/sbdb.html
+https://ssd-api.jpl.nasa.gov/doc/horizons.html

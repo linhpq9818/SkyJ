@@ -1,0 +1,37 @@
+{
+  "id": "Sco",
+  "canvas": [
+    2048,
+    2048
+  ],
+  "origin": "top-left",
+  "anchors": [
+    {
+      "starID": "HIP 78820",
+      "u": 0.873046875,
+      "v": 0.056640625,
+      "name": "Acrab",
+      "bayer": "Bet-1",
+      "pixelX": 1788.0,
+      "pixelY": 116.0
+    },
+    {
+      "starID": "HIP 85927",
+      "u": 0.12109375,
+      "v": 0.712890625,
+      "name": "Shaula",
+      "bayer": "Lam",
+      "pixelX": 248.0,
+      "pixelY": 1460.0
+    },
+    {
+      "starID": "HIP 82729",
+      "u": 0.423828125,
+      "v": 0.90234375,
+      "name": null,
+      "bayer": "Zet-2",
+      "pixelX": 868.0,
+      "pixelY": 1848.0
+    }
+  ]
+}

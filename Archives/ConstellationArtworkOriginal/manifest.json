@@ -1,0 +1,514 @@
+{
+  "files": {
+    "andromeda.png": {
+      "bytes": 29180,
+      "height": 512,
+      "sha256": "1e631fa6846b3805b9708b03089cf38df160b51a2ca50b7ec17dcd1e8e55eefb",
+      "width": 512
+    },
+    "antlia.png": {
+      "bytes": 9334,
+      "height": 128,
+      "sha256": "54d70b95614ef0f3a937e6ae49eadb798eb58b0cddd2db6c346849a1e3eed41d",
+      "width": 128
+    },
+    "apus.png": {
+      "bytes": 10839,
+      "height": 256,
+      "sha256": "521a9258b2e067b722ffbe19b6b4947bea03fa52175be9c127d96261cf0cc5e0",
+      "width": 256
+    },
+    "aquarius.png": {
+      "bytes": 43176,
+      "height": 512,
+      "sha256": "775c2a9b2758e6b2dd4b9aee9c67ea9666021107f55f19eb58d4a49f66f81e6d",
+      "width": 512
+    },
+    "aquila.png": {
+      "bytes": 35935,
+      "height": 512,
+      "sha256": "c627aca0719e0e771114661289ce8b651df891f8aa8c6ebe338d13b986eae7db",
+      "width": 512
+    },
+    "ara.png": {
+      "bytes": 13745,
+      "height": 256,
+      "sha256": "47abcf063c4e35e4c0938bb8c56ca42f9ffdb696e206913b46d74a4ee35ce766",
+      "width": 256
+    },
+    "argonavis.png": {
+      "bytes": 52573,
+      "height": 512,
+      "sha256": "6445e77a9e878e1fcedf738ac85d9b3162708defe37113dfd4f41879cb1d519f",
+      "width": 512
+    },
+    "aries.png": {
+      "bytes": 30182,
+      "height": 256,
+      "sha256": "70158bca8ab737c5529707be030a77d99ec0f0a0cec00c640396a1ebbdf26d5e",
+      "width": 256
+    },
+    "auriga.png": {
+      "bytes": 57787,
+      "height": 512,
+      "sha256": "059dfbbce1388bab8f9ad3ccf86bcd3b060f3eb9e0d09ca1b96d13b064ef2c8e",
+      "width": 512
+    },
+    "bootes.png": {
+      "bytes": 36561,
+      "height": 512,
+      "sha256": "dc958bf2f6e4779302df7a890e24c028fb037d7bb6d5963f820abaae8fee0a78",
+      "width": 512
+    },
+    "caelum.png": {
+      "bytes": 7211,
+      "height": 256,
+      "sha256": "e5a7dc7a01770e98ee15b7b8065952b460eb53b68967e5b21414893db40fed60",
+      "width": 256
+    },
+    "camelopardalis.png": {
+      "bytes": 8194,
+      "height": 256,
+      "sha256": "18490202bf130ba4bfbeda97e20c3ab841b153d12e7c59a08cc3131230a273a8",
+      "width": 256
+    },
+    "cancer.png": {
+      "bytes": 12396,
+      "height": 256,
+      "sha256": "4d8b1123815f81fa99ceab520141e2225c466f5e48ca5e82ab9742ef8902d7ef",
+      "width": 256
+    },
+    "canes-venatici.png": {
+      "bytes": 11587,
+      "height": 256,
+      "sha256": "4cefc086d9500502b2172e3aae15800233a62c86203f4ef17c57dea024289d1c",
+      "width": 256
+    },
+    "canis-major.png": {
+      "bytes": 27199,
+      "height": 512,
+      "sha256": "802bd40c4e93c540e2fa601f1363fff4d6145575b91e441846ae8959bc238298",
+      "width": 512
+    },
+    "canis-minor.png": {
+      "bytes": 24562,
+      "height": 256,
+      "sha256": "198114abce3010a74f7804dcdfb0004b3ba1a2aa2e805463b23be373c8c3dd96",
+      "width": 256
+    },
+    "capricornus.png": {
+      "bytes": 41969,
+      "height": 512,
+      "sha256": "7135358cd50bbc2717a8f7e3ce3fa47431261e7cee01d21d26688b2aca8424f7",
+      "width": 512
+    },
+    "cassiopeia.png": {
+      "bytes": 44222,
+      "height": 512,
+      "sha256": "e0cf5e4d328b0105a44aea2001a9fc9a5e6cb99f041a29242d9d4e331410f004",
+      "width": 512
+    },
+    "centaurus.png": {
+      "bytes": 33573,
+      "height": 512,
+      "sha256": "76c4e6b98f224ad7e4853e46be5c7b897dfb344f7e495a321a9a711ddd5cc232",
+      "width": 512
+    },
+    "cepheus.png": {
+      "bytes": 40144,
+      "height": 512,
+      "sha256": "3efd152711397e3424e220f6a2ead2e590ce9782a7de9eac8f009100457198b6",
+      "width": 512
+    },
+    "cetus.png": {
+      "bytes": 41780,
+      "height": 512,
+      "sha256": "794eef84ea06637886179d5384b0b1446b91978f3215f28ddf272b5b91a8e3d2",
+      "width": 512
+    },
+    "chamaeleon.png": {
+      "bytes": 10777,
+      "height": 256,
+      "sha256": "07d3f1dc0b38a295729f7116e1cbbf97b1d3c8b530b41f0fc162ca9c95f7153a",
+      "width": 256
+    },
+    "circinus.png": {
+      "bytes": 7254,
+      "height": 256,
+      "sha256": "40aa1396ce2cbc2b6009fd088b04256ea807081d7d37ffda5f815c2fb8002709",
+      "width": 256
+    },
+    "columba.png": {
+      "bytes": 27363,
+      "height": 256,
+      "sha256": "6cc00cc6477dc19843c7c994c0a587f024f17b9786f6ad3c5023f5539c4a9665",
+      "width": 256
+    },
+    "coma-berenices.png": {
+      "bytes": 29048,
+      "height": 256,
+      "sha256": "0a9c1b6e7b3e2041ec29aa1df42f92504f3f77efbd5cd3416612a6615eb85a57",
+      "width": 256
+    },
+    "corona-australis.png": {
+      "bytes": 30110,
+      "height": 256,
+      "sha256": "2c91843c5326cf5a5952f942ea83327a233376afddc95cd6804f166f6142572e",
+      "width": 256
+    },
+    "corona-borealis.png": {
+      "bytes": 16900,
+      "height": 256,
+      "sha256": "090649da2d64f53ed7f8f593c4642e242addffaded11a4887e7a590cbfa664e2",
+      "width": 256
+    },
+    "corvus.png": {
+      "bytes": 13062,
+      "height": 256,
+      "sha256": "c0e7f48acaa272c44a4f9e63dc508577851f1bb184e36a31b4b2ba6219e2e5d7",
+      "width": 256
+    },
+    "crater.png": {
+      "bytes": 14822,
+      "height": 256,
+      "sha256": "78521af72845d29eb707e07435a927247411b8d89472d131b5fa9d2f297f80b7",
+      "width": 256
+    },
+    "crux.png": {
+      "bytes": 11048,
+      "height": 128,
+      "sha256": "228b444d397b904c5f470e28014a53d63505d46fbaff36029ecd439a39c76225",
+      "width": 128
+    },
+    "cygnus.png": {
+      "bytes": 29252,
+      "height": 512,
+      "sha256": "d9ad9d2ffea6fb50eedf1ace1353efcca35bedf7fe4c45c6b67b8b01ec5e87a0",
+      "width": 512
+    },
+    "delphinus.png": {
+      "bytes": 19622,
+      "height": 256,
+      "sha256": "109625afb21447ae6b8d03d06bab84695009141b682ac5978b19e0404fbb40f0",
+      "width": 256
+    },
+    "dorado.png": {
+      "bytes": 10536,
+      "height": 256,
+      "sha256": "465d2e1d9b171aa22190ce1f4b854acebf11bd61aaa56819b6fd6f29a5b26dcc",
+      "width": 256
+    },
+    "draco.png": {
+      "bytes": 43164,
+      "height": 512,
+      "sha256": "624e24404ad3139806c898f2495638ec0bceedcb15daf4bfc9850e6c34da3367",
+      "width": 512
+    },
+    "equuleus.png": {
+      "bytes": 13578,
+      "height": 256,
+      "sha256": "0a44f2bb4e0b0bb2750c04f18f1f5a56bdd26406b7c9d56bf3f51ca45a67a09e",
+      "width": 256
+    },
+    "eridanus.png": {
+      "bytes": 22399,
+      "height": 512,
+      "sha256": "21d5ecce9bd6b998fbf597fb575b849995fb64ac8566146a99b0d5746db63691",
+      "width": 512
+    },
+    "fornax.png": {
+      "bytes": 26003,
+      "height": 256,
+      "sha256": "8911514ed7bb414e3d4299c70bb7dd48a7c874ae7dec533f39ee07bb518867b0",
+      "width": 256
+    },
+    "gemini.png": {
+      "bytes": 18325,
+      "height": 256,
+      "sha256": "fb481f6bb73c44a7b0009a20fc7b17d574dac1d425a13b48b75a8bb6b2e5511a",
+      "width": 256
+    },
+    "grus.png": {
+      "bytes": 11640,
+      "height": 256,
+      "sha256": "f2c137013291ddc88e30ae6a702b163895b3714cfaa3c5598eaa4215f995b36a",
+      "width": 256
+    },
+    "hercules.png": {
+      "bytes": 43187,
+      "height": 512,
+      "sha256": "b67337cc651db0bcfe1a332d2f735b81e468c2fd6db0df6b0a835323d225ba29",
+      "width": 512
+    },
+    "horlogium.png": {
+      "bytes": 25588,
+      "height": 256,
+      "sha256": "be97b257a0af2995ee29f53edc39170a7040dfa9730f1b6903cd9e3ed7d4a29b",
+      "width": 256
+    },
+    "hydra.png": {
+      "bytes": 35348,
+      "height": 512,
+      "sha256": "10b18b023fe61877c476054587534d98762c8dee26729a7ef3781a2d0a031aa8",
+      "width": 512
+    },
+    "hydrus.png": {
+      "bytes": 7321,
+      "height": 256,
+      "sha256": "168c2062f5f2d824d0470cc528c7b83dab72b42b8ea1dada601973686ada38b7",
+      "width": 256
+    },
+    "indus.png": {
+      "bytes": 30184,
+      "height": 256,
+      "sha256": "1f9830b780d4619fd76eeee8fcbcd73db44f982e9f091bc3054fc46bbf08e6f9",
+      "width": 256
+    },
+    "lacerta.png": {
+      "bytes": 23311,
+      "height": 256,
+      "sha256": "90b6b685d82a494fa5b798bbbf2a4742e0466924759af8da32ab5dbd6e256da8",
+      "width": 256
+    },
+    "leo-minor.png": {
+      "bytes": 11860,
+      "height": 256,
+      "sha256": "c78cf7d582b7e54ada517b9db387af91ec85ae2624a26142c6bede3de9ebf7cc",
+      "width": 256
+    },
+    "leo.png": {
+      "bytes": 32902,
+      "height": 512,
+      "sha256": "1e12035d808d63f4dbc9e4a195fce32ef69281d38efea2ea2242c38cf0fec2ba",
+      "width": 512
+    },
+    "lepus.png": {
+      "bytes": 14328,
+      "height": 256,
+      "sha256": "4b8f15f5485c0114360fee3dd0f28ed4a92ec58bb997a8e089e185b9ab7794c0",
+      "width": 256
+    },
+    "libra.png": {
+      "bytes": 10659,
+      "height": 256,
+      "sha256": "b62452cb1273f425cf54be07c95ff5efc759cea23761f31a63bb3c5ca6095681",
+      "width": 256
+    },
+    "lupus.png": {
+      "bytes": 26820,
+      "height": 512,
+      "sha256": "849acf9d6fe5c61485fbeccbe92eda91ec3017808d8724034e2282110716d3fd",
+      "width": 512
+    },
+    "lynx.png": {
+      "bytes": 25636,
+      "height": 512,
+      "sha256": "1be70d1645d9d936c0b93f6dbfde116e69ed962a03c3929502a0d14aca01154e",
+      "width": 512
+    },
+    "lyra.png": {
+      "bytes": 11604,
+      "height": 256,
+      "sha256": "53604076248c70ef79ae7e98e6661613d65d22ebdf39a423398c06d71ccb13c1",
+      "width": 256
+    },
+    "mensa.png": {
+      "bytes": 32720,
+      "height": 256,
+      "sha256": "3ee8230728c0ce50e8f6467ab07fc913aa647e9a2b910f65f0d31464f0b95a1c",
+      "width": 256
+    },
+    "microscopium.png": {
+      "bytes": 22241,
+      "height": 256,
+      "sha256": "29b51be3623aaf12d88562198c42d373cf18aa0b848872f65714aab9bfd24320",
+      "width": 256
+    },
+    "monoceros.png": {
+      "bytes": 31882,
+      "height": 512,
+      "sha256": "b17d0febbba11ee0985d12241a46f7f1383c8a5380fa209b8c51b74e621a84bc",
+      "width": 512
+    },
+    "musca.png": {
+      "bytes": 33231,
+      "height": 256,
+      "sha256": "88ac34def295358256ef5f7ced1291c7534d60e1aeb33c680c5dccbc316ede9e",
+      "width": 256
+    },
+    "norma.png": {
+      "bytes": 7537,
+      "height": 128,
+      "sha256": "c3fbac8305a0d3f871661e46697961828e389f02662cb82c6f8215318d80c6e4",
+      "width": 128
+    },
+    "octans.png": {
+      "bytes": 28312,
+      "height": 256,
+      "sha256": "a3bb68ac580dc35b23eaf950af007c0d9d076eec6e35c9b0ebba83525cc66d10",
+      "width": 256
+    },
+    "ophiuchus.png": {
+      "bytes": 35799,
+      "height": 512,
+      "sha256": "09967fbed6f14e768da00d492b7ba2daa2165406690014d0f00b711d372a0079",
+      "width": 512
+    },
+    "orion.png": {
+      "bytes": 41095,
+      "height": 512,
+      "sha256": "3edea0a3275ce25e084642f55111e07d8e7fc16cfeb8a04844719f45523744ae",
+      "width": 512
+    },
+    "pavo.png": {
+      "bytes": 24119,
+      "height": 256,
+      "sha256": "b6dfec3495d646920f76b4bbd0233553a88cb5b0290ab8e4b24209fcc303fa02",
+      "width": 256
+    },
+    "pegasus.png": {
+      "bytes": 33947,
+      "height": 512,
+      "sha256": "ad4a6926b939cd113aa78c06418513bc6b0e2342cca6df9d4fa0c9bd20743148",
+      "width": 512
+    },
+    "perseus.png": {
+      "bytes": 51300,
+      "height": 512,
+      "sha256": "fe9278ddf3dd52f1e1cfbc9f29b14739ebd146656b1d0b39e91309ba5983802e",
+      "width": 512
+    },
+    "phoenix.png": {
+      "bytes": 17236,
+      "height": 256,
+      "sha256": "a2b7e18c1f854f33cbe1779010bb4fff59e84107c938facbf8b881e8d38ca10e",
+      "width": 256
+    },
+    "pictor.png": {
+      "bytes": 11097,
+      "height": 256,
+      "sha256": "355e4e3e3f2c0e657259e5fea4e1124a667babae0efc98bda62fc16fa08de92b",
+      "width": 256
+    },
+    "pisces.png": {
+      "bytes": 52817,
+      "height": 512,
+      "sha256": "82a011c9d022af1dd651ef35deef0075c21e0e6ad900f38ef48d8c367d26dab2",
+      "width": 512
+    },
+    "piscis-austrinus.png": {
+      "bytes": 12235,
+      "height": 256,
+      "sha256": "32697eddefcdada4cd27e234178265f63db9d185a99bcd14e9beae6703161a07",
+      "width": 256
+    },
+    "pyxis.png": {
+      "bytes": 18557,
+      "height": 256,
+      "sha256": "c73023861e4c310ff1f5e5c821f4561856dc3aa1c4eb89cf61d0f8f6d6c8f1e8",
+      "width": 256
+    },
+    "reticulum.png": {
+      "bytes": 9635,
+      "height": 128,
+      "sha256": "1f5c49e4ecb09046d731bad34af80b5d575430525a427cc3cea40284f51606b9",
+      "width": 128
+    },
+    "sagitta.png": {
+      "bytes": 4501,
+      "height": 256,
+      "sha256": "5dd90e4c916e947f496560c7e8b87e2b61631c09db6412dc0c83823f0bf87227",
+      "width": 256
+    },
+    "sagittarius.png": {
+      "bytes": 33662,
+      "height": 512,
+      "sha256": "0ee208629e5edf87be38fb008b41b5dd0fc4fc67ba49cbe6c57356e5182e9317",
+      "width": 512
+    },
+    "scorpius.png": {
+      "bytes": 38820,
+      "height": 512,
+      "sha256": "e681573f0d51cc934bf170fa4136396a78d234d5d0db3f778cc16ea0df6f2d64",
+      "width": 512
+    },
+    "sculptor.png": {
+      "bytes": 13799,
+      "height": 256,
+      "sha256": "4ed0ffcb6e88868b8d91421fed1666d1500f82f07b322bcf7a87effbad58926f",
+      "width": 256
+    },
+    "scutum.png": {
+      "bytes": 22049,
+      "height": 256,
+      "sha256": "252312723d04a799482e61eecd7e357a74bbba16d58259a2eef3cfd017b06b53",
+      "width": 256
+    },
+    "sextans.png": {
+      "bytes": 12176,
+      "height": 128,
+      "sha256": "095c0747d7988485e544242bfbe6cdf8642e01e41ba88d2dd57a804b21ca450c",
+      "width": 128
+    },
+    "taurus.png": {
+      "bytes": 30557,
+      "height": 512,
+      "sha256": "019f267b9fee7fe3188944c2fe265c58c216119a919fd72475a8cd3c1676162a",
+      "width": 512
+    },
+    "telescopium.png": {
+      "bytes": 3637,
+      "height": 128,
+      "sha256": "0a5410aebe16156f68ff6fe547abed74753301a0c3bbf9502078e93aa07e6ab7",
+      "width": 128
+    },
+    "triangulum-australe.png": {
+      "bytes": 3201,
+      "height": 128,
+      "sha256": "c283ccbe27b730d65a0ba0092c45668fba9d17452eaf4ffa19d43366fb94d7fd",
+      "width": 128
+    },
+    "triangulum.png": {
+      "bytes": 4278,
+      "height": 128,
+      "sha256": "ae9ccd84362146b52a6f90764165d22a32dacb8cadec026d230ae05c7dc77448",
+      "width": 128
+    },
+    "tucana.png": {
+      "bytes": 6617,
+      "height": 256,
+      "sha256": "a5beec5ec85b19a5aad8a1e89da51c23c18b6200c4fb101bc8d9e68b3f224d2e",
+      "width": 256
+    },
+    "ursa-major.png": {
+      "bytes": 28437,
+      "height": 512,
+      "sha256": "da2a2a5c5024bd850ccd97924d18aab8b9ac45f32d168a8ee32c31dd2679ec4c",
+      "width": 512
+    },
+    "ursa-minor.png": {
+      "bytes": 9042,
+      "height": 256,
+      "sha256": "e95cd699568b7b8877086d746d86b79f78863634904e8388291983e31265b1b5",
+      "width": 256
+    },
+    "virgo.png": {
+      "bytes": 42158,
+      "height": 512,
+      "sha256": "7f59ab17b11794e708cd30e0e638ec65ceb926842d0d6461ebfd2bb5b25c8353",
+      "width": 512
+    },
+    "volans.png": {
+      "bytes": 5273,
+      "height": 256,
+      "sha256": "86971bc380c10c441f11b4590239043bb54a229c7c3eef96a9f770948e70bcaf",
+      "width": 256
+    },
+    "vulpecula.png": {
+      "bytes": 11241,
+      "height": 256,
+      "sha256": "16980e83243f003d5a4f665e902e0e62fa3eee50ab21b68a17c09e8eea9d6672",
+      "width": 256
+    }
+  }
+}
